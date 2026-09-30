@@ -181,6 +181,67 @@ export function SiteFooter() {
           </div>
         </div>
 
+        {/* SAP Consulting & Integration Silo Footer Links */}
+        <div className="mt-12 border-t border-white/10 pt-8">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">SAP Practice &amp; Solutions</p>
+              <p className="text-xs text-white/70 mt-0.5">Senior-led SAP consulting, clean-core S/4HANA implementations, and BTP integration services.</p>
+            </div>
+            <Link
+              to="/sap-consulting-india/"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-white transition-colors"
+            >
+              <span>Explore All 25 SAP Pages</span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs text-white/70 pt-2">
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">Core &amp; S/4HANA</p>
+              <ul className="space-y-1">
+                <li><Link to="/sap-consulting-india/" className="hover:text-white transition-colors">SAP Consulting India</Link></li>
+                <li><Link to="/sap-s4hana-consulting-india/" className="hover:text-white transition-colors">SAP S/4HANA Consulting India</Link></li>
+                <li><Link to="/sap-s4hana-cloud-implementation/" className="hover:text-white transition-colors">S/4HANA Cloud Implementation</Link></li>
+                <li><Link to="/sap-finance-consulting/" className="hover:text-white transition-colors">SAP Finance Consulting</Link></li>
+                <li><Link to="/sap-s4hana-finance-implementation/" className="hover:text-white transition-colors">S/4HANA Finance Implementation</Link></li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">Procurement &amp; Sales</p>
+              <ul className="space-y-1">
+                <li><Link to="/sap-procurement-consulting/" className="hover:text-white transition-colors">SAP Procurement Consulting</Link></li>
+                <li><Link to="/sap-s4hana-sourcing-procurement/" className="hover:text-white transition-colors">S/4HANA Sourcing &amp; Procurement</Link></li>
+                <li><Link to="/sap-procure-to-pay-consulting/" className="hover:text-white transition-colors">SAP Procure-to-Pay Consulting</Link></li>
+                <li><Link to="/sap-sales-consulting/" className="hover:text-white transition-colors">SAP Sales &amp; Order Management</Link></li>
+                <li><Link to="/sap-order-to-cash-consulting/" className="hover:text-white transition-colors">SAP Order-to-Cash Consulting</Link></li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">BTP &amp; Integration</p>
+              <ul className="space-y-1">
+                <li><Link to="/sap-btp-consulting/" className="hover:text-white transition-colors">SAP BTP Consulting</Link></li>
+                <li><Link to="/sap-integration-services/" className="hover:text-white transition-colors">SAP Integration Services</Link></li>
+                <li><Link to="/sap-integration-suite-consulting/" className="hover:text-white transition-colors">SAP Integration Suite Consulting</Link></li>
+                <li><Link to="/sap-api-integration/" className="hover:text-white transition-colors">SAP API Integration</Link></li>
+                <li><Link to="/sap-third-party-integration/" className="hover:text-white transition-colors">SAP Third-Party Integration</Link></li>
+                <li><Link to="/sap-workflow-automation/" className="hover:text-white transition-colors">SAP Workflow Automation</Link></li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">Portals, Industries &amp; Hubs</p>
+              <ul className="space-y-1">
+                <li><Link to="/sap-vendor-portal-development/" className="hover:text-white transition-colors">SAP Vendor Portal Development</Link></li>
+                <li><Link to="/sap-customer-portal-development/" className="hover:text-white transition-colors">SAP Customer Portal Development</Link></li>
+                <li><Link to="/industries/sap-manufacturing/" className="hover:text-white transition-colors">SAP for Manufacturing</Link></li>
+                <li><Link to="/industries/sap-wholesale-distribution/" className="hover:text-white transition-colors">SAP Wholesale &amp; Distribution</Link></li>
+                <li><Link to="/industries/sap-automotive/" className="hover:text-white transition-colors">SAP Automotive Consulting</Link></li>
+                <li><Link to="/sap-consulting-chennai/" className="hover:text-white transition-colors">SAP Consulting Chennai</Link> · <Link to="/sap-consulting-bangalore/" className="hover:text-white transition-colors">Bangalore</Link> · <Link to="/sap-consulting-coimbatore/" className="hover:text-white transition-colors">Coimbatore</Link> · <Link to="/sap-consulting-mumbai/" className="hover:text-white transition-colors">Mumbai</Link></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
         {/* Bottom Copyright Bar */}
         <div className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs opacity-60">
           <p>© {new Date().getFullYear()} Yesp Corporation. All rights reserved.</p>

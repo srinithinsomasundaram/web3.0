@@ -37,6 +37,8 @@ import SolutionsPage from "./routes/solutions";
 import SearchPage from "./routes/search";
 import CookiesPage from "./routes/cookies";
 import SitelinksPage from "./routes/sitelinks";
+import SapPage from "./routes/sap-page";
+import { allSapPages } from "./lib/sap-pages";
 
 import { CookieConsent } from "./components/site/CookieConsent";
 import { FloatingSloganTag } from "./components/site/FloatingSloganTag";
@@ -69,6 +71,23 @@ export default function App() {
 
         {/* Services */}
         <Route path="/services" element={<ServicesIndexPage />} />
+        {/* 25 Commercial SAP SEO & GEO Landing Pages */}
+        {allSapPages.flatMap((page) => {
+          const pathSet = new Set<string>();
+          pathSet.add(page.path);
+          pathSet.add(page.path.replace(/\/$/, ""));
+          if (page.aliases) {
+            page.aliases.forEach((alias) => {
+              pathSet.add(alias);
+              pathSet.add(alias.replace(/\/$/, ""));
+            });
+          }
+          return Array.from(pathSet).map((p) => (
+            <Route key={p} path={p} element={<SapPage />} />
+          ));
+        })}
+        <Route path="/sap-consulting" element={<SapPage />} />
+        <Route path="/sap-consulting/" element={<SapPage />} />
         <Route path="/services/:slug" element={<ServiceDetailPage />} />
 
         {/* Yesp Accounts */}

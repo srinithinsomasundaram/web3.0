@@ -175,6 +175,62 @@ export default function Index() {
           </div>
         </section>
 
+        {/* Section: SAP Consulting Lead Generation */}
+        <section className="border-b border-border/60 bg-secondary/20 px-4 py-10 sm:px-6 sm:py-16">
+          <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[0.95fr_1.05fr] md:items-center">
+            <div className="space-y-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary">
+                <Layers className="h-3.5 w-3.5" />
+                SAP Consulting & Integration
+              </div>
+              <h2 className="text-2xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl">
+                SAP Consulting & Integration for Growing Businesses
+              </h2>
+              <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+                Procurement, finance, sales and SAP BTP integration services for businesses that need SAP to move faster, connect cleaner and remove manual work.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2">
+                <Link
+                  to="/sap-consulting-india/"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm"
+                >
+                  Explore SAP Services <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  to="/sap-btp-consulting/"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-xs font-bold text-foreground transition-colors hover:bg-secondary sm:text-sm"
+                >
+                  Discuss an Integration
+                </Link>
+                <a
+                  href="mailto:hello@yespstudio.com?subject=SAP%20Consulting%20Enquiry&body=Hi%20Yesp%20team%2C%0A%0AI%20want%20to%20discuss%20an%20SAP%20consulting%20or%20integration%20requirement.%0A%0ACompany%3A%0APriority%3A%0ASAP%20system%2Fmodule%3A%0ATimeline%3A%0A"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-6 py-3 text-xs font-bold text-primary transition-colors hover:bg-primary/15 sm:text-sm"
+                >
+                  Email hello@yespstudio.com
+                </a>
+              </div>
+            </div>
+
+            <div className="grid gap-3 sm:grid-cols-2">
+              {[
+                ["SAP Procurement", "Optimize sourcing, purchasing, vendor processes and procure-to-pay.", "/sap-procurement-consulting/"],
+                ["SAP Finance", "Improve accounting, reporting, reconciliations and financial processes.", "/sap-finance-consulting/"],
+                ["SAP Sales", "Streamline quotations, orders, deliveries and billing visibility.", "/sap-sales-consulting/"],
+                ["SAP BTP Integration", "Connect SAP with CRMs, portals, apps, APIs and third-party systems.", "/sap-btp-consulting/"],
+              ].map(([title, text, url]) => (
+                <Link
+                  key={title}
+                  to={url}
+                  className="rounded-2xl border border-border bg-card p-5 shadow-sm transition-all hover:border-primary/40 hover:shadow-card"
+                >
+                  <p className="text-sm font-extrabold text-foreground">{title}</p>
+                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{text}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Section: Yesp One Platform Showcase */}
         <section id="yesp-one" className="relative overflow-hidden border-b border-border/60 bg-gradient-to-b from-card/80 via-secondary/30 to-background py-12 sm:py-20 px-4 sm:px-6">
           <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl opacity-70" />

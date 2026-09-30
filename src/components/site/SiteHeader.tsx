@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import logo from "@/assets/yesp-footer-logo.png";
 import yespOneLogo from "@/assets/yesp-one-logo.png";
 import { bookingUrl } from "@/lib/links";
@@ -10,6 +10,10 @@ export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
   const profileRef = useRef<HTMLDivElement>(null);
+  const { pathname } = useLocation();
+
+  const isSapActive =
+    pathname.startsWith("/sap-") || pathname.includes("/industries/sap-");
 
   // Close dropdown on outside click
   useEffect(() => {
@@ -50,6 +54,14 @@ export function SiteHeader() {
             <img src={yespOneLogo} alt="Yesp One Logo" className="h-8 sm:h-9 w-auto object-contain drop-shadow-sm" />
           </a>
           <a href="/#solutions" className="transition-colors hover:text-foreground">Solutions</a>
+          <Link
+            to="/sap-consulting-india/"
+            className={`transition-colors hover:text-foreground ${
+              isSapActive ? "text-foreground font-bold" : ""
+            }`}
+          >
+            SAP
+          </Link>
           <a href="/#process" className="transition-colors hover:text-foreground">Process</a>
           <NavLink
             to="/about"
@@ -186,6 +198,14 @@ export function SiteHeader() {
               <span>Solutions & Capabilities</span>
               <ArrowRight className="h-4 w-4 opacity-50" />
             </a>
+            <Link
+              to="/sap-consulting-india/"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between border-b border-border/40 pb-3 hover:text-primary"
+            >
+              <span>SAP Consulting & Integration</span>
+              <ArrowRight className="h-4 w-4 opacity-50" />
+            </Link>
             <a
               href="/#process"
               onClick={() => setMobileMenuOpen(false)}

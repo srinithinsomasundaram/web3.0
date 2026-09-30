@@ -231,6 +231,172 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- ── 25 Commercial SAP SEO + GEO Landing Pages ───────────────── -->
+  <!-- Top Priority #1 -->
+  <url>
+    <loc>https://yespstudio.com/sap-consulting-india/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.98</priority>
+  </url>
+  <!-- Core S/4HANA & ERP Architecture -->
+  <url>
+    <loc>https://yespstudio.com/sap-s4hana-consulting-india/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-s4hana-cloud-implementation/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.94</priority>
+  </url>
+  <!-- Procurement & P2P Cluster -->
+  <url>
+    <loc>https://yespstudio.com/sap-procurement-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-s4hana-sourcing-procurement/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.94</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-procure-to-pay-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <!-- Finance & Sales Modules -->
+  <url>
+    <loc>https://yespstudio.com/sap-finance-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-s4hana-finance-implementation/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-sales-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-order-to-cash-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <!-- SAP BTP, Integration Suite & Automation Silo -->
+  <url>
+    <loc>https://yespstudio.com/sap-btp-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-integration-services/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-integration-suite-consulting/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-api-integration/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-third-party-integration/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-workflow-automation/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <!-- Custom Portals -->
+  <url>
+    <loc>https://yespstudio.com/sap-vendor-portal-development/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-customer-portal-development/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+  <!-- Vertical Industry Solutions -->
+  <url>
+    <loc>https://yespstudio.com/industries/sap-manufacturing/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/industries/sap-wholesale-distribution/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/industries/sap-automotive/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <!-- Regional Metros & Presence -->
+  <url>
+    <loc>https://yespstudio.com/sap-consulting-chennai/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.91</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-consulting-bangalore/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.91</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-consulting-coimbatore/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.91</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/sap-consulting-mumbai/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.91</priority>
+  </url>
+  <url>
+    <loc>https://yespstudio.com/book-consultation</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- ── New AI & Specialist Service Pages ─────────────────────── -->
   <url>
     <loc>https://yespstudio.com/services/ai-agents</loc>
