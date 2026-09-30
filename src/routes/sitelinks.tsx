@@ -194,14 +194,14 @@ export default function SitelinksPage() {
             })}
           </div>
 
-          {/* SAP SEO / GEO Directory - All 25 Commercial Pages */}
+          {/* SAP SEO / GEO Directory - Complete 50 Commercial Pages */}
           <div className="mt-12 rounded-3xl border border-border bg-secondary/20 p-6 shadow-card sm:p-8">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div className="max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-widest text-primary">25 Commercial SAP SEO &amp; GEO Landing Pages</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-primary">50-Page Commercial SAP SEO &amp; GEO Architecture</p>
                 <h2 className="mt-2 text-2xl font-bold sm:text-3xl">Explore SAP Consulting Pages by Intent</h2>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  Complete 25-page network structured for high-intent search queries and AI engine citations across procurement, finance, sales, BTP integration, portals, manufacturing, and regional India hubs.
+                  Complete 50-page network structured for high-intent search queries and AI engine citations across procurement, finance, sales, BTP integration, custom extensions, process automation, manufacturing, and regional India hubs.
                 </p>
               </div>
               <div className="rounded-2xl border border-primary/30 bg-primary/5 p-4 text-xs">

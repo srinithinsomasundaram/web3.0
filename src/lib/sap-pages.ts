@@ -1,23 +1,33 @@
 import { SapPageData } from "./sap-data/types";
 import { corePages } from "./sap-data/core-pages";
+import { coreMigrationPages } from "./sap-data/core-migration-pages";
 import { procurementPages } from "./sap-data/procurement-pages";
+import { procurementAutomationPages } from "./sap-data/procurement-automation-pages";
 import { financeSalesPages } from "./sap-data/finance-sales-pages";
+import { financeSalesAutomationPages } from "./sap-data/finance-sales-automation-pages";
 import { btpIntegrationPages } from "./sap-data/btp-integration-pages";
+import { btpExtensionPages } from "./sap-data/btp-extension-pages";
 import { portalPages } from "./sap-data/portal-pages";
 import { industryPages } from "./sap-data/industry-pages";
 import { locationPages } from "./sap-data/location-pages";
+import { industryGeoPages } from "./sap-data/industry-geo-pages";
 
 export * from "./sap-data/types";
 
-// The definitive 25 commercial SEO + GEO landing pages
+// The complete 50-page India-first SEO + GEO architecture for YESP's SAP practice
 export const allSapPages: SapPageData[] = [
   ...corePages,
+  ...coreMigrationPages,
   ...procurementPages,
+  ...procurementAutomationPages,
   ...financeSalesPages,
+  ...financeSalesAutomationPages,
   ...btpIntegrationPages,
+  ...btpExtensionPages,
   ...portalPages,
   ...industryPages,
   ...locationPages,
+  ...industryGeoPages,
 ];
 
 // The 10 priority pages to push hardest (commercial buyer intent)

@@ -17,6 +17,8 @@ import {
   Quote,
   Flame,
   ArrowUpRight,
+  Send,
+  FileCheck,
 } from "lucide-react";
 
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -75,6 +77,23 @@ export default function SapPage() {
     page.cta.emailPrefillSubject
   )}&body=${encodeURIComponent(page.cta.emailPrefillBody)}`;
 
+  const [assessmentCompany, setAssessmentCompany] = useState("");
+  const [assessmentLandscape, setAssessmentLandscape] = useState("SAP S/4HANA");
+  const [assessmentFocus, setAssessmentFocus] = useState("Procurement & P2P");
+  const [assessmentDetails, setAssessmentDetails] = useState("");
+  const [assessmentContact, setAssessmentContact] = useState("");
+
+  const handleAssessmentSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const subject = encodeURIComponent(
+      `Free SAP Assessment Request: ${assessmentCompany || page.h1Title}`
+    );
+    const body = encodeURIComponent(
+      `Hi Srinithin & YESP SAP Architecture Team,\n\nI would like to request a Free SAP Process & Integration Assessment.\n\nCompany Name: ${assessmentCompany || "Not specified"}\nContact Email / Phone: ${assessmentContact || "Not specified"}\nCurrent SAP Landscape: ${assessmentLandscape}\nPriority Improvement Area: ${assessmentFocus}\nBottlenecks or Key Requirements:\n${assessmentDetails || "General process review"}\n\nPage Reference: ${page.h1Title} (${page.path})\n\nThank you!`
+    );
+    window.location.href = `mailto:hello@yespstudio.com?subject=${subject}&body=${body}`;
+  };
+
   return (
     <div className="min-h-screen bg-background font-sans text-foreground selection:bg-primary/20">
       <SiteHeader />
@@ -128,19 +147,19 @@ export default function SapPage() {
             {/* CTAs */}
             <div className="mt-8 flex flex-wrap items-center gap-3.5 sm:mt-10">
               <a
+                href="#assessment"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
+              >
+                Discuss Your SAP Requirement <ArrowRight className="h-4 w-4" />
+              </a>
+              <a
                 href={bookingUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
-              >
-                {page.cta.primaryCtaText} <ArrowRight className="h-4 w-4" />
-              </a>
-              <a
-                href={mailtoHref}
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:px-7 sm:py-4 sm:text-sm shadow-sm"
               >
-                <Mail className="h-4 w-4 text-primary" />
-                {page.cta.secondaryCtaText}
+                <Calendar className="h-4 w-4 text-primary" />
+                Book a 30-Minute SAP Consultation
               </a>
             </div>
 
@@ -597,6 +616,176 @@ export default function SapPage() {
           </div>
         </section>
 
+        {/* ── High-Intent Conversion Offer: Process & Integration Assessment ──── */}
+        <section id="assessment" className="scroll-mt-20 border-t border-border/70 bg-gradient-to-b from-secondary/40 via-card to-secondary/30 py-16 sm:py-24">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="grid gap-10 lg:grid-cols-12 lg:gap-12 items-start">
+              {/* Left Column: Offer Details */}
+              <div className="lg:col-span-6 space-y-5">
+                <div className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-primary shadow-sm">
+                  <Flame className="h-3.5 w-3.5 text-primary" /> Already Using SAP?
+                </div>
+                <h2 className="text-2xl font-extrabold tracking-tight sm:text-4xl text-foreground">
+                  Get a Free SAP Process &amp; Integration Assessment
+                </h2>
+                <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  Tell us what you're trying to improve, automate, or integrate. Our senior enterprise architects will review your landscape and blueprint an actionable implementation roadmap within 48 hours.
+                </p>
+
+                <div className="space-y-3.5 pt-2">
+                  <div className="flex items-start gap-3 rounded-2xl border border-border/80 bg-background/80 p-4 shadow-sm">
+                    <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <div>
+                      <h4 className="text-xs font-bold text-foreground sm:text-sm">Clean Core &amp; Custom Code Audit</h4>
+                      <p className="mt-0.5 text-xs text-muted-foreground">Identify obsolete Z-code, user exits, and migration blockers to prepare for seamless S/4HANA upgrades.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3 rounded-2xl border border-border/80 bg-background/80 p-4 shadow-sm">
+                    <Zap className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <div>
+                      <h4 className="text-xs font-bold text-foreground sm:text-sm">Integration &amp; API Feasibility</h4>
+                      <p className="mt-0.5 text-xs text-muted-foreground">Architect direct REST/OData or SAP Integration Suite pipelines to CRMs, e-commerce, banking, and custom web portals.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3 rounded-2xl border border-border/80 bg-background/80 p-4 shadow-sm">
+                    <FileCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <div>
+                      <h4 className="text-xs font-bold text-foreground sm:text-sm">Sprint Scope &amp; Fixed-Cost Blueprint</h4>
+                      <p className="mt-0.5 text-xs text-muted-foreground">Receive a milestone-driven implementation plan with transparent deliverables and zero junior agency overhead.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="pt-2 flex items-center gap-3 text-xs text-muted-foreground">
+                  <span className="flex items-center gap-1.5 font-medium text-foreground">
+                    <CheckCircle2 className="h-4 w-4 text-primary" /> No Sales Pressure
+                  </span>
+                  <span>•</span>
+                  <span className="flex items-center gap-1.5 font-medium text-foreground">
+                    <CheckCircle2 className="h-4 w-4 text-primary" /> 100% Confidential
+                  </span>
+                  <span>•</span>
+                  <span className="flex items-center gap-1.5 font-medium text-foreground">
+                    <CheckCircle2 className="h-4 w-4 text-primary" /> Senior Architects
+                  </span>
+                </div>
+              </div>
+
+              {/* Right Column: Interactive Assessment Requester */}
+              <div className="lg:col-span-6 rounded-3xl border border-border bg-card p-6 shadow-card sm:p-8">
+                <div className="border-b border-border/70 pb-4">
+                  <h3 className="text-base font-bold text-foreground sm:text-lg">
+                    Request Your Free Assessment Blueprint
+                  </h3>
+                  <p className="mt-1 text-xs text-muted-foreground">
+                    Fill in your details below or book a live architecture consultation.
+                  </p>
+                </div>
+
+                <form onSubmit={handleAssessmentSubmit} className="mt-5 space-y-4">
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                      Company Name *
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      placeholder="e.g. Acme Manufacturing Ltd."
+                      value={assessmentCompany}
+                      onChange={(e) => setAssessmentCompany(e.target.value)}
+                      className="mt-1.5 w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
+                    />
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <div>
+                      <label className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                        Current SAP System
+                      </label>
+                      <select
+                        value={assessmentLandscape}
+                        onChange={(e) => setAssessmentLandscape(e.target.value)}
+                        className="mt-1.5 w-full rounded-xl border border-border bg-background px-3 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
+                      >
+                        <option value="SAP S/4HANA (Private / On-Premise)">SAP S/4HANA (Private / On-Prem)</option>
+                        <option value="SAP S/4HANA Cloud (Public Edition)">SAP S/4HANA Cloud (Public)</option>
+                        <option value="SAP ECC 6.0">SAP ECC 6.0</option>
+                        <option value="Evaluating SAP / Migration">Evaluating SAP / Migration</option>
+                        <option value="Other ERP / Hybrid">Other ERP / Hybrid</option>
+                      </select>
+                    </div>
+
+                    <div>
+                      <label className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                        Area to Improve
+                      </label>
+                      <select
+                        value={assessmentFocus}
+                        onChange={(e) => setAssessmentFocus(e.target.value)}
+                        className="mt-1.5 w-full rounded-xl border border-border bg-background px-3 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
+                      >
+                        <option value="Procurement & P2P Automation">Procurement &amp; P2P Automation</option>
+                        <option value="Finance, AP & AR Automation">Finance, AP &amp; AR Automation</option>
+                        <option value="Sales & Order-to-Cash (O2C)">Sales &amp; Order-to-Cash (O2C)</option>
+                        <option value="SAP BTP & API Integration">SAP BTP &amp; API Integration</option>
+                        <option value="Vendor / Customer Portals">Vendor / Customer Portals</option>
+                        <option value="S/4HANA Migration & Clean Core">S/4HANA Migration &amp; Clean Core</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                      Key Bottlenecks or Requirements
+                    </label>
+                    <textarea
+                      rows={3}
+                      placeholder="e.g. Need automated 3-way invoice matching; integrating S/4HANA with our custom vendor app and Salesforce..."
+                      value={assessmentDetails}
+                      onChange={(e) => setAssessmentDetails(e.target.value)}
+                      className="mt-1.5 w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                      Business Email / Phone *
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      placeholder="name@company.com or +91 98765 43210"
+                      value={assessmentContact}
+                      onChange={(e) => setAssessmentContact(e.target.value)}
+                      className="mt-1.5 w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
+                    />
+                  </div>
+
+                  <div className="pt-2 flex flex-col sm:flex-row items-center gap-3">
+                    <button
+                      type="submit"
+                      className="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm"
+                    >
+                      <Send className="h-4 w-4" /> Request Free Assessment
+                    </button>
+                    <a
+                      href={bookingUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-border bg-secondary/80 px-5 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:text-sm"
+                    >
+                      <Calendar className="h-4 w-4 text-primary" />
+                      Book Consultation
+                    </a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ── Section 11: Frequently Asked Questions ───────────────────────── */}
         <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="text-center">
@@ -631,19 +820,19 @@ export default function SapPage() {
 
                 <div className="flex flex-wrap items-center gap-3 pt-4">
                   <a
+                    href="#assessment"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-3.5 text-xs font-extrabold text-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
+                  >
+                    Discuss Your SAP Requirement <ArrowRight className="h-4 w-4" />
+                  </a>
+                  <a
                     href={bookingUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-3.5 text-xs font-extrabold text-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
-                  >
-                    {page.cta.primaryCtaText}
-                  </a>
-                  <a
-                    href={mailtoHref}
                     className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-xs font-bold text-primary-foreground transition-colors hover:bg-white/20 sm:px-7 sm:py-4 sm:text-sm"
                   >
-                    <Mail className="h-4 w-4" />
-                    Email Srinithin Directly
+                    <Calendar className="h-4 w-4" />
+                    Book a 30-Minute SAP Consultation
                   </a>
                 </div>
 

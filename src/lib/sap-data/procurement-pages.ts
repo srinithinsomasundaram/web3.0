@@ -437,8 +437,12 @@ export const procurementPages: SapPageData[] = [
   // Page 5: SAP S/4HANA Sourcing & Procurement
   {
     id: 5,
-    path: "/sap-s4hana-sourcing-procurement/",
-    aliases: ["/sap-s4hana-sourcing-procurement", "/sap-s4hana-sourcing-procurement/"],
+    path: "/sap-s4hana-procurement/",
+    aliases: [
+      "/sap-s4hana-procurement",
+      "/sap-s4hana-sourcing-procurement",
+      "/sap-s4hana-sourcing-procurement/",
+    ],
     category: "procurement",
     isPriorityPillar: false,
     primaryKeyword: "SAP S/4HANA procurement consultant",
