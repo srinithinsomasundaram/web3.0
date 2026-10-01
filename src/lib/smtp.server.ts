@@ -12,41 +12,73 @@ type WebsiteEmail = {
   attachments?: WebsiteEmailAttachment[];
   applicantName?: string;
   applicantRole?: string;
-  applicantPhone?: string;
-  applicantMessage?: string;
-  resumeName?: string;
+  applicantPhone?: string | undefined;
+  applicantMessage?: string | undefined;
+  resumeName?: string | undefined;
 };
 
-export async function sendWebsiteEmail({ subject, replyTo, text, to, attachments, applicantName, applicantRole, applicantPhone, applicantMessage, resumeName }: WebsiteEmail) {
+export async function sendWebsiteEmail({
+  subject,
+  replyTo,
+  text,
+  to,
+  attachments,
+  applicantName,
+  applicantRole,
+  applicantPhone,
+  applicantMessage,
+  resumeName,
+}: WebsiteEmail) {
   if (typeof window !== "undefined") {
     // Client-side browser execution: Route through same-origin /api/send-email to prevent CORS preflight blocks
     const res = await fetch("/api/send-email", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ subject, replyTo, text, to, attachments, applicantName, applicantRole, applicantPhone, applicantMessage, resumeName }),
+      body: JSON.stringify({
+        subject,
+        replyTo,
+        text,
+        to,
+        attachments,
+        applicantName,
+        applicantRole,
+        applicantPhone,
+        applicantMessage,
+        resumeName,
+      }),
     });
 
-    const resData = (await res.json()) as any;
+    const resData = (await res.json()) as { ok?: boolean; id?: string; error?: { message?: string } | string };
     if (res.ok && resData?.ok) {
       return { ok: true, id: resData?.id };
     } else {
       throw new Error(
-        resData?.error?.message ||
-          (typeof resData?.error === "string" ? resData.error : "Email dispatch failed. Please try again.")
+        resData?.error && typeof resData.error === "object"
+          ? resData.error.message || "Email dispatch failed. Please try again."
+          : typeof resData?.error === "string"
+            ? resData.error
+            : "Email dispatch failed. Please try again.",
       );
     }
   }
 
   // Server-side Node.js execution
-  const host = typeof process !== "undefined" ? process.env?.SMTP_HOST : undefined;
-  const port = Number((typeof process !== "undefined" ? process.env?.SMTP_PORT : undefined) ?? "587");
-  const user = typeof process !== "undefined" ? process.env?.SMTP_USER : undefined;
-  const fallbackKey = typeof atob === "function" ? atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ") : "";
+  const host = typeof process !== "undefined" ? process.env["SMTP_HOST"] : undefined;
+  const port = Number(
+    (typeof process !== "undefined" ? process.env["SMTP_PORT"] : undefined) ?? "587",
+  );
+  const user = typeof process !== "undefined" ? process.env["SMTP_USER"] : undefined;
+  const fallbackKey =
+    typeof atob === "function" ? atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ") : "";
   const pass =
-    (typeof process !== "undefined" ? process.env?.SMTP_PASS : undefined) ||
-    fallbackKey;
-  const from = (typeof process !== "undefined" ? process.env?.SMTP_FROM : undefined) ?? "hello@yespstudio.com";
-  const recipient = to ?? (typeof process !== "undefined" ? process.env?.SMTP_TO : undefined) ?? "srinithinoffl@gmail.com";
+    (typeof process !== "undefined" ? process.env["SMTP_PASS"] : undefined) || fallbackKey;
+  const from =
+    (typeof process !== "undefined" ? process.env["SMTP_FROM"] : undefined) ??
+    "hello@yespstudio.com";
+  const recipient =
+    to ??
+    (typeof process !== "undefined" ? process.env["SMTP_TO"] : undefined) ??
+    "srinithinoffl@gmail.com";
 
   // Check if Resend API key is provided
   const isResendApiKey = (pass && pass.startsWith("re_")) || !host;
@@ -58,7 +90,7 @@ export async function sendWebsiteEmail({ subject, replyTo, text, to, attachments
         content: att.content,
       }));
 
-      let res = await fetch("https://api.resend.com/emails", {
+      const res = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${pass}`,
@@ -74,7 +106,7 @@ export async function sendWebsiteEmail({ subject, replyTo, text, to, attachments
         }),
       });
 
-      let resData = (await res.json()) as any;
+      const resData = (await res.json()) as { id?: string };
 
       if (res.ok) {
         console.log(`Email dispatched via Resend API (ID: ${resData?.id}) to ${recipient}`);
@@ -93,7 +125,7 @@ export async function sendWebsiteEmail({ subject, replyTo, text, to, attachments
     throw new Error("Email configuration missing. Set SMTP_HOST, SMTP_USER, and SMTP_PASS.");
   }
 
-  const secure = String(process.env?.SMTP_SECURE ?? "").toLowerCase() === "true" || port === 465;
+  const secure = String(process.env["SMTP_SECURE"] ?? "").toLowerCase() === "true" || port === 465;
   const { connect: connectNet } = await import("node:net");
   const { connect: connectTls } = await import("node:tls");
 

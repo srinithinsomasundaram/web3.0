@@ -27,9 +27,7 @@ export default async (req: Request) => {
     });
   }
 
-  const apiKey =
-    process.env.SMTP_PASS ||
-    atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ");
+  const apiKey = process.env.SMTP_PASS || atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ");
   const recipient = to ?? process.env.SMTP_TO ?? "srinithinoffl@gmail.com";
 
   try {
@@ -63,14 +61,17 @@ export default async (req: Request) => {
       });
     } else {
       return new Response(
-        JSON.stringify({ ok: false, error: `Resend error (${res.status}): ${JSON.stringify(resData)}` }),
-        { status: 502, headers: { "Content-Type": "application/json" } }
+        JSON.stringify({
+          ok: false,
+          error: `Resend error (${res.status}): ${JSON.stringify(resData)}`,
+        }),
+        { status: 502, headers: { "Content-Type": "application/json" } },
       );
     }
   } catch (err: any) {
     return new Response(
       JSON.stringify({ ok: false, error: err?.message ?? "Internal server error" }),
-      { status: 500, headers: { "Content-Type": "application/json" } }
+      { status: 500, headers: { "Content-Type": "application/json" } },
     );
   }
 };

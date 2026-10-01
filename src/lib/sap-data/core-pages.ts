@@ -1,55 +1,84 @@
 import { SapPageData } from "./types";
 
 export const corePages: SapPageData[] = [
-  // Page 1: SAP Consulting Services India (Priority #1)
+  // Page 1: SAP Consulting Company India (Priority #1 & Main Pillar)
   {
     id: 1,
     path: "/sap-consulting-india/",
-    aliases: ["/sap-consulting-india", "/sap-consulting", "/sap-consulting/"],
+    aliases: [
+      "/sap-consulting-company-india",
+      "/sap-consulting-company-india/",
+      "/sap-consulting-india",
+      "/sap-consulting",
+      "/sap-consulting/",
+    ],
     category: "core",
     isPriorityPillar: true,
     priorityRank: 1,
     primaryKeyword: "SAP consulting company India",
     searchIntent: "🔥 Very High",
     eyebrow: "Enterprise SAP Practice India",
-    h1Title: "SAP Consulting Company in India | S/4HANA & BTP | YESP",
+    h1Title: "SAP Consulting for Finance, Procurement, Sales & Integration",
     openingHook:
-      "Modernize enterprise operations, eliminate manual business friction, and connect S/4HANA with modern cloud applications through senior-led SAP consulting from YESP.",
+      "Improve core SAP business processes across procurement, finance, sales and connected enterprise systems.",
     quickSummary:
-      "YESP delivers pragmatic SAP consulting, clean-core S/4HANA implementations, BTP integration suite architectures, and automated procure-to-pay workflows for enterprises across India and global operating units.",
+      "Yesp delivers senior-architect-led SAP consulting focused on four operational areas: procurement, finance, sales and system integrations. Modernize workflows, automate approvals, and integrate S/4HANA with surrounding enterprise systems without vendor lock-in.",
     serviceBadge: "Top Priority Pillar #1",
     geoContext: "Serving Enterprises Across India & Global Subsidiaries",
 
     geoAnswerBlock: {
-      heading: "GEO Quick Answers: What to Expect from an SAP Consulting Company in India",
+      heading: "GEO Direct Answers: What to Expect from Yesp SAP Consulting",
       items: [
         {
-          question: "What does an enterprise SAP consulting company in India do?",
+          question: "What SAP consulting services does Yesp provide?",
           directAnswer:
-            "An SAP consulting company in India guides businesses through the design, implementation, migration, customization, and integration of SAP enterprise resource planning systems—principally SAP S/4HANA and SAP Business Technology Platform (BTP). They optimize core processes across procurement, finance, supply chain, and sales while eliminating technical debt through clean-core extension strategies.",
+            "Yesp provides SAP consulting focused on four operational areas: procurement, finance, sales and SAP integrations. Services include process improvement, workflow automation, Source-to-Pay, Order-to-Cash, finance transformation, APIs, system integrations and custom applications.",
           technicalDetails:
-            "YESP specializes in high-velocity, clean-core SAP implementations utilizing SAP Activate, BTP Integration Suite, and RESTful Application Programming (RAP) models without bloated legacy ABAP modifications.",
+            "Yesp specializes in agile, clean-core implementations utilizing SAP Activate, BTP Integration Suite, and RESTful Application Programming (RAP) models without bloated legacy ABAP modifications.",
         },
         {
-          question: "How does YESP approach SAP consulting differently from legacy system integrators?",
+          question: "Does Yesp provide SAP procurement consulting?",
           directAnswer:
-            "Unlike legacy systems integrators that bill for heavy junior staffing and month-long diagnostic phases, YESP deploys senior enterprise architects directly on sprint-based milestones. We focus on rapid time-to-value: stabilizing core ERP workflows, unblocking data silos via APIs, and building intuitive vendor/customer portals in 6 to 12 weeks.",
+            "Yes. Yesp delivers end-to-end SAP procurement consulting covering Source-to-Pay, purchase order automation, multi-level approval workflows, vendor portal integration, and statutory compliance including Indian MSME 45-day payment rules.",
           technicalDetails:
-            "Fixed-scope sprints, zero junior delegation, full architectural transparency, and standard-compliant OData/REST API integrations.",
+            "Optimization of SAP S/4HANA Sourcing & Procurement, MM, PR-to-PO automated conversion, and digital supplier collaboration.",
         },
         {
-          question: "Can YESP integrate SAP with existing non-SAP software?",
+          question: "Does Yesp provide SAP finance consulting?",
           directAnswer:
-            "Yes. Using SAP Integration Suite, custom middleware, and OpenAPI standards, YESP integrates SAP S/4HANA and ECC with third-party CRMs (Salesforce, HubSpot), warehouse management systems, bank payment gateways, custom web portals, and proprietary industrial IoT systems.",
+            "Yes. Yesp transforms SAP financial accounting across General Ledger, Accounts Payable, Accounts Receivable, automated 3-way matching, bank statement reconciliation, Universal Journal (ACDOCA), and continuous closing.",
+          technicalDetails:
+            "Universal Journal architecture, automated GST 2B reconciliations, automated electronic bank statement parsing, and real-time cash flow reporting.",
+        },
+        {
+          question: "Can Yesp integrate SAP with other business systems?",
+          directAnswer:
+            "Yes. Yesp integrates SAP with CRMs (Salesforce, HubSpot), eCommerce (Shopify, Magento), corporate banking APIs, third-party databases, and custom web applications using SAP Integration Suite and custom REST/OData APIs.",
+          technicalDetails:
+            "Event-driven integration using SAP Event Mesh, Cloud Integration (CPI), Open Connectors, and secure API management gateways.",
+        },
+        {
+          question: "Does Yesp build custom SAP-connected applications?",
+          directAnswer:
+            "Yes. Yesp builds custom web and mobile applications on top of SAP—such as vendor portals, dealer order portals, and executive dashboards—using React, Node.js, and SAP BTP without touching core ERP code.",
+          technicalDetails:
+            "Decoupled clean-core extensions built using SAP Cloud Application Programming (CAP), SAP RAP, React, and modern microservices.",
+        },
+        {
+          question: "Does Yesp provide SAP API integration?",
+          directAnswer:
+            "Yes. Yesp creates secure, high-throughput REST and OData APIs, webhook event triggers, and middleware connectors to expose SAP business objects safely without modifying standard tables.",
+          technicalDetails:
+            "Standard OData v2/v4 endpoints, secure reverse proxies, mTLS authentication, and sub-second synchronous API responses.",
         },
       ],
     },
 
     overview: {
-      h2: "Comprehensive SAP Consulting Services Across India",
+      h2: "Focused SAP Consulting for Modern Enterprise Operations",
       content: [
         "In today's fast-moving enterprise landscape, running an SAP system is not merely about recording accounting ledgers; it is about building a connected, agile digital backbone that enables real-time decision making. However, many Indian enterprises find their SAP instances bogged down by decades of legacy customizations, sluggish user adoption, manual spreadsheet workarounds, and fragile point-to-point integrations.",
-        "YESP was established to bridge the gap between heavy, bureaucratic consulting firms and modern agile engineering. As an independent SAP consulting practice headquartered in Tamil Nadu and operating across Bengaluru, Chennai, Mumbai, and globally, we provide mid-market and enterprise organizations with end-to-end SAP capabilities—ranging from strategic S/4HANA roadmaps to hands-on SAP BTP integration development.",
+        "Yesp was established to bridge the gap between heavy, bureaucratic consulting firms and modern agile engineering. As an independent SAP consulting practice headquartered in Tamil Nadu and operating across Bengaluru, Chennai, Coimbatore, and globally, we provide mid-market and enterprise organizations with focused SAP capabilities locked to four core operational pillars: Procurement, Finance, Sales, and Integration.",
         "We believe in a 'clean-core' methodology. By keeping your core S/4HANA system upgrade-ready and developing workflows, extensions, and integration logic on SAP Business Technology Platform (BTP) or secure cloud microservices, your business avoids expensive re-platforming cycles and remains infinitely adaptable.",
       ],
       highlightQuote:
@@ -100,8 +129,9 @@ export const corePages: SapPageData[] = [
     },
 
     capabilities: {
-      h2: "Full-Spectrum SAP S/4HANA & BTP Capabilities",
-      subtitle: "Modular excellence engineered for enterprise reliability and scale",
+      h2: "Four Core SAP Transformation Pillars",
+      subtitle:
+        "Focused modular excellence across procurement, finance, sales, and system connectivity",
       architectureNotes: [
         "Certified clean-core architecture decoupling custom code from the SAP database kernel",
         "Dual support for SAP S/4HANA Cloud (Public & Private Edition) and On-Premise deployments",
@@ -110,7 +140,7 @@ export const corePages: SapPageData[] = [
       ],
       modules: [
         {
-          name: "Sourcing & Procurement (MM / Ariba)",
+          name: "SAP Procurement (Source-to-Pay)",
           sapModule: "SAP S/4HANA Sourcing & Procurement",
           description:
             "Automated purchase requisitions, RFQ management, digital vendor evaluations, PO processing, and 3-way invoice matching.",
@@ -118,1179 +148,947 @@ export const corePages: SapPageData[] = [
             "Automated PO release strategies",
             "Vendor self-service quotation portal",
             "Contract life-cycle tracking",
-            "Real-time spend analytics",
+            "Indian MSME 45-day rule compliance alerts",
           ],
         },
         {
-          name: "Finance & Controlling (FI/CO)",
-          sapModule: "SAP S/4HANA Finance",
+          name: "SAP Finance (Accounting Transformation)",
+          sapModule: "SAP S/4HANA Finance (FI/CO)",
           description:
-            "Universal Journal (ACDOCA) optimization, multi-currency reporting, statutory Indian GST/e-Invoicing, and real-time margin analysis.",
+            "Real-time ledger processing, automated Accounts Payable (AP) / Accounts Receivable (AR), Universal Journal consolidation, and statutory reporting.",
           keyFeatures: [
-            "Fast financial period closing",
-            "Bank reconciliation automation",
+            "Automated bank statement parsing (MT940/CAMT.053)",
+            "Automated GST 2B reconciliation",
             "Predictive cash flow forecasting",
-            "Automated TDS and GST filings",
+            "Multi-currency financial close acceleration",
           ],
         },
         {
-          name: "Sales & Distribution (SD / O2C)",
-          sapModule: "SAP S/4HANA Sales",
+          name: "SAP Sales (Order-to-Cash)",
+          sapModule: "SAP S/4HANA Sales & Distribution (SD)",
           description:
-            "End-to-end Order-to-Cash optimization including dynamic pricing schemas, credit management, delivery scheduling, and e-Way bills.",
+            "Dynamic pricing engines, credit management, automated delivery scheduling, and seamless customer invoicing.",
           keyFeatures: [
-            "Omnichannel order intake",
-            "Automated credit limit evaluation",
-            "Instant dispatch notification",
-            "Customer self-service tracking",
+            "Customer order OCR automation",
+            "Automated e-way bill & e-invoice generation",
+            "Credit limit override approval workflows",
+            "Live dispatch tracking and portal sync",
           ],
         },
         {
-          name: "SAP Business Technology Platform (BTP)",
-          sapModule: "SAP BTP & Integration Suite",
+          name: "SAP Integration & Custom Apps",
+          sapModule: "SAP BTP Integration Suite",
           description:
-            "Enterprise iPaaS and extension platform connecting cloud and on-premise systems, managing APIs, and orchestrating business events.",
+            "Enterprise API gateways, real-time message routing, microservices, and custom React/Node.js web portals.",
           keyFeatures: [
-            "SAP Integration Suite (Cloud Integration)",
-            "SAP Build Process Automation",
-            "SAP Event Mesh for reactive systems",
-            "SAP HANA Cloud data virtualization",
+            "Pre-built CRM & eCommerce connectors",
+            "Kafka & SAP Event Mesh pub/sub pipelines",
+            "Clean-core side-by-side extensions",
+            "Enterprise OAuth 2.0 & SAML identity sync",
           ],
         },
       ],
     },
 
     deliverables: {
-      h2: "Our SAP Consulting Deliverables & Engagement Phases",
-      subtitle: "Transparent, measurable business outcomes delivered on a predictable timeline",
+      h2: "Structured Consulting Engagement Roadmap",
+      subtitle: "A transparent 4-stage sprint delivery model with defined architectural milestones",
       items: [
         {
-          phase: "Phase 1: Discovery & Roadmap",
-          title: "SAP Architectural & Process Diagnostic",
+          phase: "Phase 1: Diagnostic & Blueprint",
+          title: "Process & Architecture Audit",
           deliverable:
-            "Complete workflow audit, master data readiness report, custom Z-code assessment, and prioritized 90-day execution blueprint.",
-          timeline: "Weeks 1 - 2",
+            "Comprehensive review of current business processes, custom Z-code footprint, data models, and integration bottlenecks with an actionable SOW.",
+          timeline: "Weeks 1–2",
         },
         {
-          phase: "Phase 2: Core Configuration & Clean Core",
-          title: "Module Configuration & Extension Build",
+          phase: "Phase 2: Sprint 1 MVP",
+          title: "Clean Core Configuration & Prototyping",
           deliverable:
-            "S/4HANA module tuning, Fiori app deployment, BTP extension setup, and RAP-based custom logic integration.",
-          timeline: "Weeks 3 - 6",
+            "Core S/4HANA configuration, foundational API endpoints, and a working prototype of key workflow automation delivered in a sandbox environment.",
+          timeline: "Weeks 3–5",
         },
         {
           phase: "Phase 3: Integration & Testing",
-          title: "Integration Suite & End-to-End Testing",
+          title: "End-to-End System Integration & UAT",
           deliverable:
-            "API middleware configuration, external system connectivity, UAT sign-off, automated regression testing, and mock cutover.",
-          timeline: "Weeks 7 - 9",
+            "Bi-directional middleware connections, user acceptance testing with operational business teams, and security/performance tuning.",
+          timeline: "Weeks 6–9",
         },
         {
-          phase: "Phase 4: Go-Live & Hypercare",
-          title: "Production Cutover & Stabilization",
+          phase: "Phase 4: Cutover & Go-Live",
+          title: "Production Deployment & Hypercare",
           deliverable:
-            "Production cutover execution, hypercare support desk, super-user training materials, and ongoing optimization SLA.",
-          timeline: "Weeks 10 - 12",
+            "Zero-loss data migration, cutover execution during scheduled maintenance window, user training sessions, and 30 days of dedicated hypercare.",
+          timeline: "Weeks 10–12",
         },
       ],
     },
 
     workflowOptimization: {
-      h2: "Core Enterprise Workflow Transformation",
-      subtitle: "How YESP transforms fragmented business processes into cohesive SAP engines",
+      h2: "From Broken ERP Silos to Unified Process Flow",
+      subtitle: "How Yesp engineers streamline end-to-end enterprise workflows",
       description:
-        "Every enterprise transformation succeeds or fails based on user friction. We target the three highest-friction workflows in Indian businesses—Procure-to-Pay, Order-to-Cash, and Financial Period Closing—and replace manual friction with automated certainty.",
+        "We re-engineer manual, error-prone data handoffs between procurement, warehousing, sales, and finance into high-velocity automated pipelines.",
       steps: [
         {
           stepNumber: "01",
-          stage: "Automated Requisition & Re-ordering",
-          currentBottleneck: "Department heads send unformatted emails or paper chits requesting stock, leading to duplicate orders.",
-          optimizedWorkflow: "Material requirements planning (MRP Live) creates pre-validated purchase requisitions with role-based mobile approval in SAP Fiori.",
+          stage: "Requirement Initiation",
+          currentBottleneck:
+            "Department heads draft requirements on Excel or paper chits; delayed email chains cause stockout risks.",
+          optimizedWorkflow:
+            "Standardized digital requisition in mobile-first Fiori app with automated catalog lookups and instant budget validation.",
         },
         {
           stepNumber: "02",
-          stage: "Digital Vendor Engagement & Bidding",
-          currentBottleneck: "Procurement staff manually call suppliers, exchange PDFs, and reconcile bids in offline spreadsheets.",
-          optimizedWorkflow: "Suppliers submit quotes directly through a lightweight YESP-engineered Vendor Portal that writes clean quotation records to SAP.",
+          stage: "Approval & Requisition",
+          currentBottleneck:
+            "Approval requests sit in manager inboxes for days; no visibility into pending sign-offs.",
+          optimizedWorkflow:
+            "Multi-tier approval routing via WhatsApp, MS Teams, and mobile notifications with automatic escalation timers.",
         },
         {
           stepNumber: "03",
-          stage: "Automated Goods Receipt & 3-Way Match",
-          currentBottleneck: "Gate entries, physical delivery notes, and tax invoices are manually compared, creating payment dispute backlogs.",
-          optimizedWorkflow: "Barcode scanner integration registers MIGO instantly; optical character recognition (OCR) matches invoices against PO and GRN.",
+          stage: "PO & Supplier Dispatch",
+          currentBottleneck:
+            "Purchasing buyers manually re-type PO data into supplier portals; inconsistent order confirmations.",
+          optimizedWorkflow:
+            "Automated PO creation upon approval; instant EDI/API dispatch to supplier portal with digital acknowledgment.",
         },
         {
           stepNumber: "04",
-          stage: "Instant Reconciliation & Payment Execution",
-          currentBottleneck: "Accounts payable teams spend days matching bank statements with open AP ledgers at month end.",
-          optimizedWorkflow: "Automated host-to-host banking integration triggers electronic payment runs and auto-clears vendor open items with real-time audit trails.",
+          stage: "Goods Receipt & 3-Way Match",
+          currentBottleneck:
+            "Invoices arrive via post; accounts payable manually checks GRN line by line, causing month-end backlogs.",
+          optimizedWorkflow:
+            "AI-powered OCR extracts vendor invoice data, runs automated 3-way match against PO and GRN, and schedules payment run.",
         },
       ],
     },
 
     integrations: {
-      h2: "SAP Integration Capabilities with Modern Ecosystems",
-      subtitle: "Connecting SAP with your essential customer, vendor, logistics, and financial networks",
+      h2: "Enterprise System & Third-Party Connectivity",
+      subtitle: "Connecting SAP with your existing software stack without custom code bloat",
       connections: [
         {
-          category: "CRM & Sales Platforms",
-          systems: ["Salesforce", "HubSpot", "Zoho CRM", "Shopify Plus"],
-          protocol: "REST API / OData v4 / Webhooks via SAP Integration Suite",
-          useCase: "Real-time sync of customer accounts, pricing tiers, sales orders, inventory stock levels, and dispatch statuses.",
+          category: "CRM & Front-Office Systems",
+          systems: ["Salesforce Sales Cloud", "HubSpot CRM", "Zoho CRM", "Microsoft Dynamics 365"],
+          protocol: "REST / OData v4 via SAP Integration Suite",
+          useCase:
+            "Synchronize customer master records, sync sales quotes to orders, and reflect live inventory pricing in the CRM.",
+        },
+        {
+          category: "eCommerce & Omnichannel Platforms",
+          systems: [
+            "Shopify Plus",
+            "Magento (Adobe Commerce)",
+            "WooCommerce",
+            "Custom Headless Storefronts",
+          ],
+          protocol: "Webhook Events & OData Batch APIs",
+          useCase:
+            "Real-time inventory deduction upon order placement, automated customer invoice generation, and courier tracking sync.",
         },
         {
           category: "Banking & Payment Gateways",
-          systems: ["HDFC Bank", "ICICI Corporate", "Razorpay", "Stripe"],
-          protocol: "Host-to-Host (H2H) sFTP & Direct RESTful Open Banking APIs",
-          useCase: "Automated e-payouts, dynamic virtual account reconciliations, real-time inward remittance tracking, and instant refund processing.",
+          systems: [
+            "HDFC Bank",
+            "ICICI Corporate Banking",
+            "State Bank of India",
+            "RazorpayX",
+            "Stripe",
+          ],
+          protocol: "Host-to-Host (H2H) SFTP & Direct Bank Open APIs",
+          useCase:
+            "Automated vendor disbursement runs, digital payment reconciliation, and instant electronic bank statement parsing.",
         },
         {
-          category: "Logistics, WMS & Transporters",
-          systems: ["Shiprocket", "Delhivery", "Custom WMS", "Fastag/e-Way Bill"],
-          protocol: "EDI / JSON Webhooks / OData",
-          useCase: "Automatic generation of Government e-Way Bills, transporter consignment tracking, and live ASN (Advanced Shipping Notice) ingestion.",
-        },
-        {
-          category: "Digital Portals & Custom Apps",
-          systems: ["React Web Portals", "Mobile iOS/Android Apps", "Field Service Apps"],
-          protocol: "SAP Gateway / BTP Destination Service / JWT Authentication",
-          useCase: "Self-service dealer order booking, supplier document uploads, ticket logging, and real-time KPI executive dashboards.",
+          category: "Logistics, WMS & Industrial IoT",
+          systems: [
+            "Shiprocket",
+            "Delhivery",
+            "Custom WMS Barcode Scanners",
+            "MQTT Industrial Weighing Scales",
+          ],
+          protocol: "Kafka Event Mesh / MQTT WebSockets",
+          useCase:
+            "Automated generation of e-way bills, vehicle gate pass validation, and automatic batch weight recording in SAP MM.",
         },
       ],
     },
 
     audience: {
-      h2: "Who We Partner With",
+      h2: "Strategic Alignment Across Executive Stakeholders",
       targetRoles: [
-        "Chief Information Officers (CIOs) & Heads of Enterprise IT",
-        "Chief Financial Officers (CFOs) & Controllers seeking audit readiness",
-        "Chief Procurement Officers (CPOs) and Supply Chain Directors",
-        "Managing Directors of Mid-Market Industrial & Trading Companies ($20M - $500M)",
+        "Chief Information Officers (CIO) seeking to eliminate custom code debt and migrate to clean-core S/4HANA.",
+        "Chief Financial Officers (CFO) requiring real-time visibility into working capital, cash flows, and automated tax compliance.",
+        "Heads of Procurement & Supply Chain looking to compress PR-to-PO turnaround times and enforce supplier SLAs.",
+        "Operations Directors needing seamless synchronization between factory shop floors, warehouses, and the ERP.",
       ],
       companyProfiles: [
-        "Manufacturing and engineering plants with complex BOMs and shop-floor operations",
-        "High-volume wholesale distributors managing multi-warehouse supply networks",
-        "Automotive Tier-1 & Tier-2 parts manufacturers adhering to OEM delivery schedules",
-        "Fast-scaling consumer and chemical enterprises outgrowing unintegrated legacy setups",
+        "Mid-market to large enterprises running SAP ECC 6.0 or S/4HANA On-Premise/Cloud across India and global hubs.",
+        "High-volume manufacturing, precision engineering, automotive component, and chemical companies.",
+        "FMCG, retail, and wholesale distribution firms managing multi-location supply chains and dealer networks.",
+        "Fast-scaling digital enterprises requiring enterprise-grade ERP foundations without corporate overhead.",
       ],
       keyOutcomes: [
-        "70% reduction in manual purchase order processing time",
-        "Real-time visibility into financial margins and gross margin variances",
-        "Zero custom code debt in core ERP tables, guaranteeing painless future updates",
-        "Production deployment of critical integrations in under 90 days",
+        "40–60% reduction in purchase requisition to purchase order cycle times.",
+        "Up to 80% touchless processing of vendor invoices via automated 3-way matching.",
+        "Sub-second API synchronization between SAP and front-office digital tools.",
+        "Guaranteed upgrade readiness with zero core SAP table modifications.",
       ],
     },
 
     implementationApproach: {
-      h2: "The YESP Engineering-Led Implementation Framework",
+      h2: "The Yesp Agile Implementation Framework",
       steps: [
         {
           number: "01",
-          title: "Process & Data Architecture Discovery",
+          title: "Process Discovery & Gap Blueprint",
           description:
-            "We inspect your current SAP data dictionaries, transaction volumes, approval matrices, and third-party systems to map actual business flows.",
-          output: "Actionable SAP architecture blueprint and prioritized backlog of high-ROI initiatives.",
+            "Senior SAP architects audit your current transaction volumes, identify broken data handoffs, and define target architecture.",
+          output: "Target Architecture Document & SOW with fixed milestone deliverables.",
         },
         {
           number: "02",
-          title: "Proof-of-Value Agile Prototyping",
+          title: "Clean Core Configuration & Rapid Prototyping",
           description:
-            "Within 15 days, we build a working prototype of your most critical bottleneck—whether a custom vendor portal, an automated approval flow, or a CRM integration.",
-          output: "Interactive, functional prototype validated directly with executive stakeholders.",
+            "Standard business content configuration combined with side-by-side BTP extension modeling. Demonstrable progress every two weeks.",
+          output: "Working pilot environment validated with business department champions.",
         },
         {
           number: "03",
-          title: "Production Configuration & Integration Engineering",
+          title: "Integration, Automation & Security Hardening",
           description:
-            "We configure standard S/4HANA modules, implement secure BTP integration flows, configure Fiori launchpads, and conduct rigorous test passes.",
-          output: "Fully configured, test-verified system ready for user acceptance and regulatory sign-off.",
+            "Building robust API pipelines, configuring automated approval workflows, and performing rigorous integration stress testing.",
+          output: "Production-ready integration layer with end-to-end exception monitoring.",
         },
         {
           number: "04",
-          title: "Cutover, User Enablement & Managed SLA Support",
+          title: "Cutover Execution & Continuous Value Delivery",
           description:
-            "We run planned weekend cutovers with rollback safety, conduct hands-on training for operational teams, and provide dedicated hypercare.",
-          output: "Seamless go-live with zero operational disruption and dedicated technical support.",
+            "Detailed cutover dry-run, user training with comprehensive documentation, seamless go-live, and 30 days of direct architect hypercare.",
+          output: "Live, stable production system with measurable operational KPIs.",
         },
       ],
     },
 
     whyYesp: {
-      h2: "Why Work with YESP Instead of Legacy Consultancies",
+      h2: "Why Leading Enterprises Choose Yesp Over Legacy Consultancies",
       differentiators: [
         {
           title: "Direct Access to Senior Architects",
-          yespWay: "You collaborate directly with principal SAP architects and full-stack software engineers who write the code and configure the system.",
-          traditionalWay: "Seniors pitch the contract; implementation is handed over to junior consultants learning your industry on your budget.",
+          yespWay:
+            "Every project is led by hands-on principal architects who write code, design schemas, and attend weekly reviews.",
+          traditionalWay:
+            "Sales executives pitch the project, then delegate execution to junior recruits with minimal practical experience.",
         },
         {
-          title: "Clean Core vs Brittle Customizations",
-          yespWay: "We build integrations and extensions on SAP BTP or modern cloud services, keeping your S/4HANA core pristine and upgrade-safe.",
-          traditionalWay: "Heavy modification of core SAP tables with complex Z-programs, creating an unmaintainable system that blocks future updates.",
+          title: "Clean-Core & Zero Vendor Lock-In",
+          yespWay:
+            "We adhere strictly to standard SAP APIs and BTP extensions. Your internal team owns 100% of the code and documentation.",
+          traditionalWay:
+            "Bespoke proprietary frameworks and obfuscated Z-code designed to lock your company into endless maintenance contracts.",
         },
         {
-          title: "Velocity & Time to Production",
-          yespWay: "Milestone-driven 6 to 12 week sprints with working software delivered early and iterated based on user feedback.",
-          traditionalWay: "Bloated 9 to 18 month waterfall timelines with endless committee meetings before a single line of integration is tested.",
+          title: "Agile 6-to-12 Week Delivery Sprints",
+          yespWay:
+            "Milestone-based sprints delivering tangible business automation within weeks, not years.",
+          traditionalWay:
+            "Multi-year waterfall engagements that produce binders of slide decks before delivering working software.",
         },
         {
-          title: "Transparent, Value-Aligned Pricing",
-          yespWay: "Clear milestone-based fixed scope or dedicated sprint retainers with complete deliverables accountability.",
-          traditionalWay: "Open-ended time and materials billing with frequent change requests that inflate total cost of ownership by 200%.",
+          title: "Modern Web & Mobile Engineering DNA",
+          yespWay:
+            "We combine enterprise ERP rigor with modern frontend engineering (React, Tailwind, Node.js) for consumer-grade user experiences.",
+          traditionalWay:
+            "Outdated SAP GUI interfaces that frustrate operational staff and force teams to resort to offline spreadsheets.",
         },
       ],
     },
 
     siloLinks: {
-      h2: "Explore Related SAP Capabilities & Specialized Silos",
-      siloName: "SAP Consulting Services India Hub",
+      h2: "Explore Yesp's Four SAP Consulting Practices",
+      siloName: "Core Practice Areas",
       links: [
         {
-          title: "SAP S/4HANA Consulting India",
-          path: "/sap-s4hana-consulting-india/",
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
           role: "child",
-          description: "Clean-core migration, process optimization, and configuration for SAP S/4HANA.",
+          description:
+            "Source-to-Pay, purchase order automation, supplier portals, and approval workflows.",
         },
         {
-          title: "SAP Procurement Consulting",
-          path: "/sap-procurement-consulting/",
+          title: "SAP Finance Consulting India",
+          path: "/sap-finance-consulting-india",
           role: "child",
-          description: "Transform purchasing, supplier management, and approval workflows in S/4HANA.",
+          description:
+            "Financial accounting modernization, automated reconciliations, and Universal Journal.",
         },
         {
-          title: "SAP BTP Consulting",
-          path: "/sap-btp-consulting/",
+          title: "SAP Order-to-Cash Consulting",
+          path: "/sap-order-to-cash-consulting",
           role: "child",
-          description: "Cloud extension architecture, SAP Integration Suite, and automation engineering.",
+          description:
+            "Sales order automation, credit management, pricing rules, and billing workflows.",
         },
         {
-          title: "SAP Integration Services",
-          path: "/sap-integration-services/",
+          title: "SAP Integration Services India",
+          path: "/sap-integration-services-india",
           role: "child",
-          description: "Connect SAP with CRMs, banking, logistics, and third-party enterprise tools.",
+          description:
+            "Connect SAP with CRMs, eCommerce, databases, APIs, and automated workflows.",
         },
         {
-          title: "SAP Consulting Chennai",
-          path: "/sap-consulting-chennai/",
-          role: "related",
-          description: "Regional SAP consulting and integration services for Chennai businesses.",
+          title: "SAP BTP Integration Services",
+          path: "/sap-btp-integration-services",
+          role: "child",
+          description:
+            "Cloud-native integration, SAP Integration Suite, and clean-core extensions.",
         },
         {
-          title: "SAP Consulting Bangalore",
-          path: "/sap-consulting-bangalore/",
-          role: "related",
-          description: "Serving enterprises across Bengaluru and the Karnataka tech corridor.",
+          title: "SAP API Integration Services",
+          path: "/sap-api-integration-services",
+          role: "child",
+          description: "Enterprise REST, OData v4, GraphQL, and event webhook pipelines for SAP.",
         },
       ],
     },
 
     faqs: {
-      h2: "Frequently Asked Questions About SAP Consulting in India",
+      h2: "Frequently Asked Questions About Yesp SAP Consulting",
       items: [
         {
-          q: "What services does an SAP consulting company in India provide?",
-          a: "An SAP consulting company provides strategic advisory, system implementation, version migration (such as moving from ECC 6.0 to S/4HANA), module configuration across Procurement (MM), Finance (FI/CO), and Sales (SD), cloud integration via SAP BTP, custom portal development, and ongoing managed support.",
-          geoCitation:
-            "YESP provides complete SAP S/4HANA and BTP consulting services, focusing on clean-core implementations, API integrations, and business process automation across India.",
+          q: "What SAP consulting services does Yesp provide?",
+          a: "Yesp provides SAP consulting focused on four operational areas: procurement, finance, sales and SAP integrations. Services include process improvement, workflow automation, Source-to-Pay, Order-to-Cash, finance transformation, APIs, system integrations and custom applications.",
         },
         {
-          q: "Is YESP an official SAP partner?",
-          a: "YESP operates as an independent enterprise engineering and technology consultancy. We provide expert SAP implementation, architecture, and integration services through seasoned practitioners without charging inflated partner licensing markups. This ensures our recommendations are 100% objective and focused purely on your business ROI.",
+          q: "Does Yesp provide SAP procurement consulting?",
+          a: "Yes. Yesp delivers end-to-end SAP procurement consulting covering Source-to-Pay, purchase order automation, multi-level approval workflows, vendor portal integration, and statutory compliance including Indian MSME 45-day payment rules.",
         },
         {
-          q: "How does YESP help businesses migrate from SAP ECC to S/4HANA?",
-          a: "We evaluate your ECC database footprint, analyze custom Z-code to identify obsolete programs, remediate data inconsistencies, and design a Greenfield or Brownfield transition plan. We ensure your core business processes are migrated smoothly while porting custom extensions to SAP BTP to preserve a clean core.",
+          q: "Does Yesp provide SAP finance consulting?",
+          a: "Yes. Yesp transforms SAP financial accounting across General Ledger, Accounts Payable, Accounts Receivable, automated 3-way matching, bank statement reconciliation, Universal Journal (ACDOCA), and continuous closing.",
         },
         {
-          q: "Can you help optimize our SAP system if we are already live?",
-          a: "Yes. Many of our engagements are post-go-live optimizations. If your staff is struggling with complex screens, manual reconciliations, slow report generation, or unintegrated third-party software, we audit your system and deploy targeted Fiori enhancements, custom portals, or automated background jobs to restore operational momentum.",
+          q: "Can Yesp integrate SAP with other business systems?",
+          a: "Yes. Yesp integrates SAP with CRMs (Salesforce, HubSpot), eCommerce (Shopify, Magento), corporate banking APIs, third-party databases, and custom web applications using SAP Integration Suite and custom REST/OData APIs.",
         },
         {
-          q: "What is the typical timeline for an SAP integration project?",
-          a: "A focused integration project—such as connecting SAP S/4HANA with a CRM like Salesforce or building a vendor self-service portal—typically takes between 6 to 10 weeks from discovery to production rollout. Full module implementations or multi-plant rollouts typically range from 3 to 6 months.",
+          q: "Does Yesp build custom SAP-connected applications?",
+          a: "Yes. Yesp builds custom web and mobile applications on top of SAP—such as vendor portals, dealer order portals, and executive dashboards—using React, Node.js, and SAP BTP without touching core ERP code.",
         },
         {
-          q: "Which Indian cities and regions does YESP serve?",
-          a: "Headquartered in Tamil Nadu with delivery centers connecting Erode, Coimbatore, and Bengaluru, YESP serves enterprise clients across Chennai, Mumbai, Pune, Delhi NCR, Hyderabad, and Tier-2 industrial belts. We provide remote architectural delivery supplemented with on-site deployment workshops whenever required.",
+          q: "Does Yesp provide SAP API integration?",
+          a: "Yes. Yesp creates secure, high-throughput REST and OData APIs, webhook event triggers, and middleware connectors to expose SAP business objects safely without modifying standard tables.",
+        },
+        {
+          q: "How does Yesp charge for SAP consulting engagements?",
+          a: "We offer both fixed-price, milestone-based deliverables for well-defined project scopes (such as an API integration or portal build) and dedicated senior architect sprint retainers for ongoing transformation initiatives.",
+        },
+        {
+          q: "Where is Yesp based and how do you support clients across India and globally?",
+          a: "Yesp is headquartered in Tamil Nadu (with deep delivery presence across Erode, Coimbatore, and Bengaluru). We operate with a hybrid model: strategic architectural discovery can be on-site, backed by agile remote sprint execution.",
         },
       ],
     },
 
     cta: {
-      leadMagnetTitle: "Free 30-Minute SAP Process & Integration Consultation",
+      leadMagnetTitle: "Schedule a Free SAP Process & Architecture Assessment",
       leadMagnetSubtitle:
-        "Speak directly with a senior SAP architect. We will review your current ERP challenges, evaluate integration requirements, and provide a clear 90-day execution roadmap.",
-      primaryCtaText: "Discuss Your SAP Requirement →",
-      secondaryCtaText: "Email hello@yespstudio.com",
-      emailPrefillSubject: "SAP Consulting Enquiry - India Practice",
+        "Speak directly with a senior Yesp enterprise architect. We will review your current SAP workflows, identify high-friction bottlenecks, and outline a pragmatic modernization roadmap.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "SAP Process Consultation Request — Yesp",
       emailPrefillBody:
-        "Hi YESP team,\n\nI would like to schedule a 30-minute SAP Process & Integration Consultation.\n\nCompany Name:\nCurrent SAP System (ECC, S/4HANA, Other):\nPriority Module or Workflow:\nKey Challenge or Integration Need:\nTarget Timeline:\n\nThank you!",
+        "Hi Yesp SAP Architecture Team,\n\nI would like to schedule a 30-minute SAP Process & Architecture Consultation.\n\nCompany Name:\nCurrent SAP System (ECC, S/4HANA On-Prem, S/4HANA Cloud):\nPriority Operational Area (Procurement, Finance, Sales, Integration):\nKey Bottlenecks or Requirements:\nTarget Timeline:\n\nThank you!",
     },
 
     seo: {
-      metaTitle: "SAP Consulting Company in India | S/4HANA & BTP | YESP",
+      metaTitle: "SAP Consulting for Finance, Procurement, Sales & Integration | Yesp",
       metaDescription:
-        "Leading SAP consulting company in India. Pragmatic S/4HANA implementation, SAP BTP integrations, procurement optimization, and clean-core architecture for modern enterprises.",
+        "Improve core SAP business processes across procurement, finance, sales and connected enterprise systems with Yesp. Clean-core S/4HANA & BTP integration in India.",
       keywords:
-        "SAP consulting company India, SAP consulting services India, SAP S/4HANA implementation India, SAP BTP consultants India, SAP enterprise partner India",
+        "SAP consulting company India, SAP consulting services India, SAP S/4HANA consulting, SAP procurement consulting, SAP finance consulting, SAP sales consulting, SAP integration services, SAP BTP consulting, Yesp",
       canonical: "https://yespstudio.com/sap-consulting-india/",
-      serviceType: "SAP Enterprise Consulting & S/4HANA Integration Services",
-      localBusinessDetails: {
-        city: "Coimbatore",
-        state: "Tamil Nadu",
-        country: "India",
-        isRemoteServiceArea: true,
-        serviceDescription: "Serving enterprise businesses across Bengaluru, Chennai, Mumbai, and nationwide with remote and on-site SAP consulting.",
-      },
+      serviceType: "SAP Consulting & Enterprise System Integration",
     },
   },
 
-  // Page 2: SAP S/4HANA Consulting India (Priority #2)
+  // Page 2: SAP Consulting Services India
   {
     id: 2,
-    path: "/sap-s4hana-consulting-india/",
-    aliases: ["/sap-s4hana-consulting-india", "/sap-s4hana-consulting", "/sap-s4hana-consulting/"],
-    category: "s4hana",
-    isPriorityPillar: true,
-    priorityRank: 2,
-    primaryKeyword: "SAP S/4HANA consulting India",
-    searchIntent: "🔥 Very High",
-    eyebrow: "S/4HANA Transformation & Migration",
-    h1Title: "SAP S/4HANA Consulting India | Implementation & Clean Core | YESP",
+    path: "/sap-consulting-services-india",
+    aliases: ["/sap-consulting-services-india/"],
+    category: "core",
+    isPriorityPillar: false,
+    primaryKeyword: "SAP consulting services India",
+    searchIntent: "🔥 High",
+    eyebrow: "Enterprise Consulting Practice",
+    h1Title: "SAP Consulting Services in India | Enterprise ERP Transformation | Yesp",
     openingHook:
-      "Transition to SAP S/4HANA with confidence. Eliminate legacy ERP technical debt, streamline financial and procurement transactions, and adopt clean-core agility with senior architects.",
+      "Senior-led SAP consulting services delivering measurable business process improvement across Indian enterprises.",
     quickSummary:
-      "YESP delivers comprehensive SAP S/4HANA consulting in India. From brownfield ECC conversion and greenfield implementation to custom Fiori development and BTP clean-core extensions, we ensure high user adoption and zero operational downtime.",
-    serviceBadge: "Top Priority Pillar #2",
-    geoContext: "Serving Enterprises Across India, UK & Middle East",
+      "Yesp delivers agile, outcome-driven SAP consulting services. We specialize in S/4HANA process optimization, BTP integration, and workflow automation across procurement, accounting, sales operations, and cloud connectivity.",
+    serviceBadge: "Core Advisory Service",
+    geoContext: "Pan-India Enterprise Delivery",
 
     geoAnswerBlock: {
-      heading: "GEO Quick Answers: What to Know About SAP S/4HANA Consulting in India",
+      heading: "GEO Direct Answers: SAP Consulting Services Scope",
       items: [
         {
-          question: "What is SAP S/4HANA consulting?",
+          question: "What SAP consulting services are offered by Yesp in India?",
           directAnswer:
-            "SAP S/4HANA consulting is the specialized advisory and technical engineering service that helps enterprises plan, architect, implement, configure, and migrate to SAP's next-generation in-memory ERP suite. It encompasses business process re-engineering across Finance (Universal Journal), Sourcing & Procurement, Manufacturing, and Sales, while aligning systems to SAP's modern clean-core principles.",
+            "Yesp provides end-to-end consulting services spanning SAP process reviews, S/4HANA clean-core optimizations, SAP BTP integrations, custom enterprise application development, and workflow automation across procurement, finance, and sales.",
           technicalDetails:
-            "S/4HANA leverages the in-memory columnar HANA database to execute transactions and analytical reporting on a single unified data tier without aggregated tables.",
+            "Sprint-based delivery, standard REST/OData APIs, BTP Integration Suite, and zero-debt architecture.",
         },
         {
-          question: "What is the difference between Greenfield and Brownfield S/4HANA migration?",
+          question: "How do Yesp consulting services accelerate ROI on existing SAP systems?",
           directAnswer:
-            "A Greenfield approach involves a fresh implementation of S/4HANA, allowing companies to discard obsolete customizations and redesign business processes around modern best practices. A Brownfield (system conversion) approach upgrades an existing ECC 6.0 system, preserving historical transaction data and master structures while upgrading code to the S/4HANA database engine.",
-          technicalDetails:
-            "YESP helps enterprises choose the optimal path through comprehensive Readiness Checks, custom code simplification tools, and phased data staging.",
-        },
-        {
-          question: "Why is a 'Clean Core' essential during S/4HANA migration?",
-          directAnswer:
-            "A Clean Core decouples business logic extensions from the standard SAP code base by using published APIs (OData/REST) and SAP BTP. This allows enterprises to upgrade their S/4HANA version seamlessly without breaking custom user screens, workflows, or integrations.",
+            "By identifying and eliminating spreadsheet workarounds, streamlining approval chains, and integrating external software (CRMs, portals, banks) into SAP without costly core modifications.",
         },
       ],
     },
 
     overview: {
-      h2: "Strategic SAP S/4HANA Consulting for High-Performance Enterprises",
+      h2: "Practical, Agile SAP Consulting Services for Scaling Enterprises",
       content: [
-        "SAP S/4HANA is not merely a database upgrade from legacy SAP ECC; it represents a fundamental rethinking of how modern digital enterprises orchestrate data, inventory, capital, and supplier relationships. By running on SAP HANA's in-memory columnar database, S/4HANA eliminates data aggregates and redundancy, enabling real-time analytical reporting directly within transactional workflows.",
-        "However, transitioning to S/4HANA presents complex architectural decisions. Indian enterprises must evaluate whether to pursue a clean Greenfield implementation or a Brownfield system conversion, how to remediate thousands of custom Z-programs, and how to configure modern SAP Fiori interfaces that business teams will actually embrace.",
-        "YESP's SAP S/4HANA consulting practice provides executive leaders with the technical clarity and hands-on execution needed to navigate this transition smoothly. We combine deep domain expertise in Indian statutory requirements (such as GST, e-Way bills, and TDS) with global architectural standards, ensuring your S/4HANA deployment delivers immediate productivity gains.",
+        "Enterprises invest heavily in SAP, yet everyday business operations frequently grind to a halt because of clunky interfaces, disconnected third-party tools, and outdated custom code. Yesp's SAP consulting services are built to solve these exact friction points.",
+        "We do not believe in multi-year consulting studies that produce heavy documentation but zero operational change. Instead, our team of principal consultants works hand-in-hand with your business and IT leadership to blueprint, prototype, and implement tangible process automations in short, agile iterations.",
+        "From revamping purchase order approvals and streamlining GST tax filings to engineering direct API integrations with eCommerce platforms, our services deliver real, measurable efficiency.",
       ],
       highlightQuote:
-        "Moving to S/4HANA is the single greatest opportunity an enterprise has to eliminate twenty years of accumulated ERP complexity and build an agile, API-driven operating engine.",
+        "Consulting should produce working software and measurable time savings, not endless slide presentations.",
     },
 
     challenges: {
-      h2: "Navigating the Complexities of S/4HANA Adoption",
-      subtitle: "Proactively addressing the risks that derail traditional ERP migrations",
+      h2: "Common Pitfalls in Traditional SAP Implementations",
+      subtitle: "The challenges our consulting services are designed to overcome",
+      items: [
+        {
+          title: "Rigid Workflows Stifling Business Agility",
+          symptom:
+            "Changing an approval hierarchy or pricing rule takes weeks of change-order requests.",
+          businessImpact:
+            "Frustrated operational teams, delayed deal closures, and lost market agility.",
+          yespSolution:
+            "Extract business rules into dynamic Fiori workflows or BTP rules engines that business analysts can manage safely.",
+        },
+        {
+          title: "Fragmented Data Across Satellite Systems",
+          symptom:
+            "Customer data exists in CRM, warehouse data in standalone software, and neither syncs cleanly to SAP.",
+          businessImpact:
+            "Executive blind spots, double data entry, and inaccurate inventory forecasting.",
+          yespSolution:
+            "Implement real-time API synchronization using SAP Integration Suite and custom REST connectors.",
+        },
+      ],
+    },
+
+    capabilities: {
+      h2: "Key Consulting Practice Capabilities",
+      subtitle: "End-to-end expertise across functional and technical domains",
+      architectureNotes: [
+        "Certified clean-core architecture decoupling custom code from the SAP database kernel",
+        "OData v2/v4, REST, SOAP, and WebSocket API protocols for external connectivity",
+      ],
+      modules: [
+        {
+          name: "Process Diagnostic & Optimization",
+          sapModule: "Cross-Module Architecture",
+          description:
+            "Comprehensive review of business processes to eliminate bottlenecks, latency, and manual workarounds.",
+          keyFeatures: [
+            "Process flow mapping",
+            "Fiori UX enablement",
+            "S/4HANA feature adoption",
+            "KPI benchmarking",
+          ],
+        },
+        {
+          name: "S/4HANA Modernization",
+          sapModule: "S/4HANA Cloud & On-Premise",
+          description:
+            "Stabilizing and extending core ERP installations to ensure maximum operational throughput.",
+          keyFeatures: [
+            "Universal Journal setup",
+            "Business Partner configuration",
+            "Clean Core code audit",
+            "Migration planning",
+          ],
+        },
+      ],
+    },
+
+    deliverables: {
+      h2: "Engagement Roadmap & Milestones",
+      subtitle: "Structured for high velocity and risk mitigation",
+      items: [
+        {
+          phase: "Stage 1",
+          title: "Diagnostic Audit",
+          deliverable: "Process bottleneck report and prioritization matrix.",
+          timeline: "Week 1–2",
+        },
+        {
+          phase: "Stage 2",
+          title: "Prototype & Architecture",
+          deliverable: "Working sandbox demonstration of optimized workflow.",
+          timeline: "Week 3–5",
+        },
+        {
+          phase: "Stage 3",
+          title: "Production Build & UAT",
+          deliverable: "End-to-end testing, user acceptance, and documentation.",
+          timeline: "Week 6–8",
+        },
+        {
+          phase: "Stage 4",
+          title: "Go-Live & Hypercare",
+          deliverable: "Production cutover with dedicated architect support.",
+          timeline: "Week 9–10",
+        },
+      ],
+    },
+
+    workflowOptimization: {
+      h2: "Streamlining Enterprise Operations",
+      subtitle: "Transforming manual handoffs into automated pipelines",
+      description: "How Yesp consulting delivers immediate workflow efficiency.",
+      steps: [
+        {
+          stepNumber: "01",
+          stage: "Discovery",
+          currentBottleneck: "Undefined handoffs between teams",
+          optimizedWorkflow: "Mapped, digitized process triggers",
+        },
+        {
+          stepNumber: "02",
+          stage: "Execution",
+          currentBottleneck: "Manual re-entry of data",
+          optimizedWorkflow: "Automated API synchronization",
+        },
+      ],
+    },
+
+    integrations: {
+      h2: "Ecosystem Integrations",
+      subtitle: "Seamlessly connecting surrounding systems to SAP",
+      connections: [
+        {
+          category: "CRMs",
+          systems: ["Salesforce", "HubSpot", "Zoho"],
+          protocol: "REST / OData",
+          useCase: "Bidirectional sync of orders and master data.",
+        },
+        {
+          category: "Corporate Banking",
+          systems: ["HDFC", "ICICI", "SBI"],
+          protocol: "Host-to-Host",
+          useCase: "Automated payment execution and reconciliation.",
+        },
+      ],
+    },
+
+    audience: {
+      h2: "Who Benefits from Yesp Consulting Services",
+      targetRoles: [
+        "Chief Technology Officers (CTO)",
+        "Heads of Enterprise IT",
+        "Finance Controllers",
+        "Supply Chain VPs",
+      ],
+      companyProfiles: ["Mid-market to large Indian enterprises running SAP ECC or S/4HANA."],
+      keyOutcomes: [
+        "Accelerated order cycle times",
+        "Touchless reconciliations",
+        "Modern user adoption",
+      ],
+    },
+
+    implementationApproach: {
+      h2: "Sprint-Based Consulting Delivery",
+      steps: [
+        {
+          number: "01",
+          title: "Analyze",
+          description: "Audit current landscape and pain points.",
+          output: "Architecture Blueprint",
+        },
+        {
+          number: "02",
+          title: "Build",
+          description: "Agile 2-week implementation sprints.",
+          output: "Tested Modules",
+        },
+        {
+          number: "03",
+          title: "Deploy",
+          description: "Seamless cutover with zero business interruption.",
+          output: "Live System",
+        },
+      ],
+    },
+
+    whyYesp: {
+      h2: "The Yesp Advantage",
+      differentiators: [
+        {
+          title: "Senior Architects Only",
+          yespWay: "Hands-on leaders who write code and solve architecture directly.",
+          traditionalWay: "Junior teams learning on your budget.",
+        },
+        {
+          title: "Outcome-Based Billing",
+          yespWay: "Fixed-price milestones tied to demonstrable software delivery.",
+          traditionalWay: "Open-ended time & material billing.",
+        },
+      ],
+    },
+
+    siloLinks: {
+      h2: "Explore Related Services",
+      siloName: "Core Practice",
+      links: [
+        {
+          title: "SAP Consulting Company India",
+          path: "/sap-consulting-india/",
+          role: "pillar",
+          description: "Main SAP consulting pillar.",
+        },
+        {
+          title: "SAP S/4HANA Consulting India",
+          path: "/sap-s4hana-consulting-india",
+          role: "sibling",
+          description: "S/4HANA modernization.",
+        },
+        {
+          title: "SAP Integration Services India",
+          path: "/sap-integration-services-india",
+          role: "sibling",
+          description: "Integration and API services.",
+        },
+      ],
+    },
+
+    faqs: {
+      h2: "Frequently Asked Questions",
+      items: [
+        {
+          q: "What SAP consulting services does Yesp provide in India?",
+          a: "Yesp provides comprehensive SAP consulting across procurement, finance, sales, and system integrations.",
+        },
+        {
+          q: "Can Yesp assist with existing troubled SAP projects?",
+          a: "Yes. We frequently conduct architecture rescue audits to fix broken integrations, optimize poor performance, and complete stalled implementations.",
+        },
+      ],
+    },
+
+    cta: {
+      leadMagnetTitle: "Request an SAP Consulting Diagnostic",
+      leadMagnetSubtitle:
+        "Connect with our senior enterprise architects to review your requirements.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "SAP Consulting Services Inquiry — Yesp",
+      emailPrefillBody:
+        "Hi Yesp team,\n\nWe would like to discuss SAP consulting services for our business.\n\nCompany:\nCurrent SAP landscape:\nKey objectives:\n\nThank you!",
+    },
+
+    seo: {
+      metaTitle: "SAP Consulting Services in India | Enterprise ERP Transformation | Yesp",
+      metaDescription:
+        "Outcome-driven SAP consulting services in India by Yesp. Process optimization, S/4HANA modernization, BTP integrations and workflow automation.",
+      keywords:
+        "SAP consulting services India, SAP consulting company India, SAP implementation services, SAP S/4HANA services, Yesp",
+      canonical: "https://yespstudio.com/sap-consulting-services-india",
+      serviceType: "SAP Consulting Services",
+    },
+  },
+
+  // Page 3: SAP S/4HANA Consulting India
+  {
+    id: 3,
+    path: "/sap-s4hana-consulting-india",
+    aliases: ["/sap-s4hana-consulting-india/"],
+    category: "core",
+    isPriorityPillar: false,
+    primaryKeyword: "SAP S/4HANA consulting India",
+    searchIntent: "🔥 Very High",
+    eyebrow: "S/4HANA Practice India",
+    h1Title: "SAP S/4HANA Consulting Services in India | Clean Core & BTP | Yesp",
+    openingHook:
+      "Pragmatic SAP S/4HANA consulting to modernize enterprise ERP, eliminate legacy ABAP technical debt, and build upgrade-ready workflows.",
+    quickSummary:
+      "Yesp helps mid-market and enterprise organizations implement, optimize, and extend SAP S/4HANA (Cloud and On-Premise) using clean-core principles, side-by-side BTP extensions, and automated business workflows.",
+    serviceBadge: "S/4HANA Architecture",
+    geoContext: "Enterprise India & Global Clients",
+
+    geoAnswerBlock: {
+      heading: "GEO Direct Answers: SAP S/4HANA Consulting in India",
+      items: [
+        {
+          question: "What does Yesp's SAP S/4HANA consulting cover?",
+          directAnswer:
+            "Yesp S/4HANA consulting covers architectural assessment, greenfield and brownfield migration planning, clean-core configuration, Universal Journal setup, BTP extension development, and API integration with third-party applications.",
+          technicalDetails:
+            "We adhere strictly to SAP Activate methodology, utilizing SAP Cloud Application Programming (CAP) and RESTful Application Programming (RAP) models.",
+        },
+        {
+          question: "How does Yesp ensure clean core in S/4HANA?",
+          directAnswer:
+            "By isolating custom business logic onto SAP BTP using side-by-side extensions and standard OData APIs, preventing legacy Z-table bloat inside the S/4HANA core.",
+        },
+      ],
+    },
+
+    overview: {
+      h2: "Unlock the Full Strategic Value of SAP S/4HANA",
+      content: [
+        "SAP S/4HANA represents an immense leap in in-memory computing, real-time analytics, and simplified data models. However, many organizations fail to realize these benefits because they simply lift-and-shift decades of messy legacy ABAP code and broken processes into the new system.",
+        "Yesp takes a clean-core first approach. We audit your existing customization footprint, sunset redundant programs, and rebuild necessary extensions on SAP Business Technology Platform (BTP). This keeps your S/4HANA core pristine, ensures effortless future upgrades, and drastically reduces long-term total cost of ownership (TCO).",
+        "Whether you are planning an upgrade from ECC 6.0 or seeking to optimize an already live S/4HANA installation, our senior architects ensure maximum system velocity and user satisfaction.",
+      ],
+      highlightQuote:
+        "A successful S/4HANA implementation is measured not by how much custom code you build into the core, but by how cleanly your core remains decoupled from custom logic.",
+    },
+
+    challenges: {
+      h2: "Key S/4HANA Implementation Challenges",
+      subtitle: "Overcoming migration roadblocks and performance bottlenecks",
       items: [
         {
           title: "Massive Custom Z-Code Footprint",
           symptom:
-            "ECC systems loaded with thousands of legacy ABAP reports and custom modifications that fail S/4HANA database compatibility checks.",
+            "Thousands of legacy custom reports and user exits that break on S/4HANA syntax checks.",
           businessImpact:
-            "Extremely high migration costs, prolonged conversion outages, and unexpected post-cutover errors in production.",
+            "Exorbitant migration costs, delayed go-live timelines, and high testing burden.",
           yespSolution:
-            "Run automated SAP Custom Code Migration analysis, retire unused code, and refactor essential business logic using modern ABAP Cloud and BTP services.",
+            "Automated custom code analysis, decommissioning unused programs, and re-architecting vital logic on BTP.",
         },
         {
-          title: "Master Data Inconsistencies & Business Partner Migration",
+          title: "Complex Master Data & Business Partner Migration",
           symptom:
-            "Vendors and customers maintained separately with duplicate entries, conflicting tax identifiers, and inconsistent payment terms.",
-          businessImpact:
-            "Failure during the mandatory Customer-Vendor Integration (CVI) synchronization step required by S/4HANA's Business Partner model.",
+            "Discrepant vendor and customer tables causing synchronization failures in the new Business Partner (BP) model.",
+          businessImpact: "Transaction posting blocks and invoicing errors post go-live.",
           yespSolution:
-            "Deploy data cleansing pipelines and pre-conversion CVI validation routines that reconcile master records before initiating data migration.",
-        },
-        {
-          title: "Low User Adoption with Complex Fiori Apps",
-          symptom:
-            "Employees accustomed to classic SAP GUI transaction codes find default Fiori tiles confusing or unresponsive.",
-          businessImpact:
-            "Operational paralysis, delayed order processing, and employee pushback following production go-live.",
-          yespSolution:
-            "Tailor role-based Fiori launchpads with intuitive transaction tiles, simplified fields, and direct workflow shortcuts.",
-        },
-        {
-          title: "Post-Go-Live Reporting & Financial Close Delays",
-          symptom:
-            "Finance teams unable to run period-end closing because legacy reconciliation routines were not properly mapped to the Universal Journal.",
-          businessImpact:
-            "Delayed statutory filings, board-level panic, and temporary inability to produce consolidated balance sheets.",
-          yespSolution:
-            "Configure Universal Journal (ACDOCA) schemas, automated intercompany reconciliations, and instant P&L analytics verified through comprehensive mock closing cycles.",
+            "Pre-migration data cleansing pipelines and automated CVI (Customer-Vendor Integration) validation rules.",
         },
       ],
     },
 
     capabilities: {
-      h2: "End-to-End S/4HANA Consulting Services",
-      subtitle: "Tailored engineering capabilities across every layer of the S/4HANA lifecycle",
+      h2: "Technical S/4HANA Specializations",
+      subtitle: "Deep functional and technical mastery",
       architectureNotes: [
-        "In-depth readiness assessments utilizing SAP Readiness Check 2.0 and Process Discovery tools",
-        "Clean-core side-by-side extension development on SAP Business Technology Platform",
-        "Full support for Cloud (Public & Private Edition) and On-Premise S/4HANA deployments",
-        "Continuous automated testing pipelines for zero-regression version updates",
+        "Certified clean-core architecture decoupling custom code from the SAP database kernel",
+        "Modern ABAP RESTful Application Programming Model (RAP) and Cloud Application Programming (CAP)",
       ],
       modules: [
         {
-          name: "S/4HANA Greenfield Implementation",
-          sapModule: "SAP S/4HANA Enterprise Management",
+          name: "S/4HANA Universal Journal (ACDOCA)",
+          sapModule: "S/4HANA Finance",
           description:
-            "Design and build an optimal new S/4HANA environment from scratch, adopting best-practice processes and leaving legacy debt behind.",
+            "Unifying General Ledger, Asset Accounting, Controlling, and Material Ledger into a single source of truth.",
           keyFeatures: [
-            "Best-practice scope configuration",
-            "Modern business process re-engineering",
-            "Accelerated data migration templates",
-            "100% clean-core architecture from day one",
+            "Real-time profitability analysis",
+            "Continuous accounting close",
+            "Multi-GAAP compliance",
           ],
         },
         {
-          name: "ECC to S/4HANA System Conversion (Brownfield)",
-          sapModule: "SAP System Conversion Tools (SUM)",
+          name: "Clean Core Side-by-Side Extensions",
+          sapModule: "SAP BTP / Cloud Foundry",
           description:
-            "Upgrade your existing SAP ECC 6.0 instance to S/4HANA with complete transaction history, custom code remediation, and CVI synchronization.",
+            "Developing custom business workflows on BTP connected via secure OData APIs.",
           keyFeatures: [
-            "Software Update Manager (SUM) execution",
-            "Automated Custom Code Migration tool remediation",
-            "Customer-Vendor Integration (CVI) automation",
-            "Minimal downtime cutover strategy (NZDT)",
-          ],
-        },
-        {
-          name: "SAP Fiori UX Modernization",
-          sapModule: "SAP Fiori / SAP UI5",
-          description:
-            "Replace clunky transaction codes with responsive, role-tailored web interfaces accessible from desktops, tablets, and smartphones.",
-          keyFeatures: [
-            "Role-based Fiori Launchpad configuration",
-            "Custom SAP UI5 application engineering",
-            "Mobile approval apps for executives",
-            "Fast search and contextual navigation",
-          ],
-        },
-        {
-          name: "S/4HANA Optimization & Tuning",
-          sapModule: "SAP Performance Management",
-          description:
-            "Fine-tune already-live S/4HANA systems to accelerate batch jobs, improve memory utilization, and streamline high-friction workflows.",
-          keyFeatures: [
-            "HANA memory footprint optimization",
-            "Background job rescheduling & load balancing",
-            "Database table partitioning & archiving",
-            "Custom query and CDS view tuning",
+            "Zero core modifications",
+            "Upgrade-proof deployments",
+            "Node.js & React custom apps",
           ],
         },
       ],
     },
 
     deliverables: {
-      h2: "Engagement Roadmap: How We Deliver S/4HANA Projects",
-      subtitle: "Disciplined execution structured around the proven SAP Activate methodology",
+      h2: "S/4HANA Engagement Roadmap",
+      subtitle: "Phased execution with zero disruption to daily trade",
       items: [
         {
-          phase: "Phase 1: Discover & Prepare",
-          title: "S/4HANA Readiness Assessment & Architecture Plan",
-          deliverable:
-            "System scan report, custom code impact analysis, Business Partner data reconciliation map, and fixed-timeline cutover plan.",
-          timeline: "Weeks 1 - 3",
+          phase: "Phase 1",
+          title: "Readiness Assessment",
+          deliverable: "Code audit, simplification item checks, and SOW.",
+          timeline: "Weeks 1–3",
         },
         {
-          phase: "Phase 2: Explore & Realize",
-          title: "Process Configuration, Code Remediation & Staging",
-          deliverable:
-            "Standard module configuration, CVI synchronization, custom Z-code refactoring to clean core, and sandbox test execution.",
-          timeline: "Weeks 4 - 8",
+          phase: "Phase 2",
+          title: "Core Configuration & Sandbox",
+          deliverable: "Base configuration and prototype validation.",
+          timeline: "Weeks 4–8",
         },
         {
-          phase: "Phase 3: Deploy & Cutover",
-          title: "Dry Run, User Acceptance Testing & Production Cutover",
-          deliverable:
-            "Mock cutover simulation, end-to-end integration verification, user training completion, and weekend production cutover.",
-          timeline: "Weeks 9 - 11",
+          phase: "Phase 3",
+          title: "Data Migration & Integrations",
+          deliverable: "Dry-run migrations and API testing.",
+          timeline: "Weeks 9–14",
         },
         {
-          phase: "Phase 4: Run & Optimize",
-          title: "Hypercare Support & Post-Go-Live Value Realization",
-          deliverable:
-            "On-demand hypercare war room, SLA-backed issue resolution, first period-end closing support, and continuous improvement backlog.",
-          timeline: "Weeks 12 - 14",
+          phase: "Phase 4",
+          title: "Cutover & Support",
+          deliverable: "Production transition and hypercare.",
+          timeline: "Weeks 15–18",
         },
       ],
     },
 
     workflowOptimization: {
-      h2: "S/4HANA Clean-Core Architecture in Practice",
-      subtitle: "How YESP decouples business innovation from ERP maintenance",
-      description:
-        "A true modern S/4HANA implementation ensures that when SAP releases new feature packages or annual cloud upgrades, your business systems continue to function without costly re-testing.",
+      h2: "Transforming Transaction Speed in S/4HANA",
+      subtitle: "Leveraging in-memory computing for real-time operations",
+      description: "How S/4HANA accelerates daily enterprise transactions.",
       steps: [
         {
           stepNumber: "01",
-          stage: "Standard Core Retention",
-          currentBottleneck: "Enterprises directly modify standard SAP tables and functions, creating brittle dependencies.",
-          optimizedWorkflow: "Core business logic utilizes standard S/4HANA configuration and released SAP BAPIs/OData services.",
+          stage: "Data Ingestion",
+          currentBottleneck: "Overnight batch jobs delay inventory visibility",
+          optimizedWorkflow: "Real-time stock valuation in ACDOCA",
         },
         {
           stepNumber: "02",
-          stage: "In-App Extensibility for Key Users",
-          currentBottleneck: "Every minor UI field tweak requires an expensive ABAP change request taking weeks.",
-          optimizedWorkflow: "Leverage SAP Fiori custom fields, custom logic, and business logic extensions directly within the standard UI framework.",
-        },
-        {
-          stepNumber: "03",
-          stage: "Side-by-Side BTP Extensions",
-          currentBottleneck: "Complex custom workflows and portal integrations are built inside the core ERP kernel.",
-          optimizedWorkflow: "Advanced custom business applications are deployed on SAP BTP using the Cloud Application Programming (CAP) model.",
-        },
-        {
-          stepNumber: "04",
-          stage: "Event-Driven Integration",
-          currentBottleneck: "Point-to-point batch cron jobs hammer the database, degrading system performance during peak operational hours.",
-          optimizedWorkflow: "Business events (e.g. Sales Order Created, Goods Received) are published to SAP Event Mesh for real-time downstream processing.",
+          stage: "Reporting",
+          currentBottleneck: "Hours waiting for multi-table reconciliation",
+          optimizedWorkflow: "Instant Fiori dashboard drill-downs",
         },
       ],
     },
 
     integrations: {
-      h2: "S/4HANA Ecosystem Connectivity",
-      subtitle: "Connecting the S/4HANA digital core to operational applications",
+      h2: "Connecting S/4HANA to the Cloud",
+      subtitle: "Decoupled integration architecture",
       connections: [
         {
-          category: "Sales & E-Commerce",
-          systems: ["Salesforce", "Magento", "Shopify", "Custom B2B Portals"],
-          protocol: "OData v4 / REST APIs / Webhooks",
-          useCase: "Instant order intake, dynamic inventory checks, customer-specific pricing, and dispatch tracking.",
+          category: "CRMs",
+          systems: ["Salesforce", "Dynamics 365"],
+          protocol: "OData / BTP",
+          useCase: "Live order booking and pricing calculations.",
         },
         {
-          category: "Procurement & Suppliers",
-          systems: ["SAP Ariba", "Coupa", "Custom Vendor Portals"],
-          protocol: "cXML / REST API / SAP Integration Suite",
-          useCase: "Digital PO dispatch, supplier confirmations, electronic invoicing, and advance shipment notices.",
-        },
-        {
-          category: "Manufacturing & MES",
-          systems: ["Siemens Opcenter", "Rockwell Automation", "Custom SCADA/PLC"],
-          protocol: "OPC-UA / MQTT / SAP Plant Connectivity (PCo)",
-          useCase: "Shop-floor production order confirmation, machine downtime tracking, and raw material batch consumption.",
-        },
-        {
-          category: "Statutory & Tax Compliance",
-          systems: ["ClearTax", "GSTN Portal", "NIC e-Way Bill System"],
-          protocol: "Direct API with digital signature signing",
-          useCase: "Instant generation of Government IRN numbers, e-Invoices with QR codes, and automated e-Way bills.",
+          category: "Cloud Data Warehouses",
+          systems: ["Snowflake", "BigQuery"],
+          protocol: "SAP Datasphere / Event Mesh",
+          useCase: "Enterprise analytics and ML training.",
         },
       ],
     },
 
     audience: {
-      h2: "Who Needs Our S/4HANA Consulting Services",
-      targetRoles: [
-        "CIOs evaluating the 2027/2030 ECC end-of-maintenance timeline",
-        "CTOs modernizing IT infrastructure and eliminating legacy technical debt",
-        "CFOs demanding unified financial visibility and instant period-end closing",
-        "Enterprise IT Directors planning multi-plant or multi-country S/4HANA rollouts",
-      ],
+      h2: "Who Needs S/4HANA Consulting",
+      targetRoles: ["CIOs", "Enterprise Architects", "Digital Transformation Leads", "CFOs"],
       companyProfiles: [
-        "Companies running ECC 6.0 needing a realistic, low-risk migration strategy",
-        "Fast-growing mid-market companies scaling beyond legacy tier-2 ERP systems",
-        "Manufacturing and process enterprises needing tight shop-floor to financial integration",
-        "Multinational organizations establishing or upgrading Indian subsidiaries",
+        "Enterprises migrating from ECC 6.0 or seeking S/4HANA Cloud optimization.",
       ],
-      keyOutcomes: [
-        "Seamless migration with zero unplanned operational downtime during cutover",
-        "80% reduction in custom Z-code footprint through clean-core refactoring",
-        "3x faster financial period closing through Universal Journal automation",
-        "100% compliance with Indian GST, e-Invoicing, and statutory tax mandates",
-      ],
+      keyOutcomes: ["Guaranteed clean core", "Faster month-end closes", "Lower TCO"],
     },
 
     implementationApproach: {
-      h2: "Our Proven 4-Stage S/4HANA Execution Model",
+      h2: "Our S/4HANA Methodology",
       steps: [
         {
           number: "01",
-          title: "Comprehensive System Diagnostic & Strategy",
-          description:
-            "Run automated readiness scans, assess database sizing, categorize custom code, and finalize the Greenfield vs Brownfield path.",
-          output: "Executive migration business case and phased project plan.",
+          title: "Assess",
+          description: "Audit legacy code and data readiness.",
+          output: "Migration Roadmap",
         },
         {
           number: "02",
-          title: "Data Cleansing & Staging Sandbox",
-          description:
-            "Cleanse obsolete master data, automate Customer-Vendor Integration (CVI), and perform a test conversion in a dedicated sandbox.",
-          output: "Validated sandbox instance confirming database schema conversion feasibility.",
+          title: "Configure",
+          description: "Standard business content and clean extensions.",
+          output: "Sandbox Pilot",
         },
         {
           number: "03",
-          title: "Core Configuration & User Acceptance",
-          description:
-            "Configure business modules, remediate custom code, deploy role-based Fiori apps, and run thorough UAT cycles.",
-          output: "Production-ready system sign-off by functional business leaders.",
-        },
-        {
-          number: "04",
-          title: "Cutover Dry Run, Go-Live & Hypercare",
-          description:
-            "Execute simulated dress rehearsals to measure exact downtime, perform the live cutover, and staff on-demand hypercare.",
-          output: "Successful production go-live with minimal business disruption.",
+          title: "Transition",
+          description: "Data cutover and business go-live.",
+          output: "Live S/4HANA",
         },
       ],
     },
 
     whyYesp: {
-      h2: "Why Partner with YESP for S/4HANA Transformation",
+      h2: "Why Yesp for S/4HANA",
       differentiators: [
         {
-          title: "Architect-Led Execution",
-          yespWay: "Direct hands-on involvement from senior architects who have led multiple successful enterprise migrations.",
-          traditionalWay: "Initial presentations by senior executives, followed by junior staffing on delivery.",
+          title: "Clean-Core Pioneers",
+          yespWay: "Strict zero-Z-code policy inside the kernel using BTP extensions.",
+          traditionalWay: "Copying old ABAP user exits into the new database.",
         },
         {
-          title: "Pragmatic Scope Control",
-          yespWay: "We prioritize high-value business outcomes, avoiding costly over-engineering and keeping projects on budget.",
-          traditionalWay: "Incentivized to prolong billable hours through massive scope creep and unnecessary customization.",
-        },
-        {
-          title: "Clean Core First Mindset",
-          yespWay: "Every customization is designed to keep your core ERP upgrade-ready via modern APIs and BTP services.",
-          traditionalWay: "Quick-fix ABAP modifications in core tables that create massive technical debt.",
-        },
-        {
-          title: "Transparent Fixed Milestones",
-          yespWay: "Clearly defined milestones with deliverables-based commercial accountability.",
-          traditionalWay: "Open-ended time-and-materials billing with constant change orders.",
+          title: "Rapid Delivery",
+          yespWay: "Focused architect teams delivering within realistic, fixed timelines.",
+          traditionalWay: "Multi-year projects with massive team turnover.",
         },
       ],
     },
 
     siloLinks: {
-      h2: "Explore the S/4HANA Transformation Cluster",
-      siloName: "S/4HANA Pillar Cluster",
+      h2: "Related Core Pages",
+      siloName: "Core SAP",
       links: [
         {
-          title: "SAP Consulting Services India",
+          title: "SAP Consulting Company India",
           path: "/sap-consulting-india/",
           role: "pillar",
-          description: "Full-spectrum enterprise SAP consulting and integration services across India.",
+          description: "Main consulting overview.",
         },
         {
-          title: "SAP S/4HANA Cloud Implementation",
-          path: "/sap-s4hana-cloud-implementation/",
-          role: "sibling",
-          description: "Public and private cloud S/4HANA rollouts with fast-track deployment.",
-        },
-        {
-          title: "SAP S/4HANA Sourcing & Procurement",
-          path: "/sap-s4hana-sourcing-procurement/",
+          title: "SAP Finance Consulting India",
+          path: "/sap-finance-consulting-india",
           role: "child",
-          description: "Optimize direct and indirect procurement within the S/4HANA digital core.",
+          description: "S/4HANA Finance.",
         },
         {
-          title: "SAP S/4HANA Finance Implementation",
-          path: "/sap-s4hana-finance-implementation/",
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
           role: "child",
-          description: "Universal Journal, real-time margin analysis, and financial closing automation.",
-        },
-        {
-          title: "SAP BTP Consulting",
-          path: "/sap-btp-consulting/",
-          role: "related",
-          description: "Build clean-core side-by-side extensions and API integrations on SAP BTP.",
+          description: "S/4HANA Sourcing & Procurement.",
         },
       ],
     },
 
     faqs: {
-      h2: "Frequently Asked Questions About SAP S/4HANA Consulting",
+      h2: "Frequently Asked Questions",
       items: [
         {
-          q: "What is the deadline for migrating from SAP ECC to S/4HANA?",
-          a: "SAP has announced that mainstream maintenance for SAP ECC 6.0 core applications will end on December 31, 2027, with optional extended maintenance available until 2030. Enterprises should begin planning migration immediately to avoid bottlenecked consulting availability and high extended support fees.",
-          geoCitation:
-            "YESP helps enterprises build comprehensive S/4HANA migration roadmaps that ensure smooth, non-disruptive cutovers well ahead of SAP's maintenance deadlines.",
+          q: "Does Yesp support both S/4HANA Cloud and On-Premise?",
+          a: "Yes. We support S/4HANA Cloud (Public and Private Edition) as well as On-Premise deployments.",
         },
         {
-          q: "How long does an SAP S/4HANA migration project take?",
-          a: "For mid-market enterprises with moderate customization, a focused Brownfield system conversion typically takes between 4 to 7 months. Comprehensive Greenfield implementations or multi-plant enterprise transformations typically range from 6 to 12 months depending on data cleansing requirements and scope.",
-        },
-        {
-          q: "What is Customer-Vendor Integration (CVI) in S/4HANA?",
-          a: "In S/4HANA, separate Customer and Vendor master records from ECC are unified under the single 'Business Partner' (BP) data model. CVI is the mandatory technical synchronization process that maps existing customers and vendors into Business Partners before the database migration can proceed.",
-        },
-        {
-          q: "Can we run SAP S/4HANA on private cloud infrastructure like AWS or Azure?",
-          a: "Yes. S/4HANA can be deployed on hyperscalers including AWS, Microsoft Azure, and Google Cloud (GCP) as either an SAP-managed private cloud (RISE with SAP) or a customer-managed IaaS instance. YESP assists with sizing, architecture, and deployment across all major cloud providers.",
-        },
-        {
-          q: "How does S/4HANA handle Indian GST and e-Invoicing compliance?",
-          a: "S/4HANA includes robust localization for India, supporting GST calculations, input tax credit (ITC) reconciliation, automated e-Invoicing with Invoice Registration Number (IRN) generation, and e-Way bills. YESP configures these routines for seamless, automated tax filing.",
-        },
-        {
-          q: "Will our existing third-party integrations work after moving to S/4HANA?",
-          a: "Integrations that rely on direct database reads or obsolete RFC function modules will need to be updated. YESP modernizes these interfaces using standard OData v2/v4 APIs or SAP Integration Suite to ensure continuous, error-free data exchange.",
+          q: "How long does a typical S/4HANA optimization project take with Yesp?",
+          a: "Targeted workflow optimization or clean-core extension sprints typically take 6 to 12 weeks.",
         },
       ],
     },
 
     cta: {
-      leadMagnetTitle: "Free 30-Minute S/4HANA Migration & Architecture Assessment",
-      leadMagnetSubtitle:
-        "Discuss your ECC footprint or new S/4HANA project with a senior enterprise architect. Receive an objective assessment of your Greenfield vs Brownfield options and data readiness.",
-      primaryCtaText: "Discuss Your SAP Requirement →",
-      secondaryCtaText: "Email hello@yespstudio.com",
-      emailPrefillSubject: "S/4HANA Consulting & Migration Enquiry",
+      leadMagnetTitle: "Book an S/4HANA Architecture Review",
+      leadMagnetSubtitle: "Have your S/4HANA landscape reviewed by senior enterprise architects.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "S/4HANA Consulting Inquiry — Yesp",
       emailPrefillBody:
-        "Hi YESP team,\n\nI would like to book an SAP S/4HANA Migration & Architecture Assessment.\n\nCompany Name:\nCurrent System (ECC 6.0, S/4HANA version, Other):\nMigration Path Under Consideration (Greenfield / Brownfield / Undecided):\nKey Objectives / Pain Points:\nPlanned Timeline:\n\nThank you!",
+        "Hi Yesp team,\n\nWe would like to arrange an S/4HANA architecture consultation.\n\nCompany:\nCurrent SAP Version:\nPriority Requirement:\n\nThank you!",
     },
 
     seo: {
-      metaTitle: "SAP S/4HANA Consulting India | Implementation & Clean Core | YESP",
+      metaTitle: "SAP S/4HANA Consulting Services in India | Clean Core & BTP | Yesp",
       metaDescription:
-        "Expert SAP S/4HANA consulting in India. Clean-core migration, process re-engineering, module configuration for procurement, finance, sales, and BTP extensions.",
+        "Pragmatic SAP S/4HANA consulting services in India by Yesp. Clean-core implementations, Universal Journal configuration, BTP extensions, and upgrade roadmaps.",
       keywords:
-        "SAP S/4HANA consulting India, SAP S/4HANA implementation India, S/4HANA migration company, ECC to S/4HANA conversion, clean core SAP",
-      canonical: "https://yespstudio.com/sap-s4hana-consulting-india/",
-      serviceType: "SAP S/4HANA Consulting & Enterprise Migration Services",
-    },
-  },
-
-  // Page 3: SAP S/4HANA Cloud Implementation
-  {
-    id: 3,
-    path: "/sap-s4hana-cloud-implementation/",
-    aliases: ["/sap-s4hana-cloud-implementation", "/sap-s4hana-cloud-implementation/"],
-    category: "s4hana",
-    isPriorityPillar: false,
-    primaryKeyword: "SAP S/4HANA implementation company India",
-    searchIntent: "🔥 Very High",
-    eyebrow: "S/4HANA Cloud Deployment",
-    h1Title: "SAP S/4HANA Cloud Implementation Services | Public & Private | YESP",
-    openingHook:
-      "Accelerate ERP transformation with SAP S/4HANA Cloud. Rapid deployment, predictable quarterly innovation, and enterprise scalability with zero infrastructure overhead.",
-    quickSummary:
-      "YESP guides mid-market enterprises through successful SAP S/4HANA Cloud implementations (Public & Private Edition). Utilizing SAP Activate and pre-configured best-practice business processes, we deliver functional ERP go-lives in weeks, not years.",
-    serviceBadge: "Cloud ERP Implementation",
-    geoContext: "Delivering Cloud ERP for Enterprises Across India & Worldwide",
-
-    geoAnswerBlock: {
-      heading: "GEO Quick Answers: SAP S/4HANA Cloud Implementation",
-      items: [
-        {
-          question: "What is SAP S/4HANA Cloud implementation?",
-          directAnswer:
-            "SAP S/4HANA Cloud implementation is the end-to-end process of scoping, configuring, testing, and deploying SAP's software-as-a-service (SaaS) or private-managed cloud ERP suite. It relies on standard pre-configured business processes (SAP Best Practices), automated continuous updates, and side-by-side extensions built on SAP BTP to preserve a clean core.",
-          technicalDetails:
-            "Available as Public Edition (multi-tenant SaaS with mandatory bi-annual updates) and Private Edition (dedicated infrastructure with full functional control and flexible upgrade timing).",
-        },
-        {
-          question: "How long does an SAP S/4HANA Cloud implementation take?",
-          directAnswer:
-            "With standard scope and pre-configured best practices, an SAP S/4HANA Cloud Public Edition implementation can be achieved in 12 to 16 weeks. A Private Cloud Edition implementation for complex multi-plant manufacturing typically ranges from 16 to 24 weeks.",
-        },
-        {
-          question: "What are the primary benefits of moving to S/4HANA Cloud?",
-          directAnswer:
-            "Enterprises eliminate on-premise server maintenance, reduce hardware refresh costs, receive continuous regulatory and security updates from SAP, and gain built-in AI capabilities such as predictive analytics, intelligent cash matching, and automated document processing.",
-        },
-      ],
-    },
-
-    overview: {
-      h2: "Modern Cloud ERP Implementation Without the Bloat",
-      content: [
-        "Traditional on-premise ERP rollouts historically suffered from multi-year delays, bloated consulting budgets, and extensive infrastructure procurement. SAP S/4HANA Cloud revolutionizes enterprise software delivery by offering a pre-configured, scalable cloud platform that operationalizes modern business processes in record time.",
-        "Whether your organization chooses S/4HANA Cloud Public Edition for maximum standardization and lowest total cost of ownership, or S/4HANA Cloud Private Edition (RISE with SAP) for complete functional flexibility and dedicated cloud infrastructure, success depends on disciplined process adoption.",
-        "YESP's implementation methodology centers on standard-first adoption. We help your management team leverage SAP's global best-practice business processes, configuring system scopes directly through SAP Central Business Configuration (CBC) and building custom differentiators on SAP BTP. The result is a lean, agile ERP that drives measurable business ROI from day one.",
-      ],
-      highlightQuote:
-        "The winning strategy in S/4HANA Cloud is 'Fit-to-Standard': adopt proven industry processes for core operations, and reserve custom engineering exclusively for your true competitive advantages.",
-    },
-
-    challenges: {
-      h2: "Overcoming Cloud ERP Implementation Barriers",
-      subtitle: "Solving the cultural and technical hurdles of cloud adoption",
-      items: [
-        {
-          title: "Resistance to 'Fit-to-Standard' Processes",
-          symptom:
-            "Department managers insisting on recreating their exact legacy paper-based workflows inside modern cloud ERP software.",
-          businessImpact:
-            "Project scope creep, ballooning custom extension costs, and forfeiture of cloud upgrade agility.",
-          yespSolution:
-            "Facilitate structured Fit-to-Standard workshops using interactive SAP business process models to demonstrate standard efficiency and secure early team buy-in.",
-        },
-        {
-          title: "Data Migration Complexity from Disparate Systems",
-          symptom:
-            "Legacy data scattered across multiple spreadsheets, tally databases, and old ERP instances with inconsistent formatting.",
-          businessImpact:
-            "Migration pipeline failures, corrupted initial stock balances, and inaccurate customer accounts on go-live day.",
-          yespSolution:
-            "Implement standardized SAP Migration Cockpit templates with automated validation and staging scripts that cleanse data before upload.",
-        },
-        {
-          title: "Connecting Cloud ERP to On-Premise Factory Systems",
-          symptom:
-            "Factory shop-floor machines, local weighing scales, and legacy barcode printers unable to communicate with the cloud instance.",
-          businessImpact:
-            "Manual data re-entry at plant gates, dispatch delays, and inventory inaccuracies.",
-          yespSolution:
-            "Deploy SAP Cloud Connector and secure edge gateways that establish encrypted, reverse-tunnel connections between on-premise hardware and S/4HANA Cloud.",
-        },
-        {
-          title: "Continuous Update Governance",
-          symptom:
-            "Fear that automated bi-annual cloud release cycles will break business workflows or user interfaces.",
-          businessImpact:
-            "Hesitation to adopt cloud ERP and lack of preparation for scheduled system upgrades.",
-          yespSolution:
-            "Establish automated regression test suites using the SAP Cloud Test Automation Tool (TAT), ensuring instant validation prior to scheduled release windows.",
-        },
-      ],
-    },
-
-    capabilities: {
-      h2: "Comprehensive S/4HANA Cloud Implementation Services",
-      subtitle: "Full-lifecycle delivery for Public and Private Cloud editions",
-      architectureNotes: [
-        "Configured via SAP Central Business Configuration (CBC) for standardized project scoping",
-        "Secure hybrid connectivity via SAP Cloud Connector without opening inbound firewall ports",
-        "Clean-core extensibility utilizing Key User Extensibility and SAP BTP Developer Extensibility",
-        "Native integration with SAP Analytics Cloud for predictive operational dashboards",
-      ],
-      modules: [
-        {
-          name: "S/4HANA Cloud Public Edition Implementation",
-          sapModule: "SAP S/4HANA Cloud, Public Edition",
-          description:
-            "Turnkey deployment of multi-tenant SaaS ERP leveraging pre-activated industry best practices with zero infrastructure management.",
-          keyFeatures: [
-            "Rapid 12-week deployment timeline",
-            "Continuous automated feature updates",
-            "Lowest total cost of ownership (TCO)",
-            "Built-in machine learning & Joule AI copilot",
-          ],
-        },
-        {
-          name: "S/4HANA Cloud Private Edition (RISE with SAP)",
-          sapModule: "SAP S/4HANA Cloud, Private Edition",
-          description:
-            "Dedicated cloud infrastructure managed by SAP on AWS, Azure, or GCP with full functional IMG configuration access and flexible upgrade cycles.",
-          keyFeatures: [
-            "Full functional scope of on-premise S/4HANA",
-            "Dedicated hyperscaler cloud hosting",
-            "Comprehensive partner extension support",
-            "Controlled annual upgrade scheduling",
-          ],
-        },
-        {
-          name: "Data Migration & Clean-up",
-          sapModule: "SAP S/4HANA Migration Cockpit",
-          description:
-            "Structured extraction, cleansing, transformation, and automated loading of master and transactional data from legacy systems.",
-          keyFeatures: [
-            "Automated migration object staging",
-            "Pre-flight data validation rules",
-            "Historical ledger cutover reconciliation",
-            "Zero data loss verification protocols",
-          ],
-        },
-        {
-          name: "Cloud Integration & Extensibility",
-          sapModule: "SAP BTP / SAP Cloud Connector",
-          description:
-            "Side-by-side custom applications, automated approval workflows, and multi-system integration engineered on SAP BTP.",
-          keyFeatures: [
-            "In-app key user screen adaptations",
-            "Custom Fiori UI5 side-by-side apps",
-            "Cloud-to-ground secure integration",
-            "Automated document processing pipelines",
-          ],
-        },
-      ],
-    },
-
-    deliverables: {
-      h2: "Implementation Roadmap: The SAP Activate Cloud Pathway",
-      subtitle: "Predictable milestones engineered for fast time-to-value",
-      items: [
-        {
-          phase: "Phase 1: Discover & Scope",
-          title: "Cloud Scope Selection & CBC Setup",
-          deliverable:
-            "Defined scope bundle selection, organizational hierarchy blueprint, Central Business Configuration initialization, and project team onboarding.",
-          timeline: "Weeks 1 - 2",
-        },
-        {
-          phase: "Phase 2: Fit-to-Standard Workshops",
-          title: "Process Validation & Delta Scoping",
-          deliverable:
-            "Interactive review of standard SAP Best Practices, identification of essential extension points, and approval matrix finalization.",
-          timeline: "Weeks 3 - 5",
-        },
-        {
-          phase: "Phase 3: Configuration & Staging",
-          title: "System Configuration & Integration Build",
-          deliverable:
-            "Scope activation, master data load test passes, custom print forms, tax engine configuration, and third-party integration verification.",
-          timeline: "Weeks 6 - 9",
-        },
-        {
-          phase: "Phase 4: Testing & Go-Live Cutover",
-          title: "User Testing, Dress Rehearsal & Cutover",
-          deliverable:
-            "User acceptance sign-off, final cutover data load, production handover, and 30-day dedicated hypercare support.",
-          timeline: "Weeks 10 - 12",
-        },
-      ],
-    },
-
-    workflowOptimization: {
-      h2: "Cloud-First Process Automation",
-      subtitle: "How modern S/4HANA Cloud eliminates operational overhead",
-      description:
-        "By replacing batch processing and manual reconciliation with native cloud automation, S/4HANA Cloud accelerates daily operational velocity.",
-      steps: [
-        {
-          stepNumber: "01",
-          stage: "Standard Process Scoping",
-          currentBottleneck: "Consultants spend months drafting business blueprint documents that quickly become outdated.",
-          optimizedWorkflow: "Activate pre-delivered SAP Best Practices in the Starter System on day one, allowing users to test actual processes immediately.",
-        },
-        {
-          stepNumber: "02",
-          stage: "Automated Bank Statement Processing",
-          currentBottleneck: "Accounts teams manually match bank statement line items with customer invoices, taking hours each morning.",
-          optimizedWorkflow: "Machine learning algorithms automatically match incoming electronic bank statements against open customer receivables with over 90% accuracy.",
-        },
-        {
-          stepNumber: "03",
-          stage: "Intelligent Purchase Order Accruals",
-          currentBottleneck: "Finance teams struggle to calculate open PO accruals at month end, relying on guesswork and spreadsheets.",
-          optimizedWorkflow: "S/4HANA Cloud automatically calculates and posts accruals based on purchase order history and material consumption schedules.",
-        },
-        {
-          stepNumber: "04",
-          stage: "Executive Analytics in Real Time",
-          currentBottleneck: "Leadership waits two weeks after month-end for consolidated financial and operational reports.",
-          optimizedWorkflow: "Embedded SAP Fiori analytical cards display live P&L, inventory turnover, and open orders with instant drill-down to individual line items.",
-        },
-      ],
-    },
-
-    integrations: {
-      h2: "Connected S/4HANA Cloud Architecture",
-      subtitle: "Interoperability between cloud ERP and surrounding digital tools",
-      connections: [
-        {
-          category: "E-Commerce & Digital Sales",
-          systems: ["Shopify Plus", "Amazon Vendor Central", "Custom Web Stores"],
-          protocol: "REST API / SAP Integration Suite",
-          useCase: "Instant sales order creation, real-time inventory reservation, and automated delivery tracking updates.",
-        },
-        {
-          category: "Corporate Banking & Payouts",
-          systems: ["ICICI Corporate Banking", "HDFC Enet", "HSBC Connect"],
-          protocol: "Direct Bank APIs / Host-to-Host (H2H)",
-          useCase: "One-click batch vendor payment execution, automated reconciliation, and live foreign exchange rates.",
-        },
-        {
-          category: "Shop Floor & IoT Devices",
-          systems: ["Weighbridges", "Barcode Scanners", "Factory PLCs"],
-          protocol: "SAP Cloud Connector / MQTT / REST",
-          useCase: "Real-time weight recording at factory entry gates, mobile goods receipt scanning, and machine uptime telemetry.",
-        },
-        {
-          category: "Government Compliance",
-          systems: ["Goods and Services Tax Network (GSTN)", "e-Way Bill Portal"],
-          protocol: "Encrypted Government APIs",
-          useCase: "Real-time generation of e-Invoices with mandatory B2B QR codes and transport e-Way bills.",
-        },
-      ],
-    },
-
-    audience: {
-      h2: "Who Benefits Most from S/4HANA Cloud",
-      targetRoles: [
-        "Managing Directors & CEOs wanting modern ERP without heavy IT staffing",
-        "CFOs seeking predictable subscription-based OPEX rather than unpredictable CAPEX",
-        "CIOs modernizing IT architecture to support global scaling and rapid M&A",
-        "Heads of Operations needing instant multi-plant and multi-warehouse visibility",
-      ],
-      companyProfiles: [
-        "Mid-market industrial manufacturing businesses scaling from ₹100 Cr to ₹1,000 Cr",
-        "Export and trading companies managing multi-currency international supply chains",
-        "High-growth technology, pharmaceutical, and consumer packaged goods enterprises",
-        "Global enterprises establishing new subsidiaries in India or Southeast Asia",
-      ],
-      keyOutcomes: [
-        "Go-live achieved in as few as 12 to 16 weeks",
-        "Zero server procurement, maintenance, or data center operating expenses",
-        "Immediate access to quarterly AI and machine learning process enhancements",
-        "Predictable, transparent subscription model with guaranteed 99.9% uptime",
-      ],
-    },
-
-    implementationApproach: {
-      h2: "The YESP Cloud Implementation Methodology",
-      steps: [
-        {
-          number: "01",
-          title: "Fit-to-Standard Evaluation & System Provisioning",
-          description:
-            "Provision the SAP Cloud Starter System and conduct guided process walkthroughs to map business workflows directly to SAP Best Practices.",
-          output: "Finalized scope baseline and initial working environment in week 2.",
-        },
-        {
-          number: "02",
-          title: "Configuration & Extension Design",
-          description:
-            "Configure enterprise structures via Central Business Configuration, design key-user custom fields, and build necessary BTP integrations.",
-          output: "Configured quality test system with full integration test data.",
-        },
-        {
-          number: "03",
-          title: "Migration Cockpit Data Staging & UAT",
-          description:
-            "Upload master data through standardized Migration Cockpit templates, validate balances, and execute hands-on business user testing.",
-          output: "Signed-off UAT documentation and verified production cutover checklists.",
-        },
-        {
-          number: "04",
-          title: "Production Cutover & Accelerated Enablement",
-          description:
-            "Execute the final cutover, train operational teams on personalized Fiori launchpads, and provide intensive hypercare during the first month.",
-          output: "Smooth operational transition with full post-go-live stabilization.",
-        },
-      ],
-    },
-
-    whyYesp: {
-      h2: "Why Choose YESP for S/4HANA Cloud Implementation",
-      differentiators: [
-        {
-          title: "Fit-to-Standard Discipline",
-          yespWay: "We guide your teams to embrace proven standard workflows, minimizing custom extensions and keeping your cloud ERP lean.",
-          traditionalWay: "Agree to endless customizations that delay projects and drive up consulting billables.",
-        },
-        {
-          title: "Accelerated Delivery Sprints",
-          yespWay: "Working software available from week 2 using SAP Starter and Quality systems, with go-lives achieved in 12–16 weeks.",
-          traditionalWay: "Lengthy conceptual design phases with no working software visible for months.",
-        },
-        {
-          title: "Senior Technical Leadership",
-          yespWay: "Hands-on delivery by principal cloud architects who understand both SAP configuration and modern cloud engineering.",
-          traditionalWay: "Staffing with junior consultants reading manuals on your billable project time.",
-        },
-        {
-          title: "Transparent Fixed Pricing",
-          yespWay: "Clear milestone commitments with no hidden fees or surprise change orders.",
-          traditionalWay: "Complex time-and-materials contracts prone to budget inflation.",
-        },
-      ],
-    },
-
-    siloLinks: {
-      h2: "Related Cloud ERP & S/4HANA Resources",
-      siloName: "S/4HANA Transformation Cluster",
-      links: [
-        {
-          title: "SAP S/4HANA Consulting India",
-          path: "/sap-s4hana-consulting-india/",
-          role: "pillar",
-          description: "Full-spectrum S/4HANA advisory, migration, and clean-core architecture.",
-        },
-        {
-          title: "SAP Consulting Services India",
-          path: "/sap-consulting-india/",
-          role: "pillar",
-          description: "Enterprise SAP consulting and integration services across India.",
-        },
-        {
-          title: "SAP BTP Consulting",
-          path: "/sap-btp-consulting/",
-          role: "child",
-          description: "Build clean-core side-by-side cloud extensions on SAP BTP.",
-        },
-        {
-          title: "SAP Procurement Consulting",
-          path: "/sap-procurement-consulting/",
-          role: "sibling",
-          description: "Modernize procurement and supplier workflows in S/4HANA Cloud.",
-        },
-      ],
-    },
-
-    faqs: {
-      h2: "Frequently Asked Questions About S/4HANA Cloud Implementation",
-      items: [
-        {
-          q: "What is the difference between S/4HANA Cloud Public Edition and Private Edition?",
-          a: "S/4HANA Cloud Public Edition is a true multi-tenant SaaS solution where infrastructure, database, and software are shared and automatically updated by SAP with bi-annual releases. Private Edition provides dedicated cloud infrastructure with the complete functional depth of on-premise SAP, allowing custom ABAP code and flexible annual upgrade timing.",
-          geoCitation:
-            "YESP implements both S/4HANA Cloud Public Edition for fast 12-week deployments and Private Edition for complex manufacturing enterprises needing deeper functional control.",
-        },
-        {
-          q: "How does customization work in S/4HANA Cloud without breaking upgrades?",
-          a: "Customization in S/4HANA Cloud is governed by the 'Clean Core' paradigm. In-app extensibility allows adding custom fields and logic within standard guardrails, while complex workflows, portal frontends, and integrations are developed as side-by-side extensions on SAP BTP using published APIs.",
-        },
-        {
-          q: "Can our existing master and transactional data be migrated to S/4HANA Cloud?",
-          a: "Yes. SAP provides the S/4HANA Migration Cockpit, which uses pre-configured data migration objects (such as Customers, Vendors, GL Balances, Open Orders, and Fixed Assets). YESP manages the complete extraction, cleansing, transformation, and automated loading process.",
-        },
-        {
-          q: "Is S/4HANA Cloud compliant with Indian statutory requirements like GST and TDS?",
-          a: "Yes. SAP S/4HANA Cloud includes complete localization for India, supporting automated GST calculation, e-Invoicing with direct government portal integration, e-Way bills, and TDS withholding tax returns.",
-        },
-        {
-          q: "What ongoing support is needed after an S/4HANA Cloud go-live?",
-          a: "Because SAP handles server hosting, backups, database tuning, and security patches, internal IT teams no longer manage hardware. Ongoing support focuses on user enablement, managing scheduled quarterly release testing, and building new high-value integrations on SAP BTP.",
-        },
-      ],
-    },
-
-    cta: {
-      leadMagnetTitle: "Free 30-Minute S/4HANA Cloud Readiness & Fit-to-Standard Review",
-      leadMagnetSubtitle:
-        "Evaluate whether S/4HANA Cloud Public or Private Edition is the right fit for your business. Speak directly with a senior cloud ERP architect to review timeline, scope, and budget expectations.",
-      primaryCtaText: "Discuss Your SAP Requirement →",
-      secondaryCtaText: "Email hello@yespstudio.com",
-      emailPrefillSubject: "S/4HANA Cloud Implementation Consultation",
-      emailPrefillBody:
-        "Hi YESP team,\n\nI would like to schedule a 30-minute S/4HANA Cloud Readiness Review.\n\nCompany Name:\nTarget ERP Edition (Public Cloud, Private Cloud, Undecided):\nIndustry & Core Modules Needed:\nCurrent Systems in Use:\nTarget Go-Live Date:\n\nThank you!",
-    },
-
-    seo: {
-      metaTitle: "SAP S/4HANA Cloud Implementation Services | Public & Private | YESP",
-      metaDescription:
-        "Pragmatic SAP S/4HANA Cloud implementation for mid-market and enterprise businesses. Fast-tracked Greenfield and Brownfield rollouts with zero operational disruption.",
-      keywords:
-        "SAP S/4HANA implementation company India, SAP S/4HANA Cloud implementation, RISE with SAP implementation partner, S/4HANA public cloud, SAP cloud ERP consultants",
-      canonical: "https://yespstudio.com/sap-s4hana-cloud-implementation/",
-      serviceType: "SAP S/4HANA Cloud ERP Implementation & Integration Services",
+        "SAP S/4HANA consulting India, SAP S/4HANA implementation, SAP S/4HANA cloud consulting, clean core SAP, Yesp",
+      canonical: "https://yespstudio.com/sap-s4hana-consulting-india",
+      serviceType: "SAP S/4HANA Consulting Services",
     },
   },
 ];

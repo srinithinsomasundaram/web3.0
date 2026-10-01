@@ -48,11 +48,13 @@ export default function PressArticle3() {
           </div>
 
           <h1 className="text-3xl font-extrabold tracking-tight md:text-5xl leading-tight">
-            Yesp Corporation Introduces "Make Better Happen" Operational Standard for Enterprise System Integrations
+            Yesp Corporation Introduces "Make Better Happen" Operational Standard for Enterprise
+            System Integrations
           </h1>
 
           <p className="text-lg leading-relaxed text-muted-foreground font-medium">
-            Published by the Yesp Corporation India Team across Erode, Coimbatore, and Bengaluru for global enterprise technology operations.
+            Published by the Yesp Corporation India Team across Erode, Coimbatore, and Bengaluru for
+            global enterprise technology operations.
           </p>
 
           <div className="flex items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-sm">
@@ -63,10 +65,13 @@ export default function PressArticle3() {
             />
             <div>
               <div className="flex items-center gap-1 text-xs font-bold text-foreground">
-                Srinithin Somasundaram <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
+                Srinithin Somasundaram{" "}
+                <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
               </div>
               <p className="text-xs text-muted-foreground">Founder & CEO, Yesp Corporation India</p>
-              <p className="text-[0.7rem] text-primary font-semibold">Published by Yesp Corp India Team</p>
+              <p className="text-[0.7rem] text-primary font-semibold">
+                Published by Yesp Corp India Team
+              </p>
             </div>
             <div className="ml-auto flex items-center gap-2">
               <a
@@ -93,23 +98,34 @@ export default function PressArticle3() {
 
         <article className="prose prose-neutral dark:prose-invert max-w-none py-10 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p className="text-base text-foreground font-semibold">
-            BENGALURU, INDIA — August 8, 2026 — The Yesp Corporation India Team today announced the formalization of its company-wide engineering framework: <strong>"Make Better Happen."</strong>
+            BENGALURU, INDIA — August 8, 2026 — The Yesp Corporation India Team today announced the
+            formalization of its company-wide engineering framework:{" "}
+            <strong>"Make Better Happen."</strong>
           </p>
 
           <p>
-            Developed by Founder & CEO <strong>Srinithin Somasundaram</strong> and published by the Yesp Corp India team, the framework addresses the growing problem of "software bloat" in modern enterprises — where companies run dozens of incompatible SaaS tools resulting in severe operational slowdowns.
+            Developed by Founder & CEO <strong>Srinithin Somasundaram</strong> and published by the
+            Yesp Corp India team, the framework addresses the growing problem of "software bloat" in
+            modern enterprises — where companies run dozens of incompatible SaaS tools resulting in
+            severe operational slowdowns.
           </p>
 
           <h3 className="text-xl font-bold text-foreground pt-4">About Yesp Corporation India</h3>
           <p>
-            Yesp Corporation India is an enterprise technology company headquartered in Bengaluru, India, building software, AI systems, and intelligent automation for businesses operating at scale worldwide. Published by the Yesp Corp India Team.
+            Yesp Corporation India is an enterprise technology company headquartered in Bengaluru,
+            India, building software, AI systems, and intelligent automation for businesses
+            operating at scale worldwide. Published by the Yesp Corp India Team.
           </p>
         </article>
 
         <section className="border-t border-border/60 pt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-bold text-foreground uppercase tracking-wider">Media & PR Inquiries</p>
-            <p className="text-xs text-muted-foreground mt-1">Yesp Corporation India Press Desk — hello@yespstudio.com</p>
+            <p className="text-xs font-bold text-foreground uppercase tracking-wider">
+              Media & PR Inquiries
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              Yesp Corporation India Press Desk — hello@yespstudio.com
+            </p>
           </div>
           <Link
             to="/contact"

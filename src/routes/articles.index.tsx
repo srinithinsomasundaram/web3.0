@@ -16,33 +16,41 @@ import {
 const articlesList = [
   {
     slug: "/articles/yesp-corp-global-engineering-and-ai-delivery",
-    title: "Yesp Corp Global: Engineering Enterprise Software & Applied AI Systems from India to International Scale",
+    title:
+      "Yesp Corp Global: Engineering Enterprise Software & Applied AI Systems from India to International Scale",
     date: "August 10, 2026",
-    summary: "An executive guide into how Yesp Corporation Global Team delivers custom software backbones, practical AI agents, and zero-latency integrations for international enterprises.",
+    summary:
+      "An executive guide into how Yesp Corporation Global Team delivers custom software backbones, practical AI agents, and zero-latency integrations for international enterprises.",
     tag: "Global Infrastructure",
     author: "Srinithin Somasundaram",
   },
   {
     slug: "/articles/the-make-better-happen-engineering-framework",
-    title: "The 'Make Better Happen' Blueprint: Designing Software Around Actual Business Operations",
+    title:
+      "The 'Make Better Happen' Blueprint: Designing Software Around Actual Business Operations",
     date: "August 9, 2026",
-    summary: "How a commitment to operational simplicity, zero-fluff software, and deterministic automation defines the engineering standard at Yesp Corporation Global.",
+    summary:
+      "How a commitment to operational simplicity, zero-fluff software, and deterministic automation defines the engineering standard at Yesp Corporation Global.",
     tag: "Corporate Blueprint",
     author: "Srinithin Somasundaram",
   },
   {
     slug: "/articles/eliminating-data-silos-with-zero-latency-integrations",
-    title: "Eliminating Operational Bottlenecks: How Zero-Latency ERP & System Integrations Drive Business Velocity",
+    title:
+      "Eliminating Operational Bottlenecks: How Zero-Latency ERP & System Integrations Drive Business Velocity",
     date: "August 7, 2026",
-    summary: "When sales, finance, inventory, and customer databases sync in real-time, business operations accelerate without administrative friction.",
+    summary:
+      "When sales, finance, inventory, and customer databases sync in real-time, business operations accelerate without administrative friction.",
     tag: "System Architecture",
     author: "Srinithin Somasundaram",
   },
   {
     slug: "/articles/eroded-coimbatore-bengaluru-tech-lineage",
-    title: "The Engineering Lineage: How Erode Grit, Coimbatore Precision, and Bengaluru Tech Scale Global Software",
+    title:
+      "The Engineering Lineage: How Erode Grit, Coimbatore Precision, and Bengaluru Tech Scale Global Software",
     date: "August 6, 2026",
-    summary: "Building world-class enterprise software requires a blend of ground-level operational values, industrial manufacturing discipline, and global technology scale.",
+    summary:
+      "Building world-class enterprise software requires a blend of ground-level operational values, industrial manufacturing discipline, and global technology scale.",
     tag: "Founder Insights",
     author: "Srinithin Somasundaram",
   },
@@ -50,7 +58,8 @@ const articlesList = [
     slug: "/articles/practical-ai-agents-in-enterprise-workflows",
     title: "Deploying Practical AI Agents: Bridging the Gap Between AI Hype and Operational ROI",
     date: "August 4, 2026",
-    summary: "While many organizations experiment with generic chatbots, leading enterprises are quietly deploying autonomous AI agents that run real production operations.",
+    summary:
+      "While many organizations experiment with generic chatbots, leading enterprises are quietly deploying autonomous AI agents that run real production operations.",
     tag: "AI & Automation",
     author: "Srinithin Somasundaram",
   },
@@ -58,7 +67,8 @@ const articlesList = [
     slug: "/articles/building-custom-enterprise-software-vs-saas",
     title: "Why Scaling Enterprises Are Moving from Fragmented SaaS to Custom Software Backbones",
     date: "August 2, 2026",
-    summary: "How subscription creep and disconnected SaaS tools slow down operations, and why forward-thinking companies are building custom software built around their exact business logic.",
+    summary:
+      "How subscription creep and disconnected SaaS tools slow down operations, and why forward-thinking companies are building custom software built around their exact business logic.",
     tag: "Enterprise Strategy",
     author: "Srinithin Somasundaram",
   },
@@ -74,7 +84,8 @@ export default function ArticlesIndexPage() {
         <section className="border-b border-border/60 bg-gradient-to-b from-background via-card to-background py-20 md:py-28">
           <div className="mx-auto max-w-6xl px-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground shadow-sm">
-              <BookOpen className="h-3.5 w-3.5 text-primary" /> Executive Articles & Technology Insights
+              <BookOpen className="h-3.5 w-3.5 text-primary" /> Executive Articles & Technology
+              Insights
             </div>
 
             <div className="mt-8 grid gap-10 md:grid-cols-12 md:items-center">
@@ -86,12 +97,15 @@ export default function ArticlesIndexPage() {
                   Published by Yesp Corporation Global Team & Founder Srinithin Somasundaram
                 </p>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground">
-                  In-depth architectural articles and practical engineering guides published by the Yesp Corporation Global Team across Erode, Coimbatore, and Bengaluru for global technology leaders.
+                  In-depth architectural articles and practical engineering guides published by the
+                  Yesp Corporation Global Team across Erode, Coimbatore, and Bengaluru for global
+                  technology leaders.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3 text-xs font-semibold text-muted-foreground">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-accent-foreground">
-                    <Building2 className="h-3.5 w-3.5 text-primary" /> Published by Yesp Corp Global Team
+                    <Building2 className="h-3.5 w-3.5 text-primary" /> Published by Yesp Corp Global
+                    Team
                   </span>
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-accent-foreground">
                     <MapPin className="h-3.5 w-3.5 text-primary" /> Erode – Coimbatore – Bengaluru
@@ -103,13 +117,15 @@ export default function ArticlesIndexPage() {
                     to="/founder"
                     className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-xs font-semibold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5"
                   >
-                    <User className="h-3.5 w-3.5" /> Founder Profile <ArrowRight className="h-3.5 w-3.5" />
+                    <User className="h-3.5 w-3.5" /> Founder Profile{" "}
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                   <Link
                     to="/press"
                     className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-xs font-semibold text-foreground transition-transform hover:-translate-y-0.5 hover:bg-secondary"
                   >
-                    <Building2 className="h-3.5 w-3.5 text-primary" /> Press Releases <ArrowRight className="h-3.5 w-3.5" />
+                    <Building2 className="h-3.5 w-3.5 text-primary" /> Press Releases{" "}
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
               </div>
@@ -121,7 +137,9 @@ export default function ArticlesIndexPage() {
                   </div>
                   <h3 className="mt-4 text-lg font-bold text-foreground">Yesp Corporation</h3>
                   <p className="text-xs text-primary font-semibold">Make Better Happen.</p>
-                  <p className="mt-2 text-xs text-muted-foreground">Erode – Coimbatore – Bengaluru</p>
+                  <p className="mt-2 text-xs text-muted-foreground">
+                    Erode – Coimbatore – Bengaluru
+                  </p>
                   <div className="mt-4 border-t border-border/60 pt-4 text-[0.72rem] text-muted-foreground">
                     <p className="font-semibold text-foreground">Author: Srinithin Somasundaram</p>
                     <p>Published by Yesp Corp Global Team</p>

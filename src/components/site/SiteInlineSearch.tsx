@@ -19,7 +19,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Pages",
     path: "https://one.yespstudio.com/",
     description: "Flexible business technology service: understand → build → manage → improve.",
-    keywords: "yesp one core erp custom software business core system inventory sales finance automation",
+    keywords:
+      "yesp one core erp custom software business core system inventory sales finance automation",
   },
   {
     id: "home",
@@ -34,8 +35,10 @@ const SEARCH_INDEX: SearchItem[] = [
     title: "Technical Expertise & Technology Stack",
     category: "Pages",
     path: "/tech-expertise",
-    description: "Core technical capabilities across Backend, Autonomous AI, Cloud Infra, Frontend, and Data Pipelines.",
-    keywords: "tech expertise stack architecture node typescript python go postgresql react aws docker AI microservices",
+    description:
+      "Core technical capabilities across Backend, Autonomous AI, Cloud Infra, Frontend, and Data Pipelines.",
+    keywords:
+      "tech expertise stack architecture node typescript python go postgresql react aws docker AI microservices",
   },
   {
     id: "about",
@@ -50,7 +53,8 @@ const SEARCH_INDEX: SearchItem[] = [
     title: "Founder Profile (Srinithin Somasundaram)",
     category: "Pages",
     path: "/founder",
-    description: "Founder biography, leadership principles, vision for applied AI agents, and software.",
+    description:
+      "Founder biography, leadership principles, vision for applied AI agents, and software.",
     keywords: "founder srinithin somasundaram profile ceo biography vision leadership",
   },
   {
@@ -58,7 +62,8 @@ const SEARCH_INDEX: SearchItem[] = [
     title: "Selected Client Work & Proof",
     category: "Pages",
     path: "/case-studies",
-    description: "Enterprise case studies, benchmark performance stats, and zero-latency system proof.",
+    description:
+      "Enterprise case studies, benchmark performance stats, and zero-latency system proof.",
     keywords: "client work case studies portfolio proof metrics enterprise success stories",
   },
   {
@@ -74,8 +79,10 @@ const SEARCH_INDEX: SearchItem[] = [
     title: "Contact & Discovery Call",
     category: "Pages",
     path: "/contact",
-    description: "Executive contact details, office hub locations, email contacts, and call booking.",
-    keywords: "contact talk to us reach out booking schedule call email office erode coimbatore bengaluru",
+    description:
+      "Executive contact details, office hub locations, email contacts, and call booking.",
+    keywords:
+      "contact talk to us reach out booking schedule call email office erode coimbatore bengaluru",
   },
   {
     id: "sitelinks",
@@ -101,7 +108,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Services",
     path: "/services/digital",
     description: "Custom core software backbones, business portals, ERPs, and APIs.",
-    keywords: "services digital custom enterprise software backend erp portals api integration core backbone",
+    keywords:
+      "services digital custom enterprise software backend erp portals api integration core backbone",
   },
   {
     id: "service-ai-labs",
@@ -109,7 +117,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Services",
     path: "/services/ai-labs",
     description: "Autonomous AI agents, document intelligence, voice AI, and workflow automation.",
-    keywords: "services ai labs artificial intelligence autonomous agents workflow automation document intelligence voice ai",
+    keywords:
+      "services ai labs artificial intelligence autonomous agents workflow automation document intelligence voice ai",
   },
   {
     id: "service-growth",
@@ -117,7 +126,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Services",
     path: "/services/growth",
     description: "High-conversion web platforms, search engine optimization (SEO), and GEO.",
-    keywords: "services growth lead engine conversion geo generative engine optimization search seo web design",
+    keywords:
+      "services growth lead engine conversion geo generative engine optimization search seo web design",
   },
 
   // Executive Articles
@@ -126,16 +136,20 @@ const SEARCH_INDEX: SearchItem[] = [
     title: "Executive Articles Index",
     category: "Articles",
     path: "/articles",
-    description: "Directory of technology essays, architectural blueprints, and engineering standards.",
-    keywords: "articles insights essays directory research engineering framework software architecture",
+    description:
+      "Directory of technology essays, architectural blueprints, and engineering standards.",
+    keywords:
+      "articles insights essays directory research engineering framework software architecture",
   },
   {
     id: "article-global-delivery",
     title: "Yesp Corp Global: Engineering & AI Delivery",
     category: "Articles",
     path: "/articles/yesp-corp-global-engineering-and-ai-delivery",
-    description: "Global delivery model from Erode, Coimbatore, and Bengaluru to international scale.",
-    keywords: "article yesp corp global delivery model erode coimbatore bengaluru international clients software scale",
+    description:
+      "Global delivery model from Erode, Coimbatore, and Bengaluru to international scale.",
+    keywords:
+      "article yesp corp global delivery model erode coimbatore bengaluru international clients software scale",
   },
   {
     id: "article-framework",
@@ -143,7 +157,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Articles",
     path: "/articles/the-make-better-happen-engineering-framework",
     description: "Operational engineering standard for zero-complexity core software backbones.",
-    keywords: "article framework engineering standard make better happen simplicity performance reliability",
+    keywords:
+      "article framework engineering standard make better happen simplicity performance reliability",
   },
   {
     id: "article-data-silos",
@@ -151,7 +166,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Articles",
     path: "/articles/eliminating-data-silos-with-zero-latency-integrations",
     description: "Blueprint for real-time cross-system synchronization and database integration.",
-    keywords: "article data silos zero latency erp database synchronization integration event streaming",
+    keywords:
+      "article data silos zero latency erp database synchronization integration event streaming",
   },
   {
     id: "article-tech-lineage",
@@ -159,7 +175,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Articles",
     path: "/articles/eroded-coimbatore-bengaluru-tech-lineage",
     description: "Manufacturing grit and software scale across Erode, Coimbatore, and Bengaluru.",
-    keywords: "article tech lineage erode coimbatore bengaluru manufacturing engineering software scale",
+    keywords:
+      "article tech lineage erode coimbatore bengaluru manufacturing engineering software scale",
   },
   {
     id: "article-practical-ai",
@@ -174,7 +191,8 @@ const SEARCH_INDEX: SearchItem[] = [
     title: "Custom Software Backbones vs SaaS Bloat",
     category: "Articles",
     path: "/articles/building-custom-enterprise-software-vs-saas",
-    description: "Why scaling companies replace fragmented SaaS subscriptions with custom backbones.",
+    description:
+      "Why scaling companies replace fragmented SaaS subscriptions with custom backbones.",
     keywords: "article custom software vs saas bloat cost reduction enterprise tech architecture",
   },
 
@@ -193,7 +211,8 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Press",
     path: "/press/yesp-corp-global-expansion-and-ai-infrastructure",
     description: "Press release on international AI & enterprise software operations expansion.",
-    keywords: "press global expansion ai infrastructure autonomous agents enterprise software announcement",
+    keywords:
+      "press global expansion ai infrastructure autonomous agents enterprise software announcement",
   },
   {
     id: "press-keynote",
@@ -209,14 +228,16 @@ const SEARCH_INDEX: SearchItem[] = [
     category: "Press",
     path: "/press/make-better-happen-initiative",
     description: "Announcement of zero-complexity integration framework across enterprise clients.",
-    keywords: "press make better happen initiative operational standard announcement corporate strategy",
+    keywords:
+      "press make better happen initiative operational standard announcement corporate strategy",
   },
   {
     id: "press-bengaluru-hub",
     title: "Global Expansion in Bengaluru Tech Corridor",
     category: "Press",
     path: "/press/global-expansion-bengaluru",
-    description: "Strategic expansion connecting Erode and Coimbatore with Bengaluru tech corridor.",
+    description:
+      "Strategic expansion connecting Erode and Coimbatore with Bengaluru tech corridor.",
     keywords: "press bengaluru expansion tech corridor hub office software growth",
   },
   {
@@ -379,7 +400,7 @@ export function SiteInlineSearch() {
                     <div className="flex items-center gap-2 min-w-0">
                       <span
                         className={`text-[0.6rem] font-extrabold uppercase tracking-wider rounded px-1.5 py-0.5 border shrink-0 ${getCategoryBadgeClass(
-                          item.category
+                          item.category,
                         )}`}
                       >
                         {item.category}
@@ -396,7 +417,9 @@ export function SiteInlineSearch() {
 
                     <ChevronRight
                       className={`h-3.5 w-3.5 shrink-0 transition-transform ${
-                        isSelected ? "translate-x-0.5 text-primary opacity-100" : "opacity-40 group-hover:opacity-100"
+                        isSelected
+                          ? "translate-x-0.5 text-primary opacity-100"
+                          : "opacity-40 group-hover:opacity-100"
                       }`}
                     />
                   </div>

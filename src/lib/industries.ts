@@ -1,10 +1,5 @@
 export type IndustrySlug =
-  | "technology"
-  | "healthcare"
-  | "manufacturing"
-  | "logistics"
-  | "education"
-  | "real-estate";
+  "technology" | "healthcare" | "manufacturing" | "logistics" | "education" | "real-estate";
 
 export type Industry = {
   slug: IndustrySlug;
@@ -32,7 +27,8 @@ export const industries: Industry[] = [
     slug: "technology",
     name: "Technology & Software Platforms",
     subtitle: "Tech & SaaS",
-    tagline: "Enterprise Software · SaaS Platforms · API Infrastructure · Multi-Tenant Architecture · AI Integration",
+    tagline:
+      "Enterprise Software · SaaS Platforms · API Infrastructure · Multi-Tenant Architecture · AI Integration",
     intro:
       "Yesp Corporation builds the core software backbone for technology companies and SaaS platforms — multi-tenant architectures, API infrastructure, data pipelines and AI-integrated product systems that scale with your growth.",
     challenges: [
@@ -86,14 +82,20 @@ export const industries: Industry[] = [
         a: "Yes. We integrate large language models, AI agents, document intelligence and conversational AI into existing software product architectures using API-based integrations and custom AI pipeline design.",
       },
     ],
-    relatedServices: ["enterprise-software-development", "custom-saas-development", "ai-development", "system-integration"],
+    relatedServices: [
+      "enterprise-software-development",
+      "custom-saas-development",
+      "ai-development",
+      "system-integration",
+    ],
   },
 
   {
     slug: "healthcare",
     name: "Healthcare & Medical Systems",
     subtitle: "Medical & HealthTech",
-    tagline: "Patient Workflow Automation · EMR/EHR Integration · Medical Document Intelligence · HIPAA-Compliant Systems",
+    tagline:
+      "Patient Workflow Automation · EMR/EHR Integration · Medical Document Intelligence · HIPAA-Compliant Systems",
     intro:
       "Yesp Corporation builds healthcare software, patient workflow automation and medical document intelligence systems for hospitals, health networks and HealthTech companies — with a focus on data security, regulatory awareness and operational precision.",
     challenges: [
@@ -147,14 +149,20 @@ export const industries: Industry[] = [
         a: "Yes. We design data architecture and access control with HIPAA awareness as a requirement — including encryption, audit logging, role-based data access and secure data transfer between healthcare systems.",
       },
     ],
-    relatedServices: ["ai-automation", "system-integration", "enterprise-software-development", "business-process-automation"],
+    relatedServices: [
+      "ai-automation",
+      "system-integration",
+      "enterprise-software-development",
+      "business-process-automation",
+    ],
   },
 
   {
     slug: "manufacturing",
     name: "Industrial Manufacturing & Logistics",
     subtitle: "Manufacturing & Supply Chain",
-    tagline: "ERP Integration · Shop Floor Automation · Inventory Control · Production Telemetry · Supply Chain Visibility",
+    tagline:
+      "ERP Integration · Shop Floor Automation · Inventory Control · Production Telemetry · Supply Chain Visibility",
     intro:
       "Yesp Corporation builds manufacturing software, ERP integrations, production monitoring systems and supply chain automation for industrial manufacturers — engineered for the real-time precision that manufacturing operations demand.",
     challenges: [
@@ -186,7 +194,8 @@ export const industries: Industry[] = [
       "Supply Chain Visibility",
     ],
     seo: {
-      pageTitle: "Manufacturing Software Development — Industrial Automation & AI | Yesp Corporation",
+      pageTitle:
+        "Manufacturing Software Development — Industrial Automation & AI | Yesp Corporation",
       description:
         "Yesp Corporation builds manufacturing software, ERP integrations, production monitoring and supply chain automation for industrial manufacturers. Manufacturing software development company in India.",
       keywords:
@@ -208,14 +217,20 @@ export const industries: Industry[] = [
         a: "Yes. We apply AI to manufacturing use cases including predictive inventory management, quality inspection automation, production anomaly detection, document processing for supplier invoices and automated reporting across production lines.",
       },
     ],
-    relatedServices: ["system-integration", "business-process-automation", "ai-automation", "enterprise-software-development"],
+    relatedServices: [
+      "system-integration",
+      "business-process-automation",
+      "ai-automation",
+      "enterprise-software-development",
+    ],
   },
 
   {
     slug: "logistics",
     name: "Logistics & Supply Chain",
     subtitle: "Logistics & Distribution",
-    tagline: "Fleet Management · Shipment Tracking · Warehouse Automation · Last-Mile Operations · Supply Chain Visibility",
+    tagline:
+      "Fleet Management · Shipment Tracking · Warehouse Automation · Last-Mile Operations · Supply Chain Visibility",
     intro:
       "Yesp Corporation builds logistics software, supply chain visibility platforms and warehouse automation systems for freight, distribution and last-mile logistics businesses operating at scale.",
     challenges: [
@@ -265,14 +280,19 @@ export const industries: Industry[] = [
         a: "Yes. We integrate with logistics ERP systems, carrier APIs, WMS platforms and customs documentation systems — building a unified data layer across all logistics operations.",
       },
     ],
-    relatedServices: ["system-integration", "business-process-automation", "enterprise-software-development"],
+    relatedServices: [
+      "system-integration",
+      "business-process-automation",
+      "enterprise-software-development",
+    ],
   },
 
   {
     slug: "education",
     name: "Education & EdTech",
     subtitle: "EdTech & Learning",
-    tagline: "LMS Development · Student Management · Learning Automation · EdTech Platforms · Institutional Software",
+    tagline:
+      "LMS Development · Student Management · Learning Automation · EdTech Platforms · Institutional Software",
     intro:
       "Yesp Corporation builds EdTech platforms, learning management systems (LMS), student management software and institutional automation for education businesses, universities and corporate learning programs.",
     challenges: [
@@ -322,14 +342,19 @@ export const industries: Industry[] = [
         a: "Yes. Custom LMS development is a service we provide for educational institutions, corporate training programs and EdTech businesses that need a learning platform built around their specific curriculum, user roles and assessment model.",
       },
     ],
-    relatedServices: ["custom-saas-development", "enterprise-software-development", "business-process-automation"],
+    relatedServices: [
+      "custom-saas-development",
+      "enterprise-software-development",
+      "business-process-automation",
+    ],
   },
 
   {
     slug: "real-estate",
     name: "Real Estate & PropTech",
     subtitle: "Real Estate & Property",
-    tagline: "Property Management Software · CRM for Real Estate · PropTech Platforms · Lease Automation · Real Estate ERP",
+    tagline:
+      "Property Management Software · CRM for Real Estate · PropTech Platforms · Lease Automation · Real Estate ERP",
     intro:
       "Yesp Corporation builds real estate software, property management systems and PropTech platforms for developers, agencies, property management companies and commercial real estate businesses.",
     challenges: [
@@ -379,7 +404,11 @@ export const industries: Industry[] = [
         a: "Yes. Custom property management software (PMS) development is a service we provide for property management companies, commercial real estate businesses and residential portfolio managers.",
       },
     ],
-    relatedServices: ["enterprise-software-development", "custom-saas-development", "business-process-automation"],
+    relatedServices: [
+      "enterprise-software-development",
+      "custom-saas-development",
+      "business-process-automation",
+    ],
   },
 ];
 

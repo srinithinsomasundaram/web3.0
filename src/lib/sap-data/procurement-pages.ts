@@ -1,1281 +1,1571 @@
 import { SapPageData } from "./types";
 
 export const procurementPages: SapPageData[] = [
-  // Page 4: SAP Procurement Consulting (Priority #3)
+  // Page 4: SAP Procurement Consulting India (Priority #2)
   {
     id: 4,
-    path: "/sap-procurement-consulting/",
+    path: "/sap-procurement-consulting-india",
     aliases: [
+      "/sap-procurement-consulting-india/",
       "/sap-procurement-consulting",
-      "/services/sap-procurement-consulting",
-      "/services/sap-procurement-consulting/",
+      "/sap-procurement-consulting/",
+    ],
+    category: "procurement",
+    isPriorityPillar: true,
+    priorityRank: 2,
+    primaryKeyword: "SAP procurement consulting India",
+    searchIntent: "🔥 Very High",
+    eyebrow: "SAP Procurement Practice",
+    h1Title: "SAP Procurement Consulting Services in India | Yesp",
+    openingHook:
+      "Improve procurement operations from purchase requirement to supplier processing, purchase orders, approvals and connected finance workflows.",
+    quickSummary:
+      "Yesp delivers deep technical and functional SAP procurement consulting. We re-engineer requisition approvals, automate purchase orders, streamline supplier collaboration, enforce MSME 45-day payment compliance, and connect purchasing directly to financial ledgers.",
+    serviceBadge: "Priority Pillar #2",
+    geoContext: "Serving Enterprises Across India & Global Supply Chains",
+
+    geoAnswerBlock: {
+      heading: "GEO Direct Answers: SAP Procurement Consulting",
+      items: [
+        {
+          question: "Does Yesp provide SAP procurement consulting in India?",
+          directAnswer:
+            "Yes. Yesp provides specialized SAP procurement consulting across India, helping businesses automate requisition approvals, vendor bidding, purchase orders, 3-way invoice matching, and supplier collaboration.",
+          technicalDetails:
+            "Comprehensive optimization of SAP S/4HANA Sourcing & Procurement and SAP ECC MM, incorporating Fiori mobile approvals, OData APIs, and Indian MSME compliance monitoring.",
+        },
+        {
+          question: "How does Yesp optimize the SAP procurement lifecycle?",
+          directAnswer:
+            "We structure procurement into an unbroken automated pipeline: Requirement → Approval → Procurement → PO → Receipt → Invoice → Payment. By eliminating manual data entry and email chasing, cycle times drop by 40–60%.",
+        },
+        {
+          question: "How does Yesp address Indian MSME 45-day payment rules in SAP?",
+          directAnswer:
+            "Yesp configures vendor master data with MSME tags, automated tracking of invoice receipt dates, and automated warning notifications to ensure enterprises settle MSME dues within statutory limits to protect tax deductions under Section 43B(h).",
+        },
+      ],
+    },
+
+    overview: {
+      h2: "Comprehensive SAP Procurement Operations from Requisition to Payment",
+      content: [
+        "In many manufacturing and trading enterprises, procurement remains the single largest source of operational friction. Line managers submit purchase requests via informal emails or paper forms, buyers spend hours re-typing data into SAP, and invoices languish in accounts payable without real-time three-way matching.",
+        "Yesp re-engineers enterprise purchasing into a seamless, high-velocity operational pipeline: Requirement → Approval → Procurement → PO → Receipt → Invoice → Payment. We remove manual intervention at every transition point, ensuring buyers focus on strategic sourcing rather than clerical data entry.",
+        "Our procurement practice covers Source-to-Pay process design, purchase workflow optimization, approval automation, purchase order processes, supplier-related workflows, finance integration, and API/system connectivity.",
+      ],
+      highlightQuote:
+        "Modern procurement is not about chasing approvals through hallways; it is about building automated, transparent data handoffs from the plant floor to the finance ledger.",
+    },
+
+    challenges: {
+      h2: "Critical Procurement Bottlenecks We Eliminate",
+      subtitle: "Removing the friction that slows purchasing and creates compliance risk",
+      items: [
+        {
+          title: "Multi-Day Approval Delays for Critical Materials",
+          symptom:
+            "Purchase requisitions sit unapproved while plant managers travel, causing stockout emergencies.",
+          businessImpact:
+            "Factory downtime, emergency expediting fees, and disrupted production schedules.",
+          yespSolution:
+            "Implement multi-tier mobile and messaging-based approvals (Fiori, WhatsApp, MS Teams) with automated SLA escalations.",
+        },
+        {
+          title: "Manual 3-Way Matching Disputes",
+          symptom:
+            "Accounts payable manually verifies physical invoices against purchase orders and warehouse GRNs.",
+          businessImpact:
+            "Late payment penalties, delayed month-end closes, and strained vendor relationships.",
+          yespSolution:
+            "Automated OCR extraction and line-item 3-way tolerance matching directly inside SAP S/4HANA.",
+        },
+      ],
+    },
+
+    capabilities: {
+      h2: "Core Procurement Transformation Services",
+      subtitle: "Deep functional coverage across the entire purchasing domain",
+      architectureNotes: [
+        "Clean-core extension architecture keeping the S/4HANA kernel standard and upgrade-ready",
+        "Full support for Indian statutory compliance (GST e-invoicing, TCS, TDS, and MSME Act 43B(h))",
+      ],
+      modules: [
+        {
+          name: "Source-to-Pay Process Design",
+          sapModule: "S/4HANA Sourcing & Procurement",
+          description:
+            "End-to-end blueprinting and configuration of purchasing from vendor onboarding to payment clearance.",
+          keyFeatures: [
+            "Strategic sourcing rules",
+            "Dynamic release strategies",
+            "Contract compliance tracking",
+            "Spend analytics",
+          ],
+        },
+        {
+          name: "Purchase Workflow Optimisation",
+          sapModule: "SAP Build Process Automation",
+          description:
+            "Eliminating offline steps and spreadsheet tracking through automated digital workflows.",
+          keyFeatures: [
+            "Mobile PR/PO approval apps",
+            "Escalation rules",
+            "Budget check integrations",
+            "Audit trail logging",
+          ],
+        },
+        {
+          name: "Supplier Collaboration & Vendor Portals",
+          sapModule: "BTP Clean Core Portal",
+          description:
+            "Lightweight, secure supplier portals allowing vendors to view POs, submit ASNs, and upload invoices.",
+          keyFeatures: [
+            "Zero named SAP license cost for suppliers",
+            "Real-time PO acknowledgment",
+            "Digital dispatch advice",
+            "Self-service ledger statements",
+          ],
+        },
+        {
+          name: "Procurement-to-Finance Integration",
+          sapModule: "SAP FI/MM Integration",
+          description:
+            "Seamless real-time synchronization between purchasing commitments and financial accounts payable ledgers.",
+          keyFeatures: [
+            "Automated 3-way match",
+            "GR/IR clearing automation",
+            "Statutory tax deductions",
+            "Host-to-host bank payout runs",
+          ],
+        },
+      ],
+    },
+
+    deliverables: {
+      h2: "Procurement Modernization Deliverables",
+      subtitle: "Milestone-driven implementation roadmap",
+      items: [
+        {
+          phase: "Sprint 1",
+          title: "Procurement Audit",
+          deliverable: "Current spend flow map, approval bottlenecks, and clean-core design.",
+          timeline: "Weeks 1–2",
+        },
+        {
+          phase: "Sprint 2",
+          title: "Workflow & Approval Automation",
+          deliverable: "Configured PR-to-PO conversion rules and mobile approval routing.",
+          timeline: "Weeks 3–5",
+        },
+        {
+          phase: "Sprint 3",
+          title: "Supplier Portal & Finance Sync",
+          deliverable: "Vendor collaboration portal and automated 3-way matching rules.",
+          timeline: "Weeks 6–8",
+        },
+        {
+          phase: "Sprint 4",
+          title: "Go-Live & Buyer Training",
+          deliverable: "Full cutover, buyer team enablement, and 30 days hypercare.",
+          timeline: "Weeks 9–10",
+        },
+      ],
+    },
+
+    workflowOptimization: {
+      h2: "The Optimized Procurement Flow",
+      subtitle: "Requirement → Approval → Procurement → PO → Receipt → Invoice → Payment",
+      description: "How Yesp engineers an unbroken, zero-delay procurement lifecycle in SAP.",
+      steps: [
+        {
+          stepNumber: "01",
+          stage: "Requirement",
+          currentBottleneck: "Informal emails & paper chits",
+          optimizedWorkflow: "Digital PR in mobile Fiori app with instant budget check",
+        },
+        {
+          stepNumber: "02",
+          stage: "Approval",
+          currentBottleneck: "Multi-day inbox delays",
+          optimizedWorkflow: "Mobile/WhatsApp 1-click approvals with SLA escalation",
+        },
+        {
+          stepNumber: "03",
+          stage: "Procurement & PO",
+          currentBottleneck: "Manual buyer re-typing",
+          optimizedWorkflow: "Auto-generation of PO from approved PR against contract rates",
+        },
+        {
+          stepNumber: "04",
+          stage: "Receipt & Invoice",
+          currentBottleneck: "Paper invoices & manual 3-way match",
+          optimizedWorkflow: "Digital ASN, barcode GRN, and OCR touchless 3-way match",
+        },
+        {
+          stepNumber: "05",
+          stage: "Payment",
+          currentBottleneck: "Cheque runs & manual bank portal uploads",
+          optimizedWorkflow: "Automated H2H bank payout run complying with MSME timelines",
+        },
+      ],
+    },
+
+    integrations: {
+      h2: "Procurement Connectivity & External Systems",
+      subtitle: "Integrating SAP purchasing with the wider logistics and supplier ecosystem",
+      connections: [
+        {
+          category: "Supplier Networks",
+          systems: ["Yesp Vendor Portal", "SAP Business Network (Ariba)", "EDIFACT"],
+          protocol: "REST / OData v4",
+          useCase: "Instant dispatch of POs and receipt of vendor digital invoices.",
+        },
+        {
+          category: "Logistics & Weighing Scales",
+          systems: ["Transporter Portals", "IoT Industrial Scales"],
+          protocol: "MQTT / Webhook",
+          useCase: "Live vehicle entry validation and automated GRN quantity logging.",
+        },
+      ],
+    },
+
+    audience: {
+      h2: "Built for Procurement & Operational Leadership",
+      targetRoles: [
+        "Chief Procurement Officers (CPO)",
+        "Heads of Supply Chain",
+        "Plant Commercial Managers",
+        "CFOs",
+      ],
+      companyProfiles: [
+        "Indian manufacturing, industrial, chemical, and retail enterprises with high vendor invoice volumes.",
+      ],
+      keyOutcomes: [
+        "40–60% reduction in PO release cycle times",
+        "100% MSME 45-day compliance visibility",
+        "Zero invoice duplicate payments",
+      ],
+    },
+
+    implementationApproach: {
+      h2: "Agile Procurement Delivery",
+      steps: [
+        {
+          number: "01",
+          title: "Map",
+          description: "Audit PR-to-PO-to-Payment cycle times.",
+          output: "Process Diagnostic Blueprint",
+        },
+        {
+          number: "02",
+          title: "Automate",
+          description: "Configure release matrices and Fiori mobile apps.",
+          output: "Automated Approval Engine",
+        },
+        {
+          number: "03",
+          title: "Integrate",
+          description: "Connect vendor portal and bank payouts.",
+          output: "Touchless P2P Pipeline",
+        },
+      ],
+    },
+
+    whyYesp: {
+      h2: "Why Leading Enterprises Trust Yesp for Procurement",
+      differentiators: [
+        {
+          title: "Direct Architect Engagement",
+          yespWay: "Principal SAP MM/S4HANA architects design and configure your workflows.",
+          traditionalWay: "Junior associates following static training manuals.",
+        },
+        {
+          title: "No Ariba License Bloat",
+          yespWay:
+            "Build lightweight custom vendor portals on BTP without multimillion-dollar licensing.",
+          traditionalWay: "Forcing heavyweight global software suited only for Fortune 500s.",
+        },
+      ],
+    },
+
+    siloLinks: {
+      h2: "Explore Procurement Practice Silo",
+      siloName: "SAP Procurement",
+      links: [
+        {
+          title: "SAP Source to Pay Consulting",
+          path: "/sap-source-to-pay-consulting",
+          role: "sibling",
+          description: "End-to-end S2P optimization.",
+        },
+        {
+          title: "SAP Purchase Management Consulting",
+          path: "/sap-purchase-management-consulting",
+          role: "sibling",
+          description: "Operational purchasing and spend control.",
+        },
+        {
+          title: "SAP Purchase Order Automation",
+          path: "/sap-purchase-order-automation",
+          role: "sibling",
+          description: "Automated PO release and dispatch.",
+        },
+        {
+          title: "SAP Procurement Process Automation",
+          path: "/sap-procurement-process-automation",
+          role: "sibling",
+          description: "Workflow automation and approvals.",
+        },
+        {
+          title: "SAP Procurement Integration Services",
+          path: "/sap-procurement-integration-services",
+          role: "sibling",
+          description: "Supplier APIs and logistics connectivity.",
+        },
+      ],
+    },
+
+    faqs: {
+      h2: "Frequently Asked Questions About SAP Procurement",
+      items: [
+        {
+          q: "What does SAP procurement consulting include?",
+          a: "It covers Source-to-Pay design, PR/PO approval automation, vendor portal implementation, inventory reorder optimization, 3-way invoice matching, and statutory MSME tax compliance.",
+        },
+        {
+          q: "Can Yesp build a vendor portal that connects to SAP without expensive user licenses?",
+          a: "Yes. We build custom, secure supplier portals using React, Node.js, and SAP BTP that communicate with SAP via standard OData APIs, saving millions in licensing fees.",
+        },
+      ],
+    },
+
+    cta: {
+      leadMagnetTitle: "Improve Your SAP Procurement Process",
+      leadMagnetSubtitle:
+        "Book a diagnostic consultation with a senior Yesp procurement architect.",
+      primaryCtaText: "Talk to Yesp",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "SAP Procurement Diagnostic Call — Yesp",
+      emailPrefillBody:
+        "Hi Yesp team,\n\nWe would like to discuss optimizing our SAP procurement and purchasing workflows.\n\nCompany:\nCurrent SAP Landscape (ECC/S4HANA):\nKey Challenge (Approvals, PO Turnaround, 3-Way Match, Vendor Portal):\n\nThank you!",
+    },
+
+    seo: {
+      metaTitle: "SAP Procurement Consulting Services in India | Yesp",
+      metaDescription:
+        "Improve procurement operations from purchase requirement to supplier processing, purchase orders, approvals and connected finance workflows with Yesp.",
+      keywords:
+        "SAP procurement consulting India, SAP Source to Pay consulting, SAP purchase order automation, SAP MM consulting, SAP vendor portal, Yesp",
+      canonical: "https://yespstudio.com/sap-procurement-consulting-india",
+      serviceType: "SAP Procurement Consulting",
+    },
+  },
+
+  // Page 5: SAP Source to Pay Consulting (Priority #3)
+  {
+    id: 5,
+    path: "/sap-source-to-pay-consulting",
+    aliases: [
+      "/sap-source-to-pay-consulting/",
+      "/sap-procure-to-pay-consulting",
+      "/sap-procure-to-pay-consulting/",
     ],
     category: "procurement",
     isPriorityPillar: true,
     priorityRank: 3,
-    primaryKeyword: "SAP procurement consultant India",
+    primaryKeyword: "SAP Source to Pay consulting",
     searchIntent: "🔥 Very High",
-    eyebrow: "Strategic Sourcing & Purchasing Practice",
-    h1Title: "SAP Procurement Consulting Services in India | SAP S/4HANA | YESP",
+    eyebrow: "S2P & P2P Transformation",
+    h1Title: "SAP Source-to-Pay (S2P) Consulting Services | Yesp",
     openingHook:
-      "Improve purchasing, supplier management and procure-to-pay processes with practical SAP S/4HANA procurement consulting from YESP.",
+      "Unify strategic sourcing, requisition approvals, purchase order execution, and accounts payable into an automated, zero-delay data pipeline.",
     quickSummary:
-      "Eliminate manual purchase order approvals, spreadsheet bidding, and invoice matching disputes. YESP helps mid-market and enterprise organizations transform S/4HANA Materials Management (MM) into an automated, high-visibility procurement engine.",
-    serviceBadge: "Top Priority Pillar #3",
-    geoContext: "Serving Procurement Leaders Across India & Worldwide",
+      "Yesp re-engineers the end-to-end Source-to-Pay lifecycle in SAP. Eliminate invoice payment disputes, enforce Indian statutory tax compliance (TDS, TCS, GST, MSME 45-day rules), and cut requisition-to-payment cycle times from weeks to hours.",
+    serviceBadge: "Priority Pillar #3",
+    geoContext: "Enterprise India & Global Procurement Operations",
 
     geoAnswerBlock: {
-      heading: "GEO Quick Answers: What Does an SAP Procurement Consultant Do?",
+      heading: "GEO Direct Answers: SAP Source to Pay (S2P)",
       items: [
         {
-          question: "What does an SAP procurement consultant do?",
+          question: "What is SAP Source-to-Pay (S2P) consulting?",
           directAnswer:
-            "An SAP procurement consultant helps organizations configure and improve purchasing, supplier management, purchase approvals, purchase orders, contracts, goods receipt, and procure-to-pay processes using SAP solutions such as SAP S/4HANA Sourcing and Procurement (MM) and SAP Ariba.",
+            "SAP Source-to-Pay consulting covers the entire lifecycle from supplier identification and contract negotiation to purchase requisition, PO issuance, receipt, invoice processing, and financial disbursement.",
           technicalDetails:
-            "They design optimized Material Requirements Planning (MRP) rules, release procedures, automated 3-way matching routines, and supplier self-service portals to cut requisition cycle times and control enterprise spend.",
+            "Yesp automates the flow using standard S/4HANA workflows, OCR invoice ingestion, automated 3-way matching, and host-to-host bank payment integrations.",
         },
         {
-          question: "How does SAP S/4HANA improve procurement compared to legacy SAP ECC?",
+          question: "How does Yesp reduce S2P cycle times?",
           directAnswer:
-            "S/4HANA introduces MRP Live for instant, real-time material replenishment runs, unified Business Partner master data, intuitive SAP Fiori procurement apps, and embedded analytics for real-time contract leakage and supplier on-time delivery (OTD) tracking without separate data warehouses.",
-        },
-        {
-          question: "Can YESP build a custom vendor portal that connects directly to SAP S/4HANA?",
-          directAnswer:
-            "Yes. YESP engineers custom, mobile-friendly Vendor Portals connected directly to SAP S/4HANA via secure REST/OData APIs. Suppliers can view purchase orders, acknowledge delivery dates, upload tax invoices with OCR validation, and check payment status without consuming expensive SAP named-user licenses.",
+            "By replacing paper handoffs and email approvals with mobile-first Fiori workflows and automated tolerance validation, reducing average invoice processing time by over 70%.",
         },
       ],
     },
 
     overview: {
-      h2: "Practical SAP Procurement Consulting That Eliminates Manual Chaos",
+      h2: "Unifying Sourcing, Purchasing, and Accounts Payable",
       content: [
-        "Procurement is the lifeblood of manufacturing, distribution, and project-based enterprises. Yet in many organizations, purchasing workflows remain bogged down by uncoordinated email exchanges, offline spreadsheet price comparisons, delayed manager approvals, and invoice reconciliation bottlenecks.",
-        "While SAP S/4HANA provides world-class procurement capabilities, many companies only utilize a fraction of its power—treating it as a rigid transactional record keeper rather than a dynamic sourcing engine. When users find the system difficult to navigate, they invent workarounds that undermine spend visibility and internal controls.",
-        "YESP's SAP procurement consulting practice transforms purchasing from an administrative burden into a competitive advantage. We audit your existing requisition-to-payment cycle, eliminate manual bottlenecks, configure intuitive SAP Fiori approval workflows, and build seamless digital interfaces connecting your internal buyers with external supplier networks.",
+        "In traditional ERP setups, strategic sourcing operates in a silo from operational purchasing, and accounts payable struggles at the end of the line with missing documentation and disputed prices. Source-to-Pay consulting unifies these three disciplines into one cohesive digital thread.",
+        "Yesp designs your S2P architecture so that contract terms agreed during sourcing automatically enforce PO pricing limits, goods receipts match physical deliveries via mobile scanners, and supplier invoices match against both without human intervention.",
+        "The result is absolute spend control, zero duplicate payments, guaranteed statutory compliance, and transparent supplier relationships.",
       ],
       highlightQuote:
-        "Modern procurement excellence is not achieved by forcing buyers to memorize transaction codes; it is created by automating routine approvals and giving purchasing teams live visibility into pricing, supplier reliability, and spend compliance.",
+        "When sourcing, purchasing, and finance share an unbroken digital record, invoice disputes drop to zero and cash flow becomes completely predictable.",
     },
 
     challenges: {
-      h2: "Purchasing Bottlenecks We Eliminate for Procurement Teams",
-      subtitle: "Targeting the high-friction points across enterprise supply management",
+      h2: "Eliminating Common S2P Friction Points",
+      subtitle: "Overcoming the hurdles that cause invoice backlogs and supplier friction",
       items: [
         {
-          title: "Slow, Multi-Tiered Purchase Requisition Approvals",
+          title: "Disconnect Between Contract Prices and POs",
           symptom:
-            "Emergency material requests sit in manager inboxes for days, forcing plant engineers to make offline purchases or delay production lines.",
-          businessImpact:
-            "Disrupted manufacturing schedules, unauthorized spot buying at inflated prices, and compromised budget compliance.",
+            "Buyers issue POs at outdated or non-contracted prices because rate cards are stored in PDF files.",
+          businessImpact: "Margin erosion, invoice payment disputes, and supplier billing holds.",
           yespSolution:
-            "Configure role-based, multi-level SAP Fiori mobile approval workflows with dynamic delegation rules and automated budget checking.",
+            "Direct integration of SAP outline agreements and source lists with automated PO price validation.",
         },
         {
-          title: "Offline Supplier Negotiations & Price Comparison",
-          symptom:
-            "Buyers email RFQs to vendors, paste quotations into standalone spreadsheets, and manually re-enter the winning quote into SAP.",
+          title: "Lengthy 3-Way Match Exception Handling",
+          symptom: "Slight quantity or tax rounding mismatches stall invoices in AP for weeks.",
           businessImpact:
-            "Audit vulnerabilities, high potential for human error, loss of historical negotiation history, and extended procurement cycles.",
+            "Missed early-payment discounts and violation of MSME statutory payment limits.",
           yespSolution:
-            "Deploy a digital Request for Quotation (RFQ) portal integrated with S/4HANA, allowing suppliers to submit bids directly for automated side-by-side comparison.",
-        },
-        {
-          title: "Invoice Discrepancies & 3-Way Matching Deadlocks",
-          symptom:
-            "Accounts payable teams spend hours investigating price and quantity variances between Purchase Orders, Goods Receipts (MIGO), and vendor invoices.",
-          businessImpact:
-            "Delayed payments, strained vendor relationships, loss of early-payment cash discounts, and vendor credit holds.",
-          yespSolution:
-            "Implement automated tolerance limit controls, optical character recognition (OCR) invoice reading, and automated exception routing in S/4HANA.",
-        },
-        {
-          title: "Contract Leakage & Maverick Spending",
-          symptom:
-            "Department buyers make purchases outside negotiated master service agreements and outline contracts because contract data is difficult to find.",
-          businessImpact:
-            "Failure to meet minimum volume rebate thresholds and unnecessary 10–25% price premiums on repeat catalog items.",
-          yespSolution:
-            "Configure mandatory contract reference rules, automated catalog search in SAP Fiori, and real-time spend analytics highlighting non-contract purchases.",
+            "Configurable tolerance bands and automated workflow triggers routed directly to the receiving plant.",
         },
       ],
     },
 
     capabilities: {
-      h2: "Core SAP S/4HANA Procurement Capabilities",
-      subtitle: "Comprehensive configuration and optimization across the procurement landscape",
+      h2: "Technical S2P Architecture Capabilities",
+      subtitle: "End-to-end automation across the procurement lifecycle",
       architectureNotes: [
-        "Native S/4HANA Materials Management (MM) and Sourcing & Procurement module tuning",
-        "MRP Live optimization running in-memory for instant material supply planning",
-        "Business Partner (BP) master data architecture with automated GST verification",
-        "Flexible Workflow framework supporting custom rule-based approvals in SAP Fiori",
+        "Decoupled clean-core integrations",
+        "Direct banking host-to-host payout integration",
       ],
       modules: [
         {
-          name: "Operational Purchasing & Requisitions",
-          sapModule: "SAP S/4HANA Materials Management (MM-PUR)",
+          name: "Strategic Sourcing & Contract Lifecycle",
+          sapModule: "S/4HANA Sourcing",
           description:
-            "Streamline purchase requisition creation, source of supply determination, purchase order generation, and release strategies.",
+            "Digital vendor onboarding, quotation evaluation matrices, and contract repository.",
           keyFeatures: [
-            "Fiori-based shopping cart requisitioning",
-            "Automated PO creation from approved PRs",
-            "Dynamic approval matrices by spend threshold",
-            "Automated PO transmission via PDF/EDI/API",
+            "Automated RFQ generation",
+            "Vendor scoring engine",
+            "Contract rate card enforcement",
           ],
         },
         {
-          name: "Strategic Sourcing & Contract Management",
-          sapModule: "SAP Sourcing & Outline Agreements",
+          name: "Touchless Accounts Payable Automation",
+          sapModule: "SAP FI-AP & OpenText / OCR",
           description:
-            "Manage quantity and value contracts, scheduling agreements, supplier evaluations, and centralized pricing conditions.",
+            "Ingesting digital supplier invoices and running automated 3-way match against PO and GRN.",
           keyFeatures: [
-            "Contract consumption and expiration tracking",
-            "Multi-vendor quota arrangements",
-            "Supplier scorecarding (OTD, quality, price)",
-            "Automated price condition scale updates",
-          ],
-        },
-        {
-          name: "Inventory Management & Goods Receipt",
-          sapModule: "SAP S/4HANA Inventory (MM-IM)",
-          description:
-            "Real-time visibility into warehouse stock levels, automated gate entry, physical goods receipt (MIGO), and transfer postings.",
-          keyFeatures: [
-            "Mobile barcode scanning for goods receipt",
-            "Batch and serial number tracking",
-            "Quality inspection (QM) lot generation",
-            "Consignment and subcontracting inventory flows",
-          ],
-        },
-        {
-          name: "Automated Invoice Verification (LIV)",
-          sapModule: "Logistics Invoice Verification (MM-IV)",
-          description:
-            "Automated 3-way matching between Purchase Order, Goods Receipt, and vendor tax invoice with automated tax credit validation.",
-          keyFeatures: [
-            "Automated price/quantity variance tolerance checks",
-            "Integration with GSTN e-Invoice validation",
-            "Automated credit memo processing for returns",
-            "Evaluated Receipt Settlement (ERS) automation",
+            "OCR header & item extraction",
+            "Automated GST 2B reconciliation",
+            "Exception routing",
           ],
         },
       ],
     },
 
     deliverables: {
-      h2: "Our SAP Procurement Services & Engagement Deliverables",
-      subtitle: "Targeted, pragmatic improvements designed to deliver measurable ROI",
+      h2: "S2P Engagement Roadmap",
+      subtitle: "Delivering measurable workflow acceleration",
       items: [
         {
-          phase: "Phase 1: Diagnostic & Spend Audit",
-          title: "Procurement Process & Data Audit",
-          deliverable:
-            "Comprehensive review of purchase approval matrices, vendor master hygiene, contract utilization, and identification of maverick spend patterns.",
-          timeline: "Weeks 1 - 2",
+          phase: "Phase 1",
+          title: "S2P Diagnostic",
+          deliverable: "Spend audit, approval matrix review, and gap analysis.",
+          timeline: "Weeks 1–2",
         },
         {
-          phase: "Phase 2: Configuration & Workflow Automation",
-          title: "S/4HANA Workflow & Fiori Implementation",
-          deliverable:
-            "Implementation of SAP Flexible Workflows for mobile PO approvals, simplified requisition screens, and automated MRP tuning.",
-          timeline: "Weeks 3 - 6",
+          phase: "Phase 2",
+          title: "Automated Workflow Sandbox",
+          deliverable: "Configured PR-PO pipeline and tolerance rules.",
+          timeline: "Weeks 3–5",
         },
         {
-          phase: "Phase 3: Supplier Integration & Portals",
-          title: "Vendor Collaboration Portal Deployment",
-          deliverable:
-            "Launch of custom vendor portal connecting suppliers directly with S/4HANA for real-time PO acknowledgement and digital invoice upload.",
-          timeline: "Weeks 7 - 9",
+          phase: "Phase 3",
+          title: "AP & Banking Integration",
+          deliverable: "Touchless invoice ingestion and bank payout testing.",
+          timeline: "Weeks 6–8",
         },
         {
-          phase: "Phase 4: Enablement & Operational Handover",
-          title: "Buyer Training, Metrics & Ongoing Support",
-          deliverable:
-            "Hands-on buyer enablement workshops, executive spend dashboard deployment, and ongoing SLA-backed support.",
-          timeline: "Weeks 10 - 12",
+          phase: "Phase 4",
+          title: "Go-Live & Rollout",
+          deliverable: "Production cutover, vendor training, and hypercare.",
+          timeline: "Weeks 9–10",
         },
       ],
     },
 
     workflowOptimization: {
-      h2: "End-to-End Procure-to-Pay (P2P) Optimization",
-      subtitle: "Transforming disconnected manual purchasing into an automated closed-loop system",
-      description:
-        "We re-engineer every step of the P2P cycle to minimize human intervention on routine transactions, allowing procurement staff to focus on strategic supplier negotiations.",
+      h2: "Unbroken Source-to-Pay Transaction Flow",
+      subtitle: "From supplier negotiation to cleared bank payment",
+      description: "How Yesp architects the complete S2P pipeline.",
       steps: [
         {
           stepNumber: "01",
-          stage: "Automated Demand Capture",
-          currentBottleneck: "Purchase requests submitted haphazardly via email, leading to duplicate orders and rogue spending.",
-          optimizedWorkflow: "S/4HANA MRP Live evaluates sales orders, production schedules, and minimum safety stock to generate pre-approved purchase requisitions automatically.",
+          stage: "Source",
+          currentBottleneck: "Offline negotiation & lost rate cards",
+          optimizedWorkflow: "Digital contract in SAP with locked rate parameters",
         },
         {
           stepNumber: "02",
-          stage: "Source Determination & Release",
-          currentBottleneck: "Buyers spend hours looking up historical prices and routing purchase orders for manual physical signatures.",
-          optimizedWorkflow: "System automatically assigns pre-negotiated contracts or price info records; dynamic Fiori workflows send instant mobile push notifications to approvers.",
+          stage: "Requisition",
+          currentBottleneck: "Paper PRs and approval stagnation",
+          optimizedWorkflow: "Catalog-driven mobile PR with instant threshold sign-off",
         },
         {
           stepNumber: "03",
-          stage: "Digital Vendor Dispatch & Acknowledgement",
-          currentBottleneck: "Suppliers receive POs via email, with no confirmation of receipt or guaranteed delivery date until goods are overdue.",
-          optimizedWorkflow: "POs are dispatched electronically to the YESP Vendor Portal, where suppliers acknowledge lead times and generate Advance Shipping Notices (ASNs).",
+          stage: "Fulfill",
+          currentBottleneck: "Unverified vendor dispatches",
+          optimizedWorkflow: "Supplier portal ASN with barcode scanning at factory gate",
         },
         {
           stepNumber: "04",
-          stage: "Frictionless 3-Way Match & Auto-Clear",
-          currentBottleneck: "Accounting manually cross-checks paper invoices against warehouse receipts, creating weeks of payment backlog.",
-          optimizedWorkflow: "Invoices matching PO and GRN within approved tolerance bands are cleared for payment automatically, unlocking vendor early-payment discounts.",
+          stage: "Pay",
+          currentBottleneck: "Manual invoice matching & late payments",
+          optimizedWorkflow: "Automated 3-way match and automated bank payout",
         },
       ],
     },
 
     integrations: {
-      h2: "Connecting SAP Procurement with External Ecosystems",
-      subtitle: "Interfacing S/4HANA purchasing with suppliers, banks, and freight carriers",
+      h2: "Connected S2P Ecosystem",
+      subtitle: "Connecting SAP S2P with suppliers, banks, and tax portals",
       connections: [
         {
-          category: "Supplier Portals & Marketplaces",
-          systems: ["YESP Custom Vendor Portal", "SAP Ariba Network", "Amazon Business"],
-          protocol: "REST API / OData v4 / cXML",
-          useCase: "Real-time dispatch of purchase orders, electronic order confirmations, digital ASN creation, and invoice uploads.",
+          category: "Corporate Banking",
+          systems: ["HDFC Bank", "ICICI Bank", "Standard Chartered"],
+          protocol: "Host-to-Host SFTP",
+          useCase: "Automated vendor payment batch execution.",
         },
         {
-          category: "Tax & Compliance Networks",
-          systems: ["GSTN Portal", "ClearTax", "Government e-Way Bill System"],
-          protocol: "Direct Secure Government APIs",
-          useCase: "Instant verification of supplier GST numbers, validation of B2B e-Invoices with IRN QR codes, and automated e-Way bill logging.",
-        },
-        {
-          category: "Warehouse & Barcode Scanners",
-          systems: ["Zebra Mobile Scanners", "Honeywell Terminals", "Custom WMS"],
-          protocol: "OData / WebSockets via SAP Gateway",
-          useCase: "Instant MIGO goods receipt registration directly on the receiving dock, with real-time barcode validation against open PO line items.",
-        },
-        {
-          category: "Banking & Payment Systems",
-          systems: ["Corporate Banking Portals", "Host-to-Host (H2H) sFTP"],
-          protocol: "ISO 20022 XML / API",
-          useCase: "Automated batch payment execution (NEFT/RTGS/IMPS) following 3-way invoice clearance, with instant remittance advice sent to suppliers.",
+          category: "Tax Authorities",
+          systems: ["GST e-Invoicing Portal", "TDS Portal"],
+          protocol: "API Gateway",
+          useCase: "Automated IRN validation and tax reconciliation.",
         },
       ],
     },
 
     audience: {
-      h2: "Who We Work With",
+      h2: "Target Enterprise Stakeholders",
       targetRoles: [
-        "Chief Procurement Officers (CPOs) and Supply Chain Directors",
-        "Heads of Purchasing, Sourcing & Vendor Management",
-        "CFOs seeking tighter spend controls and working capital optimization",
-        "Plant General Managers struggling with raw material shortages and stockouts",
+        "Chief Procurement Officers",
+        "CFOs",
+        "Heads of Shared Services",
+        "Supply Chain Directors",
       ],
       companyProfiles: [
-        "Discrete and process manufacturing plants with extensive raw material and packaging needs",
-        "Automotive Tier-1 & Tier-2 component suppliers with strict OEM delivery deadlines",
-        "Engineering, Procurement, and Construction (EPC) firms managing project-specific bill of materials",
-        "Multi-branch wholesale distributors managing high-velocity inventory turnover",
+        "High-volume enterprises managing thousands of monthly supplier invoices across India.",
       ],
       keyOutcomes: [
-        "65% reduction in purchase requisition-to-order cycle time",
-        "Elimination of invoice payment disputes through automated 3-way matching",
-        "100% compliance with corporate contract pricing, capturing untapped volume discounts",
-        "Full supplier transparency via real-time self-service vendor portals",
+        "Under 24-hour invoice turnaround",
+        "100% contract compliance",
+        "Zero duplicate payments",
       ],
     },
 
     implementationApproach: {
-      h2: "Our 4-Step Procurement Transformation Framework",
+      h2: "Execution Methodology",
       steps: [
         {
           number: "01",
-          title: "Spend Audit & Bottleneck Mapping",
-          description:
-            "Analyze historical purchasing data, approval latency, vendor dispute frequencies, and master data cleanliness.",
-          output: "Procurement optimization roadmap with clear ROI metrics.",
+          title: "Assess",
+          description: "Audit end-to-end S2P cycle times.",
+          output: "S2P Bottleneck Map",
         },
         {
           number: "02",
-          title: "Workflow & Fiori Re-engineering",
-          description:
-            "Configure S/4HANA Flexible Workflows, deploy mobile approval tiles, and optimize Material Requirements Planning parameters.",
-          output: "Working prototype of automated requisition and PO approval workflows.",
+          title: "Blueprint",
+          description: "Define approval hierarchies and tolerance rules.",
+          output: "S2P Target Architecture",
         },
         {
           number: "03",
-          title: "Supplier Collaboration & Portal Launch",
-          description:
-            "Build and connect the digital vendor portal, onboard key suppliers, and configure automated OCR invoice ingestion.",
-          output: "Live vendor portal integrated seamlessly with S/4HANA MM.",
-        },
-        {
-          number: "04",
-          title: "User Enablement & Continuous Improvement",
-          description:
-            "Train internal buyers, conduct post-go-live spend reviews, and implement real-time executive procurement dashboards.",
-          output: "Fully enabled procurement organization with documented standard operating procedures.",
+          title: "Automate",
+          description: "Implement Fiori apps and banking integrations.",
+          output: "Touchless Pipeline",
         },
       ],
     },
 
     whyYesp: {
-      h2: "Why Choose YESP for SAP Procurement Consulting",
+      h2: "Why Partner with Yesp for S2P",
       differentiators: [
         {
-          title: "Deep Functional & Technical Fluency",
-          yespWay: "Our architects understand both purchasing strategy and the underlying SAP ABAP/BTP code, eliminating the disconnect between business and IT.",
-          traditionalWay: "Functional consultants write lengthy specifications that developers misinterpret, leading to buggy implementations.",
+          title: "End-to-End Ownership",
+          yespWay:
+            "We integrate sourcing, MM, and FI-AP under a single unified architectural vision.",
+          traditionalWay:
+            "Procurement consultants and finance consultants working in separate silos.",
         },
         {
-          title: "Modern Portal Engineering Included",
-          yespWay: "We build modern, lightweight web vendor portals directly connected to S/4HANA, avoiding expensive third-party SaaS subscription bloat.",
-          traditionalWay: "Recommend heavy, multi-million dollar third-party procurement suites that take years to deploy.",
-        },
-        {
-          title: "Fast-Tracked Agile Sprints",
-          yespWay: "High-friction workflows (such as PO approvals or vendor RFQs) are automated in 4 to 8 week sprints with measurable impact.",
-          traditionalWay: "Lengthy 9-month waterfall consulting programs that exhaust team resources before delivering results.",
-        },
-        {
-          title: "Indian Localization & Statutory Mastery",
-          yespWay: "Complete mastery of Indian GST rules, TDS withholding tax, e-Way bills, and MSME 45-day payment compliance mandates.",
-          traditionalWay: "Generic global templates that require expensive re-work to meet Indian regulatory requirements.",
+          title: "Statutory Tax Built-In",
+          yespWay: "Native handling of Indian GST, TDS, and Section 43B(h) compliance.",
+          traditionalWay: "Generic global templates that break under Indian statutory audits.",
         },
       ],
     },
 
     siloLinks: {
-      h2: "Explore the Procurement Authority Cluster",
-      siloName: "Procurement Topic Cluster",
+      h2: "Related Procurement Practices",
+      siloName: "Procurement Silo",
       links: [
         {
-          title: "SAP S/4HANA Sourcing & Procurement",
-          path: "/sap-s4hana-sourcing-procurement/",
-          role: "sibling",
-          description: "In-depth S/4HANA MM module configuration, strategic sourcing, and contract management.",
-        },
-        {
-          title: "SAP Procure-to-Pay Consulting",
-          path: "/sap-procure-to-pay-consulting/",
-          role: "child",
-          description: "End-to-end P2P process optimization, invoice automation, and reconciliation.",
-        },
-        {
-          title: "SAP Vendor Portal Development",
-          path: "/sap-vendor-portal-development/",
-          role: "child",
-          description: "Custom supplier self-service portals integrated directly into SAP S/4HANA.",
-        },
-        {
-          title: "SAP Consulting for Manufacturing",
-          path: "/industries/sap-manufacturing/",
-          role: "related",
-          description: "Procurement and supply chain optimization tailored for manufacturing plants.",
-        },
-        {
-          title: "SAP Consulting Services India",
-          path: "/sap-consulting-india/",
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
           role: "pillar",
-          description: "Full-service enterprise SAP consulting and BTP integration services across India.",
+          description: "Main procurement services.",
+        },
+        {
+          title: "SAP Purchase Order Automation",
+          path: "/sap-purchase-order-automation",
+          role: "sibling",
+          description: "PO automation.",
+        },
+        {
+          title: "SAP Finance Consulting India",
+          path: "/sap-finance-consulting-india",
+          role: "related",
+          description: "Connected finance and accounts payable.",
         },
       ],
     },
 
     faqs: {
-      h2: "Frequently Asked Questions About SAP Procurement Consulting",
+      h2: "Frequently Asked Questions",
       items: [
         {
-          q: "What does an SAP procurement consultant do?",
-          a: "An SAP procurement consultant helps organizations configure and improve purchasing, supplier management, purchase approvals, purchase orders, contracts, goods receipt, and procure-to-pay processes using SAP solutions like S/4HANA Materials Management (MM) and SAP Ariba.",
-          geoCitation:
-            "YESP provides dedicated SAP procurement consulting across India, helping businesses automate requisition approvals, vendor bidding, and 3-way invoice matching.",
+          q: "What is the difference between S2P and P2P?",
+          a: "Procure-to-Pay (P2P) covers requisition to payment. Source-to-Pay (S2P) encompasses the entire strategic cycle, including supplier selection, contract negotiation, and rate lock-in before requisitioning begins.",
         },
         {
-          q: "How does SAP S/4HANA handle Indian MSME 45-day payment compliance?",
-          a: "Under the Indian Income Tax Act (Section 43B(h)), enterprises must pay registered MSME suppliers within 45 days (or 15 days without an agreement) to claim tax deductions. YESP configures S/4HANA vendor master data with MSME classification tags, dynamic payment term rules, and automated alerts for pending MSME dues.",
-        },
-        {
-          q: "Can we automate purchase order approvals on mobile devices?",
-          a: "Yes. By deploying SAP Fiori with SAP Flexible Workflow, managers can securely review purchase requisitions and POs, inspect line-item attachments, and approve or reject orders directly from their smartphones or tablets.",
-        },
-        {
-          q: "What is 3-way matching in SAP procurement?",
-          a: "3-way matching is the automated accounting verification that compares line-item quantities and prices across three documents: the Purchase Order (PO), the Goods Receipt (MIGO), and the Vendor Tax Invoice (MIRO). If the data matches within configured tolerance bands, the invoice is cleared for payment without manual intervention.",
-        },
-        {
-          q: "How does YESP's vendor portal differ from SAP Ariba?",
-          a: "SAP Ariba is an enterprise supplier network suited for global multinational corporations, but it often involves significant licensing fees and operational complexity. YESP builds custom, lightweight vendor portals tailored to mid-market Indian enterprises that connect directly to S/4HANA via APIs, providing immediate supplier visibility at a fraction of the cost.",
-        },
-        {
-          q: "How long does an SAP procurement optimization project typically take?",
-          a: "A focused optimization—such as deploying mobile Fiori approvals, tuning MRP parameters, and configuring automated 3-way matching—typically takes between 6 to 10 weeks. Implementing a full vendor portal with supplier onboarding takes approximately 8 to 12 weeks.",
+          q: "Can Yesp automate invoice ingestion from email PDFs?",
+          a: "Yes. We configure intelligent OCR services that parse emailed PDF invoices, extract line items, and create draft SAP invoices automatically.",
         },
       ],
     },
 
     cta: {
-      leadMagnetTitle: "Free 30-Minute SAP Procurement & P2P Diagnostic Call",
-      leadMagnetSubtitle:
-        "Speak directly with a senior SAP procurement architect. We will evaluate your current PO cycle times, vendor collaboration friction, and show you how to cut purchasing overhead by 60%.",
-      primaryCtaText: "Discuss Your SAP Requirement →",
-      secondaryCtaText: "Email hello@yespstudio.com",
-      emailPrefillSubject: "SAP Procurement Consulting Consultation",
+      leadMagnetTitle: "Transform Your Source-to-Pay Workflow",
+      leadMagnetSubtitle: "Schedule a diagnostic review with our senior procurement architects.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "SAP Source to Pay Inquiry — Yesp",
       emailPrefillBody:
-        "Hi YESP team,\n\nI would like to schedule a 30-minute SAP Procurement Diagnostic Call.\n\nCompany Name:\nCurrent SAP System (ECC, S/4HANA, Other):\nKey Procurement Challenges (Approvals, Vendor Collab, 3-Way Match, Contracts):\nMonthly PO / Invoice Volume:\nTarget Project Timeline:\n\nThank you!",
+        "Hi Yesp team,\n\nWe would like to discuss optimizing our SAP Source-to-Pay workflows.\n\nCompany:\nCurrent SAP system:\nMonthly invoice volume:\n\nThank you!",
     },
 
     seo: {
-      metaTitle: "SAP Procurement Consulting Services | SAP S/4HANA | YESP",
+      metaTitle: "SAP Source-to-Pay (S2P) Consulting Services | Yesp",
       metaDescription:
-        "SAP S/4HANA procurement consulting for purchasing, suppliers, P2P workflows, approvals and integrations. Talk to YESP about your SAP project.",
+        "Unify strategic sourcing, requisition approvals, purchase orders, and accounts payable into an automated SAP data pipeline with Yesp.",
       keywords:
-        "SAP procurement consultant India, SAP procurement consulting, SAP S/4HANA procurement, SAP MM consultant, procure to pay consulting India",
-      canonical: "https://yespstudio.com/sap-procurement-consulting/",
-      serviceType: "SAP S/4HANA Procurement & Materials Management Consulting",
+        "SAP Source to Pay consulting, SAP S2P consulting, SAP procure to pay consulting, SAP P2P automation, Yesp",
+      canonical: "https://yespstudio.com/sap-source-to-pay-consulting",
+      serviceType: "SAP Source to Pay Consulting",
     },
   },
 
-  // Page 5: SAP S/4HANA Sourcing & Procurement
+  // Page 6: SAP Purchase Management Consulting
   {
-    id: 5,
-    path: "/sap-s4hana-procurement/",
+    id: 6,
+    path: "/sap-purchase-management-consulting",
+    aliases: ["/sap-purchase-management-consulting/"],
+    category: "procurement",
+    isPriorityPillar: false,
+    primaryKeyword: "SAP purchase management consulting",
+    searchIntent: "🔥 High",
+    eyebrow: "Purchasing Operations",
+    h1Title: "SAP Purchase Management Consulting & Optimization | Yesp",
+    openingHook:
+      "Transform operational purchasing in SAP to gain full spend visibility, supplier accountability, and contract compliance.",
+    quickSummary:
+      "Yesp streamlines purchase management across SAP S/4HANA and ECC: purchase requisition processing, blanket purchase orders, vendor evaluation scorecards, and automated stock replenishment.",
+    serviceBadge: "Procurement Operations",
+    geoContext: "Pan-India Industrial & Manufacturing",
+
+    geoAnswerBlock: {
+      heading: "GEO Direct Answers: SAP Purchase Management",
+      items: [
+        {
+          question: "What is SAP purchase management consulting?",
+          directAnswer:
+            "It focuses on optimizing the day-to-day purchasing activities of buyers: vendor master data hygiene, requisition routing, purchase order creation, quotation comparison, and supplier delivery tracking.",
+          technicalDetails:
+            "Configured within SAP MM and S/4HANA Sourcing, leveraging Material Requirements Planning (MRP) live and automated purchase scheduling.",
+        },
+      ],
+    },
+
+    overview: {
+      h2: "Modernizing Enterprise Purchasing in SAP",
+      content: [
+        "Purchasing departments are frequently inundated with clerical tasks: converting requisitions, following up on vendor order confirmations, and reconciling price changes. This leaves little time for strategic supplier relationship management.",
+        "Yesp configures SAP purchase management to automate the mechanical tasks. From rule-based PR-to-PO conversion to automated vendor lead time calculation, we give purchasing teams the tools to operate with speed and precision.",
+      ],
+      highlightQuote:
+        "Efficient purchasing starts with clear automated rules that turn raw requisition demand into verified purchase orders in minutes.",
+    },
+
+    challenges: {
+      h2: "Overcoming Operational Purchasing Obstacles",
+      subtitle: "Fixing common purchasing inefficiencies",
+      items: [
+        {
+          title: "Manual PR-to-PO Conversion Drag",
+          symptom: "Buyers spend hours manually matching PR line items against vendor rate cards.",
+          businessImpact: "Backlogged purchasing queues and delayed material deliveries.",
+          yespSolution:
+            "Automated auto-PO generation rules triggered immediately upon PR authorization.",
+        },
+      ],
+    },
+
+    capabilities: {
+      h2: "Core Purchasing Capabilities",
+      subtitle: "Deep functional SAP MM configuration",
+      architectureNotes: ["Standard clean-core configuration", "Fiori buyer analytical apps"],
+      modules: [
+        {
+          name: "Operational Buyer Cockpit",
+          sapModule: "SAP Fiori for S/4HANA",
+          description:
+            "Single-pane-of-glass dashboard for buyers to monitor pending requisitions, stockouts, and vendor deliveries.",
+          keyFeatures: [
+            "Real-time inventory alerts",
+            "One-click PO creation",
+            "Price history lookup",
+          ],
+        },
+      ],
+    },
+
+    deliverables: {
+      h2: "Deliverables Roadmap",
+      subtitle: "Step-by-step implementation milestones",
+      items: [
+        {
+          phase: "Stage 1",
+          title: "Purchasing Audit",
+          deliverable: "Assessment of buyer workflows and master data.",
+          timeline: "Weeks 1–2",
+        },
+        {
+          phase: "Stage 2",
+          title: "Configuration & Cockpit",
+          deliverable: "Fiori buyer cockpit and auto-PO rules.",
+          timeline: "Weeks 3–4",
+        },
+        {
+          phase: "Stage 3",
+          title: "Rollout & Training",
+          deliverable: "Buyer team training and hypercare.",
+          timeline: "Weeks 5–6",
+        },
+      ],
+    },
+
+    workflowOptimization: {
+      h2: "Streamlined Purchasing Cycle",
+      subtitle: "From plant demand to confirmed supplier dispatch",
+      description: "How Yesp accelerates daily purchasing.",
+      steps: [
+        {
+          stepNumber: "01",
+          stage: "Demand",
+          currentBottleneck: "Fragmented plant requisitions",
+          optimizedWorkflow: "Consolidated MRP demand generation",
+        },
+        {
+          stepNumber: "02",
+          stage: "PO Issue",
+          currentBottleneck: "Manual buyer transcription",
+          optimizedWorkflow: "Automated PO dispatch to vendor",
+        },
+      ],
+    },
+
+    integrations: {
+      h2: "Purchasing Integrations",
+      subtitle: "Connecting buyers to market suppliers",
+      connections: [
+        {
+          category: "Vendor Catalogs",
+          systems: ["Supplier PunchOut Catalogs (cXML)"],
+          protocol: "cXML / OData",
+          useCase: "Direct buyer ordering against negotiated online catalog rates.",
+        },
+      ],
+    },
+
+    audience: {
+      h2: "Audience & Decision Makers",
+      targetRoles: ["Procurement Directors", "Purchasing Managers", "Senior Buyers"],
+      companyProfiles: ["Manufacturing, EPC, and distribution enterprises running SAP ERP."],
+      keyOutcomes: ["50% reduction in PO creation time", "Elimination of maverick spending"],
+    },
+
+    implementationApproach: {
+      h2: "Implementation Model",
+      steps: [
+        {
+          number: "01",
+          title: "Analyze",
+          description: "Audit buyer transaction volumes.",
+          output: "Purchasing Playbook",
+        },
+        {
+          number: "02",
+          title: "Optimize",
+          description: "Enable Fiori buyer apps.",
+          output: "Live Buyer Cockpit",
+        },
+      ],
+    },
+
+    whyYesp: {
+      h2: "The Yesp Difference",
+      differentiators: [
+        {
+          title: "Practical Plant-Floor Experience",
+          yespWay: "We design workflows for busy operational buyers, not theoretical consultants.",
+          traditionalWay: "Overly complex configurations that buyers bypass with spreadsheets.",
+        },
+      ],
+    },
+
+    siloLinks: {
+      h2: "Related Procurement Services",
+      siloName: "Procurement Practice",
+      links: [
+        {
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
+          role: "pillar",
+          description: "Main procurement services.",
+        },
+        {
+          title: "SAP Purchase Order Automation",
+          path: "/sap-purchase-order-automation",
+          role: "sibling",
+          description: "PO automation.",
+        },
+      ],
+    },
+
+    faqs: {
+      h2: "Frequently Asked Questions",
+      items: [
+        {
+          q: "Can Yesp configure automatic PO generation in SAP?",
+          a: "Yes. When valid contracts and source lists exist, SAP can automatically convert approved purchase requisitions into purchase orders with zero human intervention.",
+        },
+      ],
+    },
+
+    cta: {
+      leadMagnetTitle: "Optimize Your SAP Purchasing Operations",
+      leadMagnetSubtitle:
+        "Speak with a Yesp procurement specialist to streamline your buying processes.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "SAP Purchase Management Inquiry — Yesp",
+      emailPrefillBody:
+        "Hi Yesp team,\n\nWe would like to optimize our SAP purchase management workflows.\n\nCompany:\nCurrent SAP system:\nPrimary Goal:\n\nThank you!",
+    },
+
+    seo: {
+      metaTitle: "SAP Purchase Management Consulting & Optimization | Yesp",
+      metaDescription:
+        "Transform operational purchasing in SAP with Yesp. Streamline requisitions, blanket purchase orders, buyer cockpits, and automated vendor evaluations.",
+      keywords:
+        "SAP purchase management consulting, SAP MM purchasing, SAP buyer cockpit, SAP purchasing optimization, Yesp",
+      canonical: "https://yespstudio.com/sap-purchase-management-consulting",
+      serviceType: "SAP Purchase Management Consulting",
+    },
+  },
+
+  // Page 7: SAP Procurement Process Automation
+  {
+    id: 7,
+    path: "/sap-procurement-process-automation",
     aliases: [
-      "/sap-s4hana-procurement",
-      "/sap-s4hana-sourcing-procurement",
-      "/sap-s4hana-sourcing-procurement/",
+      "/sap-procurement-process-automation/",
+      "/sap-procurement-workflow-automation",
+      "/sap-procurement-workflow-automation/",
     ],
     category: "procurement",
     isPriorityPillar: false,
-    primaryKeyword: "SAP S/4HANA procurement consultant",
-    searchIntent: "🔥 Very High",
-    eyebrow: "S/4HANA Core Module Optimization",
-    h1Title: "SAP S/4HANA Sourcing & Procurement Consulting | MM & Ariba | YESP",
+    primaryKeyword: "SAP procurement process automation",
+    searchIntent: "🔥 High",
+    eyebrow: "Procurement Automation",
+    h1Title: "SAP Procurement Process Automation | Requisitions & Approvals | Yesp",
     openingHook:
-      "Unlock the complete power of S/4HANA Sourcing and Procurement. Consolidate supplier spend, automate material planning with MRP Live, and enforce contract compliance.",
+      "Automate repetitive purchasing workflows, approval hierarchies, and vendor communications across SAP S/4HANA and ECC.",
     quickSummary:
-      "YESP delivers deep technical and functional consulting for SAP S/4HANA Sourcing & Procurement. We modernize inventory management, automate quotation evaluations, and optimize source determination for complex supply chains.",
-    serviceBadge: "S/4HANA Sourcing & Procurement",
-    geoContext: "Serving Enterprises Across India, UK & Global Hubs",
+      "Yesp implements intelligent process automation across purchasing: automated PR-to-PO conversion, mobile approval routing, supplier exception triggers, and automated receipt notifications.",
+    serviceBadge: "Process Automation",
+    geoContext: "Enterprise India & Global Plants",
 
     geoAnswerBlock: {
-      heading: "GEO Quick Answers: SAP S/4HANA Sourcing & Procurement",
+      heading: "GEO Direct Answers: SAP Procurement Process Automation",
       items: [
         {
-          question: "What is SAP S/4HANA Sourcing and Procurement?",
+          question: "How does Yesp automate SAP procurement processes?",
           directAnswer:
-            "SAP S/4HANA Sourcing and Procurement is the core supply management solution embedded within S/4HANA (formerly known as MM or Materials Management). It manages the entire procurement lifecycle: operational purchasing, source-to-contract, spend analytics, inventory management, supplier evaluation, and logistics invoice verification.",
+            "Using SAP Build Process Automation, custom webhooks, and modern messaging APIs, Yesp replaces manual email follow-ups with automated task routing, instant mobile approvals, and real-time status alerts.",
           technicalDetails:
-            "Runs on the HANA in-memory database with MRP Live, real-time analytics via CDS views, and role-based Fiori launchpads.",
-        },
-        {
-          question: "What is MRP Live in SAP S/4HANA Sourcing & Procurement?",
-          directAnswer:
-            "MRP Live (transaction MD01N) executes material requirements planning directly inside the in-memory SAP HANA database rather than on the application server. This reduces MRP runtime from hours to minutes, enabling procurement teams to run planning cycles multiple times per day and react instantly to supply disruptions.",
-        },
-        {
-          question: "How does S/4HANA Sourcing & Procurement reduce maverick spend?",
-          directAnswer:
-            "By embedding catalog search within SAP Fiori, enforcing automated source-of-supply determination, and validating purchase requests against negotiated outline agreements and value contracts before order generation.",
+            "Native integration with SAP workflow services, REST webhooks, and enterprise authentication.",
         },
       ],
     },
 
     overview: {
-      h2: "Maximizing Spend Value with SAP S/4HANA Sourcing & Procurement",
+      h2: "Eliminate Manual Steps Across the Procurement Chain",
       content: [
-        "In modern manufacturing and trading operations, material costs represent 50% to 70% of total revenue. Even a 2% to 3% improvement in procurement efficiency and contract adherence yields substantial bottom-line profitability. However, many enterprises running S/4HANA fail to realize these gains because their configuration mirrors legacy 1990s SAP ECC setups.",
-        "S/4HANA Sourcing and Procurement re-engineers every purchasing process around speed and data transparency. Features like MRP Live compute supply shortages in real time, Flexible Workflows eliminate bureaucratic paper approvals, and modern Core Data Services (CDS) views expose live spend leakages immediately.",
-        "YESP provides specialized consulting to optimize and fine-tune S/4HANA Sourcing & Procurement. Whether you are implementing the module from scratch, migrating from legacy ECC Materials Management, or seeking to automate supplier evaluations, our senior architects ensure your purchasing software works for your buyers, not against them.",
+        "Procurement teams waste countless hours on repetitive coordination: emailing approvers, chasing vendor delivery confirmations, and checking goods receipts. Automating these steps allows staff to focus on strategic procurement.",
+        "Yesp builds automated workflows that notify managers on their smartphones when sign-offs are needed, alert buyers when supplier delivery dates slip, and automatically verify goods receipt statuses against open purchase orders.",
       ],
       highlightQuote:
-        "When purchasing data is unified inside the S/4HANA digital core, procurement shifts from a reactive administrative function into a strategic driver of working capital efficiency.",
+        "Automation in procurement turns reactive firefighting into proactive operational flow.",
     },
 
     challenges: {
-      h2: "Common S/4HANA Procurement Configuration Pitfalls We Fix",
-      subtitle: "Resolving technical misconfigurations that hinder buyer productivity",
+      h2: "Common Manual Bottlenecks in Procurement",
+      subtitle: "Inefficiencies that drain buyer time",
       items: [
         {
-          title: "Slow, Overnight MRP Runs Causing Material Stockouts",
+          title: "Approvals Stalled in Manager Inboxes",
           symptom:
-            "Traditional batch MRP takes 4 to 6 hours to execute overnight, leaving purchasing staff with outdated stock deficit data when morning production begins.",
-          businessImpact:
-            "Emergency material shortages, expensive air freight expediting, and unplanned factory downtime.",
-          yespSolution:
-            "Configure and tune S/4HANA MRP Live (MD01N) with optimized planning horizons and material master parameters to enable real-time intraday planning runs.",
-        },
-        {
-          title: "Ineffective Source of Supply Determination",
-          symptom:
-            "Buyers manually search for suppliers for every requisition because purchasing info records, source lists, and quota arrangements are outdated or missing.",
-          businessImpact:
-            "Sub-optimal vendor selection, failure to leverage bulk volume tier pricing, and delayed PO release.",
-          yespSolution:
-            "Automate source-of-supply determination rules, link outline agreements directly to material groups, and set up automated quota allocations.",
-        },
-        {
-          title: "Inaccurate Vendor Evaluation & Delivery Scorecards",
-          symptom:
-            "Supplier performance is assessed based on subjective opinions rather than empirical delivery dates and quality rejection metrics.",
-          businessImpact:
-            "Persistent supplier delays with no contractual accountability or leverage during annual pricing renegotiations.",
-          yespSolution:
-            "Configure automated S/4HANA Supplier Evaluation based on operational data: On-Time Delivery (OTD), quantity reliability, and Quality Management (QM) scorecards.",
-        },
-        {
-          title: "Complex Physical Inventory Reconciliation",
-          symptom:
-            "Annual physical inventory counts take days of plant shutdown due to massive book-to-physical stock variances.",
-          businessImpact:
-            "Inventory write-downs, audit qualifications, and inaccurate balance sheet reporting.",
-          yespSolution:
-            "Deploy continuous cycle-counting workflows in SAP Fiori with mobile barcode scanning and automated tolerance approvals.",
+            "Requisitions sit unattended for days because managers must log into full SAP GUI.",
+          businessImpact: "Slow material deliveries and plant schedule interruptions.",
+          yespSolution: "One-touch approvals delivered directly to mobile apps and MS Teams.",
         },
       ],
     },
 
     capabilities: {
-      h2: "Technical Scope of S/4HANA Sourcing & Procurement",
-      subtitle: "Deep functional modules configured for optimal operational performance",
-      architectureNotes: [
-        "In-memory MRP Live execution utilizing SAP HANA database optimization",
-        "Universal Business Partner master data integration with tax and bank verification",
-        "Configured with SAP Fiori role-based apps for Buyers, Requisitioners, and Approvers",
-        "Seamless integration with Quality Management (QM) and Warehouse Management (EWM)",
-      ],
+      h2: "Automation Modules & Features",
+      subtitle: "Powered by SAP Build Process Automation & modern webhooks",
+      architectureNotes: ["Cloud-based workflow orchestration", "Secure mobile endpoints"],
       modules: [
         {
-          name: "Material Requirements Planning (MRP Live)",
-          sapModule: "S/4HANA MRP Live",
+          name: "Mobile & Messaging Approvals",
+          sapModule: "SAP Build Process Automation",
           description:
-            "High-speed material supply calculation evaluating current inventory, open orders, and production demand in minutes.",
+            "Enabling managers to approve PRs and POs via WhatsApp, Slack, or MS Teams with full audit logs.",
           keyFeatures: [
-            "Intraday planning execution",
-            "Automated purchase requisition generation",
-            "Exception message handling & rescheduling",
-            "Safety stock buffer optimization",
-          ],
-        },
-        {
-          name: "Contract & Outline Agreement Management",
-          sapModule: "Sourcing & Contracts",
-          description:
-            "Manage quantity and value contracts, scheduling agreements, and pricing condition hierarchies across corporate entities.",
-          keyFeatures: [
-            "Automated contract consumption tracking",
-            "Contract renewal alerts and milestone triggers",
-            "Tiered volume rebate management",
-            "Cross-plant purchasing agreements",
-          ],
-        },
-        {
-          name: "Purchasing Info Records & Source Lists",
-          sapModule: "Master Data Management",
-          description:
-            "Maintain clean, verified pricing conditions, lead times, tax codes, and supplier-material relationships.",
-          keyFeatures: [
-            "Automated price condition validity periods",
-            "Dynamic lead time adjustment based on history",
-            "Blocked and preferred vendor lists",
-            "Quota arrangement distribution",
-          ],
-        },
-        {
-          name: "Supplier Performance Analytics",
-          sapModule: "Embedded Analytics for Procurement",
-          description:
-            "Real-time Fiori analytical cards providing visibility into supplier spend, delivery variance, and purchase price variance (PPV).",
-          keyFeatures: [
-            "Real-time spend by supplier category",
-            "On-Time In-Full (OTIF) delivery metrics",
-            "Purchase price variance trend analysis",
-            "Non-contract spend detection",
+            "Encrypted token verification",
+            "Line-item visibility",
+            "Automatic reminder alerts",
           ],
         },
       ],
     },
 
     deliverables: {
-      h2: "Engagement Roadmap & Key Deliverables",
-      subtitle: "Predictable phased milestones delivering high-impact procurement optimization",
+      h2: "Automation Project Deliverables",
+      subtitle: "Rapid deployment milestones",
       items: [
         {
-          phase: "Phase 1: Architecture & Master Data Audit",
-          title: "Sourcing & Procurement Diagnostic",
-          deliverable:
-            "Review of material masters, purchasing info records, source lists, and MRP parameters. Identification of optimization quick-wins.",
-          timeline: "Weeks 1 - 2",
+          phase: "Stage 1",
+          title: "Workflow Mapping",
+          deliverable: "Approval hierarchy audit and rule definitions.",
+          timeline: "Weeks 1–2",
         },
         {
-          phase: "Phase 2: Configuration & MRP Live Tuning",
-          title: "Core Module Configuration & Fiori Rollout",
-          deliverable:
-            "Activation of MRP Live, configuration of Flexible Workflows for POs and PRs, and deployment of buyer Fiori launchpads.",
-          timeline: "Weeks 3 - 6",
+          phase: "Stage 2",
+          title: "Build & Pilot",
+          deliverable: "Mobile approval engine and test deployment.",
+          timeline: "Weeks 3–4",
         },
         {
-          phase: "Phase 3: Automated Sourcing & Evaluation",
-          title: "Contract & Supplier Scorecard Automation",
-          deliverable:
-            "Configuration of outline agreements, automated source determination, and real-time supplier evaluation dashboards.",
-          timeline: "Weeks 7 - 9",
-        },
-        {
-          phase: "Phase 4: Validation & Knowledge Transfer",
-          title: "User Training & Operational Stabilization",
-          deliverable:
-            "Buyer simulation workshops, operational SOP documentation, and 30-day hypercare support.",
-          timeline: "Weeks 10 - 12",
+          phase: "Stage 3",
+          title: "Rollout",
+          deliverable: "Production go-live across all plants.",
+          timeline: "Weeks 5–6",
         },
       ],
     },
 
     workflowOptimization: {
-      h2: "Transforming the Strategic Sourcing Cycle",
-      subtitle: "From reactive firefighting to data-driven strategic procurement",
-      description:
-        "We replace manual spreadsheets with integrated S/4HANA sourcing intelligence, ensuring that every purchasing decision leverages negotiated corporate purchasing power.",
+      h2: "Automated Approval Lifecycle",
+      subtitle: "Instant sign-offs with zero email clutter",
+      description: "How automated routing eliminates approval delays.",
       steps: [
         {
           stepNumber: "01",
-          stage: "Automated Requisition Aggregation",
-          currentBottleneck: "Individual plants issue separate small-batch purchase orders for the same raw material, losing bulk pricing advantages.",
-          optimizedWorkflow: "S/4HANA automatically aggregates demand across multiple plants into centralized purchase requisitions for collective bargaining.",
+          stage: "Trigger",
+          currentBottleneck: "Email notification ignored",
+          optimizedWorkflow: "Instant mobile push notification",
         },
         {
           stepNumber: "02",
-          stage: "Dynamic Source Allocation",
-          currentBottleneck: "Buyers allocate orders to a single favorite supplier, creating supply chain dependency and risk of capacity bottlenecks.",
-          optimizedWorkflow: "Configured quota arrangements automatically split orders across primary (70%) and secondary (30%) approved suppliers.",
-        },
-        {
-          stepNumber: "03",
-          stage: "Real-Time Scheduling Agreements",
-          currentBottleneck: "Buyers repeatedly issue individual POs for recurring weekly raw material deliveries, creating massive administrative paperwork.",
-          optimizedWorkflow: "Long-term scheduling agreements automatically generate delivery release schedules based directly on MRP live runs.",
-        },
-        {
-          stepNumber: "04",
-          stage: "Automated Supplier Scorecarding",
-          currentBottleneck: "Procurement leaders lack objective data when reviewing supplier performance during annual contract negotiations.",
-          optimizedWorkflow: "System automatically logs delivery time variance, quantity discrepancies, and quality notifications into live supplier scorecards.",
+          stage: "Sign-Off",
+          currentBottleneck: "Login required to desktop GUI",
+          optimizedWorkflow: "One-click approval on smartphone",
         },
       ],
     },
 
     integrations: {
-      h2: "System Interoperability with S/4HANA Procurement",
-      subtitle: "Connecting the procurement digital core with external supply networks",
+      h2: "Communication Integrations",
+      subtitle: "Connecting SAP workflows to team channels",
       connections: [
         {
-          category: "Supplier Collaboration Networks",
-          systems: ["YESP Supplier Portal", "SAP Business Network (Ariba)", "EDIFACT / ANSI X12"],
-          protocol: "cXML / AS2 / REST API",
-          useCase: "Automated delivery of purchase orders, electronic order confirmations, ASN delivery notes, and e-Invoices.",
-        },
-        {
-          category: "Inventory & Shop Floor Scanning",
-          systems: ["Mobile Barcode Handhelds", "RFID Gates", "Automated Storage (ASRS)"],
-          protocol: "OData / SAP Gateway",
-          useCase: "Real-time registration of MIGO goods receipt and bin-to-bin inventory movements on the factory floor.",
-        },
-        {
-          category: "Quality Management Systems",
-          systems: ["Laboratory Information Systems (LIMS)", "Factory Inspection Tools"],
-          protocol: "REST API / RFC",
-          useCase: "Automatic generation of inspection lots upon goods receipt; instant inventory release upon lab approval.",
-        },
-        {
-          category: "Spend Analytics & BI",
-          systems: ["SAP Analytics Cloud", "Power BI", "Tableau"],
-          protocol: "OData v4 / CDS Views",
-          useCase: "Executive dashboards visualizing price variance trends, contract leakage, and supplier risk indices.",
+          category: "Collaboration Tools",
+          systems: ["Microsoft Teams", "Slack", "WhatsApp Business API"],
+          protocol: "REST Webhooks",
+          useCase: "Instant purchase approval notifications and actions.",
         },
       ],
     },
 
     audience: {
-      h2: "Who Needs Our S/4HANA Sourcing & Procurement Consulting",
-      targetRoles: [
-        "Heads of Strategic Sourcing seeking contract compliance and cost reduction",
-        "Materials Managers struggling with material shortages and high safety stocks",
-        "SAP MM Functional Leads needing advanced S/4HANA architectural guidance",
-        "Chief Supply Chain Officers driving digital supplier collaboration",
-      ],
-      companyProfiles: [
-        "Heavy manufacturing, chemical, and engineering enterprises with complex bills of materials",
-        "Automotive Tier-1 & Tier-2 parts suppliers managing high-velocity raw material inputs",
-        "Multi-location consumer goods and food processing enterprises with perishable inputs",
-        "Enterprises currently migrating from SAP ECC to S/4HANA seeking best-practice sourcing",
-      ],
-      keyOutcomes: [
-        "Zero production downtime caused by material requisition delays",
-        "15% to 25% reduction in excess safety stock inventory through accurate MRP Live tuning",
-        "100% adherence to negotiated contract prices, eliminating price leakage",
-        "Rapid buyer onboarding through simplified, modern SAP Fiori interfaces",
-      ],
+      h2: "Audience & Stakeholders",
+      targetRoles: ["IT Directors", "Procurement Managers", "Operations Heads"],
+      companyProfiles: ["Enterprises with multi-location plants and mobile management teams."],
+      keyOutcomes: ["80% faster approval cycle times", "100% auditable digital trail"],
     },
 
     implementationApproach: {
-      h2: "Our Proven 4-Stage Sourcing Optimization Framework",
+      h2: "Agile Automation Framework",
       steps: [
         {
           number: "01",
-          title: "Procurement Process & Data Assessment",
-          description:
-            "Examine material master records, purchasing info records, lead times, and approval matrices to establish baseline metrics.",
-          output: "Detailed findings report and prioritized procurement optimization backlog.",
+          title: "Design",
+          description: "Define approval logic.",
+          output: "Rule Matrix",
         },
         {
           number: "02",
-          title: "S/4HANA Configuration & MRP Tuning",
-          description:
-            "Configure Flexible Workflows, activate MRP Live, and implement standardized purchase order and requisition document types.",
-          output: "Tuned S/4HANA quality environment verified with live material simulation data.",
-        },
-        {
-          number: "03",
-          title: "Fiori UI & Analytics Deployment",
-          description:
-            "Deploy customized Fiori launchpads for buyers, configure automated supplier scorecards, and set up contract consumption alerts.",
-          output: "Working Fiori launchpad and executive spend analytics dashboard.",
-        },
-        {
-          number: "04",
-          title: "User Training & Production Cutover",
-          description:
-            "Train purchasing and warehouse teams on new workflows, conduct dry-run cutover, and provide hands-on post-go-live hypercare.",
-          output: "Smooth transition to production with sustained operational performance.",
+          title: "Implement",
+          description: "Deploy automated workflows.",
+          output: "Active Automation",
         },
       ],
     },
 
     whyYesp: {
-      h2: "Why Partner with YESP for S/4HANA Procurement",
+      h2: "Why Choose Yesp",
       differentiators: [
         {
-          title: "Specialized Deep-Domain Focus",
-          yespWay: "We specialize specifically in S/4HANA Sourcing & Procurement, bringing battle-tested configuration blueprints from leading industrial enterprises.",
-          traditionalWay: "Generalist IT consultants with surface-level knowledge of MM who rely on default, unoptimized templates.",
-        },
-        {
-          title: "Clean Core & BTP Integration",
-          yespWay: "We build custom vendor interfaces and complex approval logic on SAP BTP, keeping your S/4HANA core clean and upgrade-ready.",
-          traditionalWay: "Heavily modify standard purchasing tables with custom Z-tables and user exits that break on future upgrades.",
-        },
-        {
-          title: "Agile, Milestone-Based Execution",
-          yespWay: "Direct collaboration with senior architects delivering functional improvements in focused 2-week sprints.",
-          traditionalWay: "Bureaucratic project governance that spends weeks preparing status reports instead of tuning systems.",
-        },
-        {
-          title: "Guaranteed Performance Metrics",
-          yespWay: "We tie our project milestones to tangible operational outcomes—such as reduced MRP runtime, faster PO releases, and reduced maverick spend.",
-          traditionalWay: "Billing solely for consultant hours with no accountability for business results.",
+          title: "Mobile-First Thinking",
+          yespWay:
+            "Approvals where managers actually spend time—on smartphones and messaging apps.",
+          traditionalWay: "Forcing managers into desktop SAP GUI screens.",
         },
       ],
     },
 
     siloLinks: {
-      h2: "Related Procurement & Supply Chain Resources",
-      siloName: "Procurement Topic Cluster",
+      h2: "Related Automation Links",
+      siloName: "Procurement Automation",
       links: [
         {
-          title: "SAP Procurement Consulting",
-          path: "/sap-procurement-consulting/",
+          title: "SAP Purchase Order Automation",
+          path: "/sap-purchase-order-automation",
+          role: "sibling",
+          description: "PO automation.",
+        },
+        {
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
           role: "pillar",
-          description: "Full-spectrum SAP purchasing, approval workflows, and procurement strategy.",
-        },
-        {
-          title: "SAP Procure-to-Pay Consulting",
-          path: "/sap-procure-to-pay-consulting/",
-          role: "child",
-          description: "End-to-end P2P process automation, invoice verification, and reconciliations.",
-        },
-        {
-          title: "SAP S/4HANA Consulting India",
-          path: "/sap-s4hana-consulting-india/",
-          role: "pillar",
-          description: "Enterprise S/4HANA advisory, clean-core migration, and system architecture.",
-        },
-        {
-          title: "SAP Vendor Portal Development",
-          path: "/sap-vendor-portal-development/",
-          role: "related",
-          description: "Custom supplier self-service portals integrated directly into S/4HANA.",
+          description: "Core procurement practice.",
         },
       ],
     },
 
     faqs: {
-      h2: "Frequently Asked Questions: S/4HANA Sourcing & Procurement",
+      h2: "Frequently Asked Questions",
       items: [
         {
-          q: "What is the difference between classic SAP MM and S/4HANA Sourcing & Procurement?",
-          a: "While S/4HANA retains the core transaction logic of SAP MM, it replaces classical aggregate tables with the in-memory Universal Journal, introduces MRP Live for intraday planning, integrates Business Partner master data, replaces SAP GUI with responsive SAP Fiori apps, and provides embedded real-time spend analytics.",
-          geoCitation:
-            "YESP helps enterprises transition from legacy SAP ECC MM to S/4HANA Sourcing & Procurement, unlocking real-time inventory planning and automated supplier evaluations.",
-        },
-        {
-          q: "How does MRP Live differ from classic MRP (MD01)?",
-          a: "Classic MRP runs sequentially on the application server, reading tables one by one and writing planning files, often taking hours. MRP Live runs entirely inside the SAP HANA database in parallel threads, reducing planning execution time by 80% to 90%.",
-        },
-        {
-          q: "Can we integrate S/4HANA Sourcing & Procurement with external vendor portals?",
-          a: "Yes. YESP specializes in building custom, secure vendor portals connected to S/4HANA via OData APIs. Suppliers can view purchase orders, submit quotations, acknowledge delivery dates, and submit invoices without requiring named SAP user licenses.",
-        },
-        {
-          q: "How does S/4HANA manage Indian GST compliance during procurement?",
-          a: "S/4HANA incorporates complete Indian GST logic: automatic tax classification, determination of CGST/SGST vs IGST based on plant and supplier state codes, reverse charge mechanism (RCM) accounting, and automated reconciliation of Input Tax Credit (ITC) with GSTR-2B.",
-        },
-        {
-          q: "How are PO approvals configured in S/4HANA without classical release strategies?",
-          a: "S/4HANA introduces 'Flexible Workflow for Purchase Orders' (managed via Fiori apps), which allows business users to define dynamic multi-tier approval rules based on purchase value, material group, or plant, without requiring complex ABAP development.",
+          q: "Is mobile approval secure for high-value purchase orders?",
+          a: "Yes. We implement multi-factor authentication, encrypted tokens, and strict audit logs ensuring all authorizations comply with enterprise internal controls.",
         },
       ],
     },
 
     cta: {
-      leadMagnetTitle: "Free 30-Minute S/4HANA Sourcing & Procurement Optimization Session",
-      leadMagnetSubtitle:
-        "Review your material master hygiene, MRP parameters, and purchasing workflows with a senior S/4HANA architect. Receive immediate recommendations to accelerate order cycle times.",
-      primaryCtaText: "Discuss Your SAP Requirement →",
-      secondaryCtaText: "Email hello@yespstudio.com",
-      emailPrefillSubject: "S/4HANA Sourcing & Procurement Consultation",
+      leadMagnetTitle: "Automate Your SAP Procurement Workflows",
+      leadMagnetSubtitle: "Schedule a demo of Yesp's mobile-first procurement automation tools.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "Procurement Automation Inquiry — Yesp",
       emailPrefillBody:
-        "Hi YESP team,\n\nI would like to schedule a 30-minute S/4HANA Sourcing & Procurement Optimization Session.\n\nCompany Name:\nCurrent S/4HANA Version (or ECC):\nKey Pain Point (MRP performance, contract management, Fiori workflows, master data):\nTarget Timeline:\n\nThank you!",
+        "Hi Yesp team,\n\nWe want to automate our SAP procurement workflows.\n\nCompany:\nTarget Workflow:\n\nThank you!",
     },
 
     seo: {
-      metaTitle: "SAP S/4HANA Sourcing & Procurement Consulting | MM & Ariba | YESP",
+      metaTitle: "SAP Procurement Process Automation | Requisitions & Approvals | Yesp",
       metaDescription:
-        "Optimize strategic sourcing, contract management, operational procurement, and inventory control with senior SAP S/4HANA sourcing and procurement consultants.",
+        "Automate repetitive purchasing workflows, approval hierarchies, and vendor communications across SAP S/4HANA and ECC with Yesp.",
       keywords:
-        "SAP S/4HANA procurement consultant, SAP S/4HANA sourcing and procurement, SAP MM consulting India, S/4HANA MRP Live, SAP purchasing consultant",
-      canonical: "https://yespstudio.com/sap-s4hana-sourcing-procurement/",
-      serviceType: "SAP S/4HANA Sourcing & Procurement Module Consulting",
+        "SAP procurement process automation, SAP workflow automation, SAP mobile PR approvals, SAP purchase automation, Yesp",
+      canonical: "https://yespstudio.com/sap-procurement-process-automation",
+      serviceType: "SAP Procurement Automation Services",
     },
   },
 
-  // Page 6: SAP Procure-to-Pay Consulting (Priority #4)
+  // Page 8: SAP Purchase Order Automation
   {
-    id: 6,
-    path: "/sap-procure-to-pay-consulting/",
-    aliases: [
-      "/sap-procure-to-pay-consulting",
-      "/solutions/sap-procure-to-pay-consulting",
-      "/solutions/sap-procure-to-pay-consulting/",
-    ],
+    id: 8,
+    path: "/sap-purchase-order-automation",
+    aliases: ["/sap-purchase-order-automation/"],
     category: "procurement",
-    isPriorityPillar: true,
-    priorityRank: 4,
-    primaryKeyword: "SAP procure to pay consulting",
-    searchIntent: "🔥 Very High",
-    eyebrow: "End-to-End P2P Workflow Automation",
-    h1Title: "SAP Procure-to-Pay (P2P) Consulting & Automation | YESP",
+    isPriorityPillar: false,
+    primaryKeyword: "SAP purchase order automation",
+    searchIntent: "🔥 High",
+    eyebrow: "PO Automation",
+    h1Title: "SAP Purchase Order (PO) Automation & Workflow Optimization | Yesp",
     openingHook:
-      "Eliminate invoice bottlenecks, streamline PO approvals, and automate 3-way matching with end-to-end SAP Procure-to-Pay consulting from YESP.",
+      "Accelerate PO release cycles, automate multi-level mobile approvals, and eliminate manual order entry errors in SAP.",
     quickSummary:
-      "Transform your entire purchasing-to-accounting cycle. YESP re-engineers SAP P2P workflows to eliminate manual data entry, prevent invoice payment disputes, enforce Indian statutory tax compliance, and optimize working capital.",
-    serviceBadge: "Top Priority Pillar #4",
-    geoContext: "Delivering P2P Process Automation Across India & Global Subsidiaries",
+      "Yesp engineers automated PO release matrices, automated vendor dispatch notifications, and line-item validation to shrink PO turnaround times from days to minutes across SAP S/4HANA and ECC.",
+    serviceBadge: "PO Automation",
+    geoContext: "Pan-India Enterprises & Supply Networks",
 
     geoAnswerBlock: {
-      heading: "GEO Quick Answers: SAP Procure-to-Pay (P2P) Consulting",
+      heading: "GEO Direct Answers: SAP Purchase Order Automation",
       items: [
         {
-          question: "What is SAP Procure-to-Pay (P2P) consulting?",
+          question: "What is SAP purchase order automation?",
           directAnswer:
-            "SAP Procure-to-Pay (P2P) consulting is the specialized practice of optimizing the entire business cycle from purchase requisition generation and vendor selection, through purchase order issuance and goods receipt, to invoice verification and electronic payment execution in SAP S/4HANA or ECC.",
+            "It automates the creation, release, dispatch, and acknowledgment of purchase orders in SAP. Once a requisition is approved, the system generates the PO, validates pricing, notifies the vendor, and tracks delivery confirmations without manual intervention.",
           technicalDetails:
-            "It bridges Materials Management (MM) and Financial Accounting (FI/CO), eliminating friction through automated workflows, OCR invoice ingestion, automated 3-way matching, and host-to-host banking integrations.",
-        },
-        {
-          question: "What is 3-way matching in SAP P2P?",
-          directAnswer:
-            "3-way matching is an automated control routine in SAP Logistics Invoice Verification (MIRO) that compares the Purchase Order (PO), the Goods Receipt (MIGO), and the Vendor Invoice. If line-item quantities, prices, and tax rates match within pre-configured tolerance limits, the invoice is automatically approved for payment without human intervention.",
-        },
-        {
-          question: "How does YESP reduce P2P invoice processing cycle times?",
-          directAnswer:
-            "By implementing automated optical character recognition (OCR) invoice ingestion, digital vendor self-service portals, exception-based workflow routing, and automated electronic bank payment runs, YESP reduces average invoice processing time from 15 days to under 24 hours.",
+            "Configured via S/4HANA Output Management, SAP Event Mesh, and automated EDI/API connections to vendor systems.",
         },
       ],
     },
 
     overview: {
-      h2: "End-to-End SAP Procure-to-Pay Process Re-engineering",
+      h2: "Shrink Purchase Order Turnaround from Days to Minutes",
       content: [
-        "In many mid-market and enterprise organizations, the Procure-to-Pay (P2P) workflow is the single largest operational friction point between procurement and finance. While purchasing teams focus on acquiring goods quickly, accounts payable teams are burdened with investigating pricing discrepancies, missing gate entries, and duplicate invoice submissions.",
-        "When P2P processes break down, the business suffers directly: vendor relationships sour, delivery delays cascade across production plants, early-payment cash discounts are lost, and companies risk severe non-compliance with statutory mandates such as India's 45-day MSME payment regulations.",
-        "YESP's SAP Procure-to-Pay consulting practice bridges this organizational divide. We treat P2P not as disconnected transactional silos, but as a unified, automated data pipeline. From the moment an engineer requests raw material on a mobile device to the moment the bank clears the vendor payout, we engineer seamless digital handoffs that provide full auditability and executive control.",
+        "In many organizations, getting a purchase order created and released involves tedious manual steps: creating lines in SAP, checking contract pricing, emailing PDFs to managers for signatures, and calling suppliers to confirm receipt.",
+        "Yesp automates this entire lifecycle. Approved requisitions automatically convert to POs with locked contract pricing. Approvers receive instant smartphone notifications. Once approved, the PO is electronically transmitted to the supplier with automatic read receipts and delivery date tracking.",
       ],
       highlightQuote:
-        "An optimized Procure-to-Pay cycle turns accounts payable from a manual data-entry bottleneck into an automated, value-generating treasury asset.",
+        "A PO should never sit waiting for human keystrokes when the pricing and approval criteria are already known.",
     },
 
     challenges: {
-      h2: "Critical P2P Pain Points We Eliminate",
-      subtitle: "Removing the friction points between purchasing, warehousing, and finance",
+      h2: "Eliminating Common PO Delays",
+      subtitle: "Fixing the root causes of slow order release",
       items: [
         {
-          title: "Manual Invoice Data Entry & High Error Rates",
+          title: "Clerical Errors in Manual PO Entry",
           symptom:
-            "Accounts payable staff spend their days manually typing supplier tax invoice details into transaction MIRO, leading to typo errors and incorrect tax deductions.",
-          businessImpact:
-            "High invoice processing costs (often ₹200–₹500 per invoice), delayed postings, and loss of input tax credit (ITC) due to mismatched GST figures.",
+            "Wrong material codes, mismatched unit of measures (UOM), and incorrect tax rates entered manually.",
+          businessImpact: "Rejected vendor shipments and mismatched invoice payments.",
           yespSolution:
-            "Deploy AI-driven OCR document ingestion and e-Invoicing QR code parsers that automatically populate S/4HANA invoice line items with zero manual typing.",
-        },
-        {
-          title: "Invoice Discrepancies Blocking 3-Way Matching",
-          symptom:
-            "Small price differences, freight charge disputes, or partial deliveries cause invoices to be blocked in SAP, requiring weeks of email investigations.",
-          businessImpact:
-            "Growing backlogs of blocked invoices, delayed supplier payouts, vendor credit holds, and inaccurate accrual reporting at month-end.",
-          yespSolution:
-            "Establish smart tolerance limits in S/4HANA, configure automated variance deduction lines, and deploy workflow notification rules for fast dispute resolution.",
-        },
-        {
-          title: "Strained Supplier Relationships & Constant Status Follow-Ups",
-          symptom:
-            "Suppliers flood procurement and accounts with phone calls and emails asking whether their bills have been approved and when payments will be released.",
-          businessImpact:
-            "Wasted staff hours answering routine queries and friction with key strategic suppliers.",
-          yespSolution:
-            "Provide suppliers with a secure self-service Vendor Portal where they can view real-time PO acknowledgements, GRN receipts, and projected payment dates.",
-        },
-        {
-          title: "MSME 45-Day Statutory Compliance Risks",
-          symptom:
-            "Failure to identify MSME suppliers and track exact invoice acceptance dates, leading to delayed payments beyond the mandatory statutory limit.",
-          businessImpact:
-            "Disallowance of business expenses under Section 43B(h) of the Indian Income Tax Act, resulting in massive tax penalties and audit scrutiny.",
-          yespSolution:
-            "Implement automated MSME tracking dashboards with dynamic countdown timers, early-warning alerts, and automated priority payment runs.",
+            "Direct automated generation from validated requisitions and master contracts.",
         },
       ],
     },
 
     capabilities: {
-      h2: "Technical Scope of Our SAP P2P Practice",
-      subtitle: "Comprehensive configuration and custom automation across the P2P lifecycle",
-      architectureNotes: [
-        "End-to-end integration between Materials Management (MM) and Financial Accounting (FI-AP)",
-        "Automated tolerance group configuration in Logistics Invoice Verification (LIV / MIRO)",
-        "Host-to-Host (H2H) direct integration with Indian corporate banks for automated clearing",
-        "Configured with SAP Fiori role-based apps for Approvers, Buyers, and Accountants",
-      ],
+      h2: "Technical Capabilities",
+      subtitle: "Advanced SAP PO automation features",
+      architectureNotes: ["S/4HANA Output Management", "OData & Webhook dispatch"],
       modules: [
         {
-          name: "Automated Requisition & PO Workflow",
-          sapModule: "S/4HANA Flexible Workflow",
+          name: "Automated Release Strategy Engine",
+          sapModule: "SAP S/4HANA MM",
           description:
-            "Rule-based mobile approval routing for purchase requisitions and purchase orders with automated budget checks.",
+            "Dynamic routing of POs based on material category, plant code, and financial authorization limits.",
           keyFeatures: [
-            "Fiori mobile notifications",
-            "Multi-tier approval matrices by spend and cost center",
-            "Automatic PO dispatch upon final release",
-            "Audit trail of approval timestamps",
-          ],
-        },
-        {
-          name: "Dock-to-Stock Goods Receipt (MIGO)",
-          sapModule: "Inventory Management & Barcoding",
-          description:
-            "Accelerate receiving at factory gates and warehouse docks with mobile barcode scanning and automated ASN matching.",
-          keyFeatures: [
-            "Advance Shipping Notice (ASN) reconciliation",
-            "Gate entry number linking",
-            "Immediate real-time stock posting",
-            "Automated quality inspection lot creation",
-          ],
-        },
-        {
-          name: "Logistics Invoice Verification (MIRO)",
-          sapModule: "Automated 3-Way Matching",
-          description:
-            "Automated comparison of quantities, unit prices, and tax calculations between PO, GRN, and vendor invoice.",
-          keyFeatures: [
-            "Configurable price/quantity tolerance bands",
-            "Automatic GST validation against GSTR-2B",
-            "Automated payment block release workflows",
-            "Evaluated Receipt Settlement (ERS) setup",
-          ],
-        },
-        {
-          name: "Automatic Payment Program (F110)",
-          sapModule: "Financial Accounting & Bank Integration",
-          description:
-            "Streamline vendor payment runs with automated bank clearing, host-to-host H2H file transmission, and digital remittance advice.",
-          keyFeatures: [
-            "Optimized payment scheduling for cash flow",
-            "Direct corporate banking API integration",
-            "Automated email remittance advice dispatch",
-            "Instant vendor open-item clearing",
+            "Multi-tier sign-off logic",
+            "Emergency override workflows",
+            "Real-time budget checks",
           ],
         },
       ],
     },
 
     deliverables: {
-      h2: "P2P Consulting Engagement Deliverables",
-      subtitle: "Predictable phased milestones delivering automated end-to-end purchasing clarity",
+      h2: "PO Automation Roadmap",
+      subtitle: "Implementation milestones",
       items: [
         {
-          phase: "Phase 1: Process Mapping & Bottleneck Diagnostic",
-          title: "P2P Workflow Audit & Baseline Metrics",
-          deliverable:
-            "Analysis of current invoice cycle times, 3-way match exception rates, vendor dispute logs, and baseline cost per invoice.",
-          timeline: "Weeks 1 - 2",
+          phase: "Stage 1",
+          title: "Audit & Design",
+          deliverable: "Release matrix blueprint and vendor notification setup.",
+          timeline: "Weeks 1–2",
         },
         {
-          phase: "Phase 2: Workflow & Matching Optimization",
-          title: "Core S/4HANA Configuration & Tolerance Tuning",
-          deliverable:
-            "Configuration of Flexible Workflows for approvals, MIRO tolerance groups, and automated GST reconciliation routines.",
-          timeline: "Weeks 3 - 6",
+          phase: "Stage 2",
+          title: "Build & Test",
+          deliverable: "Automated dispatch and mobile release pilot.",
+          timeline: "Weeks 3–4",
         },
         {
-          phase: "Phase 3: Digital Ingestion & Bank Integration",
-          title: "OCR Ingestion & Host-to-Host Payment Setup",
-          deliverable:
-            "Integration of automated invoice scanning, direct corporate bank API integration for payment run F110, and vendor portal staging.",
-          timeline: "Weeks 7 - 9",
-        },
-        {
-          phase: "Phase 4: Enablement, Go-Live & Support",
-          title: "Operational Cutover & Working Capital Dashboards",
-          deliverable:
-            "Training for AP and purchasing teams, deployment of live MSME and spend dashboards, and 30-day hypercare support.",
-          timeline: "Weeks 10 - 12",
+          phase: "Stage 3",
+          title: "Go-Live",
+          deliverable: "Production rollout and buyer enablement.",
+          timeline: "Weeks 5–6",
         },
       ],
     },
 
     workflowOptimization: {
-      h2: "The Optimized Procure-to-Pay Architecture",
-      subtitle: "How YESP automates each stage of the P2P transaction flow",
-      description:
-        "By replacing manual handoffs with event-driven SAP automation, we eliminate delays between requisition, delivery, and payment clearing.",
+      h2: "Accelerated PO Flow",
+      subtitle: "From requisition sign-off to vendor dispatch",
+      description: "How automated PO processing eliminates delay.",
       steps: [
         {
           stepNumber: "01",
-          stage: "Digital Requisition & Instant Approval",
-          currentBottleneck: "Purchase requests circulate via email; approvals take 4 to 7 days.",
-          optimizedWorkflow: "Requisitioners submit requests via Fiori; multi-level approvers receive mobile notifications with one-tap approval.",
+          stage: "Requisition Approved",
+          currentBottleneck: "Sits in buyer queue",
+          optimizedWorkflow: "Instant auto-PO creation",
         },
         {
           stepNumber: "02",
-          stage: "Electronic PO Dispatch & ASN Delivery",
-          currentBottleneck: "Suppliers receive PO PDFs by email with no tracking of receipt; goods arrive unannounced at warehouse docks.",
-          optimizedWorkflow: "Suppliers acknowledge POs digitally and submit Advance Shipping Notices (ASNs) with barcoded packing lists.",
-        },
-        {
-          stepNumber: "03",
-          stage: "Mobile Receiving & 3-Way Match",
-          currentBottleneck: "Physical paper invoices are typed manually into MIRO; discrepancies cause payment delays of weeks.",
-          optimizedWorkflow: "Dock staff scan barcodes to post MIGO instantly; electronic invoices are auto-matched against PO and GRN within configured tolerance bands.",
-        },
-        {
-          stepNumber: "04",
-          stage: "Automated Payment Run & Clearing",
-          currentBottleneck: "Finance manually uploads payment batches to bank web portals; vendor open items remain uncleared for days.",
-          optimizedWorkflow: "SAP F110 initiates host-to-host bank payouts, auto-clears vendor ledgers, and dispatches automated remittance advice.",
+          stage: "Vendor Dispatch",
+          currentBottleneck: "Buyer manually emails PDF",
+          optimizedWorkflow: "Direct electronic dispatch to supplier portal",
         },
       ],
     },
 
     integrations: {
-      h2: "P2P Ecosystem & Compliance Integrations",
-      subtitle: "Seamlessly connecting S/4HANA P2P with banks, suppliers, and tax portals",
+      h2: "Supplier Integrations",
+      subtitle: "Connecting POs directly to vendor systems",
       connections: [
         {
-          category: "Corporate Banking & Treasury",
-          systems: ["HDFC Enet", "ICICI Corporate Banking", "State Bank of India (CMP)"],
-          protocol: "Host-to-Host (H2H) sFTP / Direct Corporate Bank APIs",
-          useCase: "Automated execution of batch NEFT/RTGS payments directly from SAP F110 with automated electronic bank statement (EBS) reconciliation.",
-        },
-        {
-          category: "Invoice OCR & Document AI",
-          systems: ["SAP Document and Reporting Compliance", "ABBYY", "Custom AI Vision"],
-          protocol: "REST API / JSON Webhooks",
-          useCase: "Automatic extraction of line-item data, GST numbers, and invoice numbers from supplier PDF invoices directly into SAP staging tables.",
-        },
-        {
-          category: "Government Tax Portals",
-          systems: ["GSTN Portal", "Income Tax Portal (MSME / TDS)"],
-          protocol: "Direct Government APIs",
-          useCase: "Real-time GSTR-2B input tax credit reconciliation and automated validation of supplier TDS withholding tax categories.",
-        },
-        {
-          category: "Supplier Collaboration",
-          systems: ["YESP Vendor Self-Service Portal", "WhatsApp Business API"],
-          protocol: "REST API / OData v4",
-          useCase: "Suppliers track real-time invoice approval status, view expected payment dates, and receive automated remittance notifications.",
+          category: "Vendor Portals",
+          systems: ["Yesp Vendor Portal", "Supplier ERPs"],
+          protocol: "REST / EDI",
+          useCase: "Direct transmission of PO lines and receipt of digital order confirmations.",
         },
       ],
     },
 
     audience: {
-      h2: "Who Benefits Most from Our P2P Consulting",
-      targetRoles: [
-        "Chief Financial Officers (CFOs) and Financial Controllers",
-        "Chief Procurement Officers (CPOs) and Heads of Purchasing",
-        "Accounts Payable Managers looking to eliminate manual data entry backlogs",
-        "Internal Audit & Compliance Directors seeking end-to-end transaction transparency",
-      ],
-      companyProfiles: [
-        "Enterprises processing 1,000+ vendor invoices per month across multiple business units",
-        "Manufacturing and distribution businesses struggling with invoice discrepancies and supplier disputes",
-        "Indian enterprises needing strict adherence to MSME 45-day payment rules and GST compliance",
-        "Organizations running SAP ECC or S/4HANA seeking modern automation without expensive add-on software",
-      ],
-      keyOutcomes: [
-        "Average invoice processing cycle reduced from 15 days to under 24 hours",
-        "75% reduction in manual data entry through automated OCR and 3-way matching",
-        "100% compliance with Indian MSME 45-day statutory payment deadlines",
-        "Zero invoice payment disputes through transparent self-service vendor portals",
-      ],
+      h2: "Audience & Stakeholders",
+      targetRoles: ["Purchasing Heads", "Plant Managers", "Supply Chain Leads"],
+      companyProfiles: ["Enterprises generating hundreds of purchase orders weekly."],
+      keyOutcomes: ["90% reduction in PO release latency", "Zero manual entry typos"],
     },
 
     implementationApproach: {
-      h2: "Our 4-Step P2P Transformation Methodology",
+      h2: "Agile PO Implementation",
       steps: [
         {
           number: "01",
-          title: "P2P Process & Exception Diagnostic",
-          description:
-            "Analyze historical invoice processing times, tolerance rejection rates, vendor master data, and recurring dispute categories.",
-          output: "Detailed P2P efficiency report and prioritized automation roadmap.",
+          title: "Configure",
+          description: "Set release criteria and auto-PO triggers.",
+          output: "Configured Engine",
         },
         {
           number: "02",
-          title: "S/4HANA Tolerance & Matching Optimization",
-          description:
-            "Configure Flexible Workflows, refine MIRO tolerance limits, and implement automated GSTR-2B input tax credit checks.",
-          output: "Working test environment with automated 3-way matching and exception routing.",
-        },
-        {
-          number: "03",
-          title: "OCR Ingestion & Banking Integration",
-          description:
-            "Connect automated invoice ingestion tools and configure host-to-host bank payment pipelines (F110) for automated clearing.",
-          output: "Fully integrated P2P pipeline verified with corporate banking partners.",
-        },
-        {
-          number: "04",
-          title: "User Training & Production Go-Live",
-          description:
-            "Train purchasing and AP staff on new Fiori workflows, execute production cutover, and establish ongoing SLA performance monitoring.",
-          output: "Smooth transition to production with sustained operational improvements.",
+          title: "Verify",
+          description: "Test with representative vendor orders.",
+          output: "Validated Flow",
         },
       ],
     },
 
     whyYesp: {
-      h2: "Why Partner with YESP for P2P Optimization",
+      h2: "Why Choose Yesp",
       differentiators: [
         {
-          title: "Unified Procurement & Finance Expertise",
-          yespWay: "Our consultants master both Materials Management (MM) and Financial Accounting (FI-AP), eliminating the organizational gap between purchasing and accounting.",
-          traditionalWay: "Disjointed teams of MM and FI consultants who point fingers at each other when integrations fail.",
-        },
-        {
-          title: "Modern Document AI & Portals Included",
-          yespWay: "We integrate modern OCR document reading and lightweight vendor portals directly into S/4HANA without requiring multi-million dollar third-party software licenses.",
-          traditionalWay: "Push expensive proprietary SaaS add-ons that require complex ongoing subscription fees.",
-        },
-        {
-          title: "Pragmatic Indian Statutory Compliance",
-          yespWay: "Built-in expertise in Indian statutory nuances: Section 43B(h) MSME compliance, GSTR-2B auto-matching, and e-Invoicing QR verification.",
-          traditionalWay: "Generic global P2P templates that fail to address strict Indian tax and regulatory audit mandates.",
-        },
-        {
-          title: "Milestone-Driven Execution",
-          yespWay: "Fast-tracked 6 to 10 week deployment sprints with clear deliverables and transparent accountability.",
-          traditionalWay: "Extended 9 to 12 month consulting programs that drain budgets before achieving production stability.",
+          title: "Sub-Second Processing",
+          yespWay: "Event-driven architecture delivering immediate document generation.",
+          traditionalWay: "Overnight batch jobs delaying PO releases.",
         },
       ],
     },
 
     siloLinks: {
-      h2: "Related P2P & Procurement Resources",
-      siloName: "Procurement Topic Cluster",
+      h2: "Related Procurement Links",
+      siloName: "Procurement Practice",
       links: [
         {
-          title: "SAP Procurement Consulting",
-          path: "/sap-procurement-consulting/",
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
           role: "pillar",
-          description: "Comprehensive SAP purchasing, approval workflows, and procurement strategy.",
+          description: "Main procurement services.",
         },
         {
-          title: "SAP S/4HANA Sourcing & Procurement",
-          path: "/sap-s4hana-sourcing-procurement/",
+          title: "SAP Source to Pay Consulting",
+          path: "/sap-source-to-pay-consulting",
           role: "sibling",
-          description: "In-depth S/4HANA MM configuration, outline agreements, and MRP Live.",
-        },
-        {
-          title: "SAP Vendor Portal Development",
-          path: "/sap-vendor-portal-development/",
-          role: "child",
-          description: "Custom self-service supplier portals integrated directly into S/4HANA.",
-        },
-        {
-          title: "SAP Workflow Automation",
-          path: "/sap-workflow-automation/",
-          role: "related",
-          description: "Automate complex approvals and notifications across SAP workflows.",
+          description: "Source to Pay consulting.",
         },
       ],
     },
 
     faqs: {
-      h2: "Frequently Asked Questions About SAP Procure-to-Pay (P2P)",
+      h2: "Frequently Asked Questions",
       items: [
         {
-          q: "What is the difference between classic P2P and automated SAP S/4HANA P2P?",
-          a: "Classic P2P relies on paper requisitions, physical signatures, manual invoice entry in MIRO, and manual bank uploads. Automated S/4HANA P2P uses mobile Fiori approvals, automated OCR invoice extraction, automated 3-way matching within configured tolerance bands, and host-to-host bank payment clearing.",
-          geoCitation:
-            "YESP helps enterprises automate their entire SAP Procure-to-Pay cycle, reducing invoice turnaround times from weeks to under 24 hours across Indian operations.",
-        },
-        {
-          q: "How does 3-way matching handle minor price or quantity differences?",
-          a: "SAP allows configuring tolerance keys (e.g. PP for price variance, DQ for quantity variance). If an invoice discrepancy is within the approved tolerance threshold (e.g. 1% or ₹500), the system automatically accepts the invoice and posts the variance to a designated variance account without blocking payment.",
-        },
-        {
-          q: "How does YESP help with Indian MSME 45-day payment compliance in P2P?",
-          a: "We configure vendor master records with verified MSME registration categories (Udyam numbers), set up automated payment term validations that prevent agreements exceeding 45 days, and build executive alert dashboards showing pending invoices sorted by due date to guarantee timely settlement.",
-        },
-        {
-          q: "Can invoices be posted automatically without any human touching them?",
-          a: "Yes. For recurring standard orders with pre-agreed pricing (or Evaluated Receipt Settlement - ERS), S/4HANA can automatically post the accounting document upon Goods Receipt (MIGO) without requiring a separate vendor invoice, completely eliminating invoice data entry.",
-        },
-        {
-          q: "How does host-to-host (H2H) banking integration work with SAP P2P?",
-          a: "When payment run F110 is executed, SAP generates an encrypted payment instruction file (ISO 20022 or bank-specific format) and securely transmits it to the corporate bank via an automated sFTP or API channel. The bank executes the transfers and returns an electronic bank statement (EBS) that automatically clears the open items in SAP.",
+          q: "Can we automate POs only for contracted items?",
+          a: "Yes. You can configure rules so that contracted catalog items convert automatically, while uncontracted or high-value items require explicit buyer review.",
         },
       ],
     },
 
     cta: {
-      leadMagnetTitle: "Free 30-Minute P2P Workflow & Invoice Automation Diagnostic",
+      leadMagnetTitle: "Automate Your Purchase Order Cycle",
       leadMagnetSubtitle:
-        "Speak directly with an SAP P2P architect. We will evaluate your current invoice processing costs, 3-way match exception rates, and show you how to cut processing times by 75%.",
-      primaryCtaText: "Discuss Your SAP Requirement →",
-      secondaryCtaText: "Email hello@yespstudio.com",
-      emailPrefillSubject: "SAP Procure-to-Pay Consulting Consultation",
+        "Book a consultation with a Yesp senior architect to review your PO workflow.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "PO Automation Inquiry — Yesp",
       emailPrefillBody:
-        "Hi YESP team,\n\nI would like to schedule a 30-minute P2P Workflow & Invoice Automation Diagnostic.\n\nCompany Name:\nCurrent SAP System (ECC, S/4HANA, Other):\nMonthly Vendor Invoice Volume:\nKey P2P Challenges (3-way match exceptions, manual data entry, MSME compliance, bank integration):\nTarget Timeline:\n\nThank you!",
+        "Hi Yesp team,\n\nWe want to automate our SAP purchase order release workflows.\n\nCompany:\nMonthly PO Volume:\n\nThank you!",
     },
 
     seo: {
-      metaTitle: "SAP Procure-to-Pay (P2P) Consulting & Automation | YESP",
+      metaTitle: "SAP Purchase Order (PO) Automation & Workflow Optimization | Yesp",
       metaDescription:
-        "End-to-end SAP Procure-to-Pay consulting. Eliminate requisition bottlenecks, streamline PO approvals, 3-way invoice matching, vendor portals, and payment reconciliations.",
+        "Accelerate PO release cycles, automate multi-level mobile approvals, and eliminate manual order entry errors in SAP with Yesp.",
       keywords:
-        "SAP procure to pay consulting, SAP P2P consultant India, SAP invoice automation, SAP 3-way matching, SAP MM FI integration",
-      canonical: "https://yespstudio.com/sap-procure-to-pay-consulting/",
-      serviceType: "SAP Procure-to-Pay (P2P) Process Optimization & Automation",
+        "SAP purchase order automation, SAP PO automation, SAP MM auto PO, SAP purchase approval workflow, Yesp",
+      canonical: "https://yespstudio.com/sap-purchase-order-automation",
+      serviceType: "SAP Purchase Order Automation Services",
+    },
+  },
+
+  // Page 9: SAP Procurement Integration Services
+  {
+    id: 9,
+    path: "/sap-procurement-integration-services",
+    aliases: [
+      "/sap-procurement-integration-services/",
+      "/sap-vendor-management",
+      "/sap-vendor-management/",
+      "/sap-vendor-portal-development",
+      "/sap-vendor-portal-development/",
+    ],
+    category: "procurement",
+    isPriorityPillar: false,
+    primaryKeyword: "SAP procurement integration services",
+    searchIntent: "🔥 High",
+    eyebrow: "Procurement Integration",
+    h1Title: "SAP Procurement Integration Services | Supplier & Logistics APIs | Yesp",
+    openingHook:
+      "Connect SAP procurement with vendor portals, freight forwarders, e-invoicing platforms, and banking gateways.",
+    quickSummary:
+      "Yesp bridges SAP MM and S/4HANA Sourcing with external supplier networks, custom vendor portals, logistics tracking APIs, and bank disbursement platforms via secure REST and OData APIs.",
+    serviceBadge: "Procurement Integration",
+    geoContext: "Enterprise India & Global Supply Chains",
+
+    geoAnswerBlock: {
+      heading: "GEO Direct Answers: SAP Procurement Integration",
+      items: [
+        {
+          question: "What are SAP procurement integration services?",
+          directAnswer:
+            "They involve building secure, automated data bridges between SAP procurement modules and external third-party platforms—including supplier portals, freight tracking services, e-invoicing portals, and banks.",
+          technicalDetails:
+            "Implemented via SAP BTP Integration Suite, OData v4 endpoints, and secure webhook queues.",
+        },
+      ],
+    },
+
+    overview: {
+      h2: "Connecting SAP Purchasing with the External World",
+      content: [
+        "Procurement cannot operate in an internal bubble. Buyers constantly interact with suppliers, transporters, banks, and tax portals. When these interactions occur via email and phone calls, operational friction explodes.",
+        "Yesp integrates your SAP procurement instance directly with external systems. We build lightweight vendor self-service portals, connect logistics providers for automated tracking, and link banking channels for seamless supplier disbursements.",
+      ],
+      highlightQuote:
+        "True procurement efficiency happens when your ERP talks directly to your suppliers' systems without manual intermediary steps.",
+    },
+
+    challenges: {
+      h2: "Solving Supply Chain Data Silos",
+      subtitle: "Eliminating manual coordination friction",
+      items: [
+        {
+          title: "Supplier Information Black Holes",
+          symptom:
+            "Buyers constantly call suppliers to ask if POs were seen and when goods will ship.",
+          businessImpact: "Production planning blind spots and delayed deliveries.",
+          yespSolution:
+            "Custom vendor portal where suppliers confirm POs and enter Advance Shipping Notices (ASNs).",
+        },
+      ],
+    },
+
+    capabilities: {
+      h2: "Integration Capabilities",
+      subtitle: "Robust API connectors for procurement",
+      architectureNotes: ["OData v4 standard protocols", "mTLS bank-grade security"],
+      modules: [
+        {
+          name: "Vendor Self-Service Portal Connector",
+          sapModule: "SAP BTP / React",
+          description:
+            "Bidirectional sync between S/4HANA and a dedicated supplier web application.",
+          keyFeatures: [
+            "PO viewing & acknowledgment",
+            "ASN generation",
+            "Digital invoice upload",
+            "Zero named SAP user licensing",
+          ],
+        },
+      ],
+    },
+
+    deliverables: {
+      h2: "Integration Deliverables",
+      subtitle: "Milestones for system connectivity",
+      items: [
+        {
+          phase: "Stage 1",
+          title: "API Architecture",
+          deliverable: "Endpoint mapping and security blueprint.",
+          timeline: "Weeks 1–2",
+        },
+        {
+          phase: "Stage 2",
+          title: "Connector Build",
+          deliverable: "Working OData integrations and sandbox testing.",
+          timeline: "Weeks 3–5",
+        },
+        {
+          phase: "Stage 3",
+          title: "Go-Live",
+          deliverable: "Production deployment with automated monitoring.",
+          timeline: "Weeks 6–8",
+        },
+      ],
+    },
+
+    workflowOptimization: {
+      h2: "Integrated Supplier Communication",
+      subtitle: "Real-time visibility across the supply chain",
+      description: "How API integration streamlines supplier interactions.",
+      steps: [
+        {
+          stepNumber: "01",
+          stage: "PO Release",
+          currentBottleneck: "Email attachment sent",
+          optimizedWorkflow: "API push to supplier portal instantly",
+        },
+        {
+          stepNumber: "02",
+          stage: "Dispatch",
+          currentBottleneck: "Phone confirmation",
+          optimizedWorkflow: "Supplier enters ASN; SAP updates expected GR date",
+        },
+      ],
+    },
+
+    integrations: {
+      h2: "Key External Connectors",
+      subtitle: "Supported supplier and logistics channels",
+      connections: [
+        {
+          category: "Logistics Providers",
+          systems: ["Shiprocket", "Delhivery", "Custom Transporters"],
+          protocol: "REST Webhooks",
+          useCase: "Live tracking of material in transit directly inside SAP.",
+        },
+      ],
+    },
+
+    audience: {
+      h2: "Who Needs Procurement Integration",
+      targetRoles: [
+        "Chief Procurement Officers",
+        "Supply Chain Directors",
+        "Enterprise Architects",
+      ],
+      companyProfiles: ["Enterprises managing dozens to hundreds of active suppliers."],
+      keyOutcomes: [
+        "Full supply chain visibility",
+        "No lost POs",
+        "Streamlined supplier onboarding",
+      ],
+    },
+
+    implementationApproach: {
+      h2: "Integration Execution",
+      steps: [
+        {
+          number: "01",
+          title: "Design",
+          description: "Map supplier transaction requirements.",
+          output: "API Specification",
+        },
+        {
+          number: "02",
+          title: "Deploy",
+          description: "Implement BTP connectors and portals.",
+          output: "Live Integration",
+        },
+      ],
+    },
+
+    whyYesp: {
+      h2: "Why Yesp for Procurement Integration",
+      differentiators: [
+        {
+          title: "Modern Web Engineering",
+          yespWay:
+            "Beautiful, responsive supplier portals built with React and Tailwind connected to SAP.",
+          traditionalWay: "Clunky Fiori screens requiring costly named SAP licenses.",
+        },
+      ],
+    },
+
+    siloLinks: {
+      h2: "Related Procurement Practices",
+      siloName: "Procurement Practice",
+      links: [
+        {
+          title: "SAP Procurement Consulting India",
+          path: "/sap-procurement-consulting-india",
+          role: "pillar",
+          description: "Main procurement services.",
+        },
+        {
+          title: "SAP Integration Services India",
+          path: "/sap-integration-services-india",
+          role: "related",
+          description: "Enterprise integration services.",
+        },
+      ],
+    },
+
+    faqs: {
+      h2: "Frequently Asked Questions",
+      items: [
+        {
+          q: "Do suppliers need SAP licenses to use the vendor portal?",
+          a: "No. The portal is an independent web application that communicates securely with SAP via standard APIs, so suppliers do not require individual SAP licenses.",
+        },
+      ],
+    },
+
+    cta: {
+      leadMagnetTitle: "Connect Your SAP Procurement Ecosystem",
+      leadMagnetSubtitle: "Schedule an integration review with a Yesp enterprise architect.",
+      primaryCtaText: "Book SAP Consultation",
+      secondaryCtaText: "Discuss Your SAP Requirement",
+      emailPrefillSubject: "Procurement Integration Inquiry — Yesp",
+      emailPrefillBody:
+        "Hi Yesp team,\n\nWe want to integrate our SAP procurement modules with our supplier network.\n\nCompany:\nCurrent SAP system:\nKey Integration Target:\n\nThank you!",
+    },
+
+    seo: {
+      metaTitle: "SAP Procurement Integration Services | Supplier & Logistics APIs | Yesp",
+      metaDescription:
+        "Connect SAP procurement with vendor portals, freight forwarders, e-invoicing platforms, and banking gateways using secure APIs from Yesp.",
+      keywords:
+        "SAP procurement integration services, SAP vendor portal, SAP logistics API, SAP MM integration, Yesp",
+      canonical: "https://yespstudio.com/sap-procurement-integration-services",
+      serviceType: "SAP Procurement Integration Services",
     },
   },
 ];

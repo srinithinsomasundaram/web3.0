@@ -5,14 +5,24 @@ import { bookingUrl } from "@/lib/links";
 import { useSEO } from "@/hooks/useSEO";
 import { accountsFeaturePages, accountsGeoPages } from "@/lib/yesp-accounts";
 import {
-  ShieldCheck, Key, Fingerprint, Building2, Code2, Layers,
-  Globe, ArrowRight, CheckCircle2, Zap, Users, Lock
+  ShieldCheck,
+  Key,
+  Fingerprint,
+  Building2,
+  Code2,
+  Layers,
+  Globe,
+  ArrowRight,
+  CheckCircle2,
+  Zap,
+  Users,
+  Lock,
 } from "lucide-react";
 
 const featureIcons: Record<string, typeof ShieldCheck> = {
   "single-sign-on": Zap,
   "multi-factor-authentication": ShieldCheck,
-  "passkeys": Fingerprint,
+  passkeys: Fingerprint,
   "organization-management": Building2,
   "oauth-api": Code2,
   "session-management": Lock,
@@ -20,12 +30,36 @@ const featureIcons: Record<string, typeof ShieldCheck> = {
 };
 
 const highlights = [
-  { icon: ShieldCheck, title: "Enterprise Security", desc: "MFA, passkeys, adaptive auth, and session control — production-grade from day one." },
-  { icon: Key, title: "Open Standards", desc: "OAuth2, OIDC, WebAuthn — no proprietary lock-in. Any framework, any language." },
-  { icon: Fingerprint, title: "Passwordless Ready", desc: "Passkeys, biometrics and hardware keys — eliminate passwords entirely." },
-  { icon: Building2, title: "Multi-Tenant Built-In", desc: "Full organisation isolation, per-org SSO, and RBAC for B2B SaaS applications." },
-  { icon: Globe, title: "Self-Hostable", desc: "Deploy in your own cloud. Full data sovereignty. No third-party auth vendor dependency." },
-  { icon: Users, title: "Self-Service Console", desc: "Users manage their own MFA, sessions, passkeys, and security from a clean dashboard." },
+  {
+    icon: ShieldCheck,
+    title: "Enterprise Security",
+    desc: "MFA, passkeys, adaptive auth, and session control — production-grade from day one.",
+  },
+  {
+    icon: Key,
+    title: "Open Standards",
+    desc: "OAuth2, OIDC, WebAuthn — no proprietary lock-in. Any framework, any language.",
+  },
+  {
+    icon: Fingerprint,
+    title: "Passwordless Ready",
+    desc: "Passkeys, biometrics and hardware keys — eliminate passwords entirely.",
+  },
+  {
+    icon: Building2,
+    title: "Multi-Tenant Built-In",
+    desc: "Full organisation isolation, per-org SSO, and RBAC for B2B SaaS applications.",
+  },
+  {
+    icon: Globe,
+    title: "Self-Hostable",
+    desc: "Deploy in your own cloud. Full data sovereignty. No third-party auth vendor dependency.",
+  },
+  {
+    icon: Users,
+    title: "Self-Service Console",
+    desc: "Users manage their own MFA, sessions, passkeys, and security from a clean dashboard.",
+  },
 ];
 
 const markets = [
@@ -86,7 +120,12 @@ export default function YespAccountsIndexPage() {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://yespstudio.com" },
-          { "@type": "ListItem", position: 2, name: "Yesp Accounts", item: "https://yespstudio.com/yesp-accounts" },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Yesp Accounts",
+            item: "https://yespstudio.com/yesp-accounts",
+          },
         ],
       },
       {
@@ -134,7 +173,6 @@ export default function YespAccountsIndexPage() {
     <div className="min-h-screen bg-background text-foreground font-sans">
       <SiteHeader />
       <main className="overflow-x-hidden">
-
         {/* Hero */}
         <section className="relative overflow-hidden border-b border-border/60 py-16 sm:py-24">
           <div className="pointer-events-none absolute -right-40 -top-40 h-[40rem] w-[40rem] rounded-full bg-primary/10 blur-3xl" />
@@ -145,12 +183,13 @@ export default function YespAccountsIndexPage() {
               Yesp Accounts
             </div>
             <h1 className="text-4xl font-extrabold leading-tight sm:text-6xl md:text-7xl">
-              Authentication &amp; Identity<br className="hidden sm:inline" />
+              Authentication &amp; Identity
+              <br className="hidden sm:inline" />
               <span className="text-gradient-brand"> Built Right</span>
             </h1>
             <p className="mt-6 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-muted-foreground">
-              SSO. MFA. Passkeys. OAuth2. Multi-tenant organisations. Session control.
-              Open standards. Self-hostable. Production-grade from day one.
+              SSO. MFA. Passkeys. OAuth2. Multi-tenant organisations. Session control. Open
+              standards. Self-hostable. Production-grade from day one.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
               <a
@@ -173,11 +212,18 @@ export default function YespAccountsIndexPage() {
 
         {/* Highlights */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-14 sm:py-20">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2 text-center">Platform Capabilities</p>
-          <h2 className="text-2xl sm:text-3xl font-bold mb-10 text-center">Everything authentication. Nothing unnecessary.</h2>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2 text-center">
+            Platform Capabilities
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-10 text-center">
+            Everything authentication. Nothing unnecessary.
+          </h2>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {highlights.map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="rounded-2xl border border-border bg-card p-6 shadow-sm hover:shadow-card transition-shadow">
+              <div
+                key={title}
+                className="rounded-2xl border border-border bg-card p-6 shadow-sm hover:shadow-card transition-shadow"
+              >
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 mb-4">
                   <Icon className="h-5 w-5 text-primary" />
                 </div>
@@ -191,7 +237,9 @@ export default function YespAccountsIndexPage() {
         {/* Feature Pages */}
         <section className="border-y border-border/60 bg-secondary/20 py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Features</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Features
+            </p>
             <h2 className="text-2xl sm:text-3xl font-bold mb-10">Deep-dive into each capability</h2>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {accountsFeaturePages.map((f) => {
@@ -208,8 +256,12 @@ export default function YespAccountsIndexPage() {
                     <div className="inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/60 px-2.5 py-0.5 text-[0.65rem] font-bold text-muted-foreground uppercase tracking-wider mb-2">
                       {f.badge}
                     </div>
-                    <p className="font-bold text-foreground group-hover:text-primary transition-colors">{f.seo.h1}</p>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed line-clamp-2">{f.seo.subheading}</p>
+                    <p className="font-bold text-foreground group-hover:text-primary transition-colors">
+                      {f.seo.h1}
+                    </p>
+                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed line-clamp-2">
+                      {f.seo.subheading}
+                    </p>
                     <div className="mt-4 flex items-center gap-1 text-xs font-bold text-primary">
                       Learn more <ArrowRight className="h-3.5 w-3.5" />
                     </div>
@@ -225,14 +277,36 @@ export default function YespAccountsIndexPage() {
           <div className="rounded-3xl border border-border bg-card p-8 sm:p-12 shadow-card">
             <div className="grid gap-8 md:grid-cols-2 md:items-center">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">Standards</p>
-                <h2 className="text-2xl sm:text-3xl font-bold mb-4">Built on open standards.<br />No lock-in.</h2>
+                <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+                  Standards
+                </p>
+                <h2 className="text-2xl sm:text-3xl font-bold mb-4">
+                  Built on open standards.
+                  <br />
+                  No lock-in.
+                </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground mb-6">
-                  Every protocol in Yesp Accounts is an open, ratified standard. Your engineering team uses the same OAuth2 and OIDC client libraries they already know — no proprietary SDKs required.
+                  Every protocol in Yesp Accounts is an open, ratified standard. Your engineering
+                  team uses the same OAuth2 and OIDC client libraries they already know — no
+                  proprietary SDKs required.
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {["OAuth 2.0", "OpenID Connect", "WebAuthn / FIDO2", "TOTP (RFC 6238)", "PKCE (RFC 7636)", "JWT (RFC 7519)", "JWKS", "OIDC Discovery"].map((s) => (
-                    <span key={s} className="rounded-full border border-border bg-secondary/60 px-3 py-1 text-xs font-semibold text-muted-foreground">{s}</span>
+                  {[
+                    "OAuth 2.0",
+                    "OpenID Connect",
+                    "WebAuthn / FIDO2",
+                    "TOTP (RFC 6238)",
+                    "PKCE (RFC 7636)",
+                    "JWT (RFC 7519)",
+                    "JWKS",
+                    "OIDC Discovery",
+                  ].map((s) => (
+                    <span
+                      key={s}
+                      className="rounded-full border border-border bg-secondary/60 px-3 py-1 text-xs font-semibold text-muted-foreground"
+                    >
+                      {s}
+                    </span>
                   ))}
                 </div>
               </div>
@@ -258,10 +332,15 @@ export default function YespAccountsIndexPage() {
         {/* GEO Markets */}
         <section className="border-t border-border/60 bg-secondary/20 py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Global Markets</p>
-            <h2 className="text-2xl sm:text-3xl font-bold mb-4">Yesp Accounts — built for global compliance</h2>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Global Markets
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold mb-4">
+              Yesp Accounts — built for global compliance
+            </h2>
             <p className="text-sm text-muted-foreground max-w-xl mb-10">
-              Self-hostable in any cloud region. GDPR, PDPA, Privacy Act, DPDP, PDPL — deploy within your jurisdiction and meet every data residency obligation.
+              Self-hostable in any cloud region. GDPR, PDPA, Privacy Act, DPDP, PDPL — deploy within
+              your jurisdiction and meet every data residency obligation.
             </p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {accountsGeoPages.map((g) => (
@@ -275,8 +354,12 @@ export default function YespAccountsIndexPage() {
                     <div className="inline-flex items-center gap-1 rounded-full border border-border bg-secondary/60 px-2 py-0.5 text-[0.62rem] font-bold text-muted-foreground uppercase tracking-wider mb-1.5">
                       {g.badge}
                     </div>
-                    <p className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">{g.seo.h1}</p>
-                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed line-clamp-2">{g.seo.subheading}</p>
+                    <p className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
+                      {g.seo.h1}
+                    </p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed line-clamp-2">
+                      {g.seo.subheading}
+                    </p>
                   </div>
                 </Link>
               ))}
@@ -289,13 +372,21 @@ export default function YespAccountsIndexPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="flex flex-col items-start gap-6 rounded-3xl bg-brand p-8 sm:p-12 text-primary-foreground md:flex-row md:items-center md:justify-between">
               <div className="space-y-2 max-w-xl">
-                <h2 className="text-2xl font-extrabold sm:text-3xl">Ready to add authentication?</h2>
+                <h2 className="text-2xl font-extrabold sm:text-3xl">
+                  Ready to add authentication?
+                </h2>
                 <p className="text-sm opacity-90 leading-relaxed">
-                  Book a 30-minute demo with the Yesp Corporation team. We'll walk through Yesp Accounts and scope an implementation for your application.
+                  Book a 30-minute demo with the Yesp Corporation team. We'll walk through Yesp
+                  Accounts and scope an implementation for your application.
                 </p>
                 <div className="flex flex-wrap gap-2 pt-1">
                   {markets.map((m) => (
-                    <span key={m} className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">{m}</span>
+                    <span
+                      key={m}
+                      className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold"
+                    >
+                      {m}
+                    </span>
                   ))}
                 </div>
               </div>
@@ -310,7 +401,6 @@ export default function YespAccountsIndexPage() {
             </div>
           </div>
         </section>
-
       </main>
       <SiteFooter />
     </div>

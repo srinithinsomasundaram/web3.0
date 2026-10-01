@@ -25,9 +25,17 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { useSEO } from "@/hooks/useSEO";
 import { bookingUrl } from "@/lib/links";
-import { getSapPage, generateSapSchemas } from "@/lib/sap-pages";
+import { getSapPage, generateSapSchemas, allSapPages } from "@/lib/sap-pages";
 
-function FAQAccordionItem({ q, a, defaultOpen = false }: { q: string; a: string; defaultOpen?: boolean }) {
+function FAQAccordionItem({
+  q,
+  a,
+  defaultOpen = false,
+}: {
+  q: string;
+  a: string;
+  defaultOpen?: boolean;
+}) {
   const [open, setOpen] = useState(defaultOpen);
 
   return (
@@ -56,12 +64,9 @@ function FAQAccordionItem({ q, a, defaultOpen = false }: { q: string; a: string;
 
 export default function SapPage() {
   const { pathname } = useLocation();
-  const page = getSapPage(pathname);
-
-  // If unknown path, route back to main SAP hub
-  if (!page) {
-    return <Navigate to="/sap-consulting-india/" replace />;
-  }
+  const matchedPage = getSapPage(pathname);
+  const defaultPage = allSapPages[0]!;
+  const page = matchedPage ?? defaultPage;
 
   // Inject comprehensive SEO tags and 8+ JSON-LD schemas
   const schemas = generateSapSchemas(page);
@@ -73,23 +78,28 @@ export default function SapPage() {
     jsonLd: schemas,
   });
 
-  const mailtoHref = `mailto:hello@yespstudio.com?subject=${encodeURIComponent(
-    page.cta.emailPrefillSubject
-  )}&body=${encodeURIComponent(page.cta.emailPrefillBody)}`;
-
   const [assessmentCompany, setAssessmentCompany] = useState("");
   const [assessmentLandscape, setAssessmentLandscape] = useState("SAP S/4HANA");
   const [assessmentFocus, setAssessmentFocus] = useState("Procurement & P2P");
   const [assessmentDetails, setAssessmentDetails] = useState("");
   const [assessmentContact, setAssessmentContact] = useState("");
 
+  // If unknown path, route back to main SAP hub
+  if (!matchedPage) {
+    return <Navigate to="/sap-consulting-india/" replace />;
+  }
+
+  const mailtoHref = `mailto:hello@yespstudio.com?subject=${encodeURIComponent(
+    page.cta.emailPrefillSubject,
+  )}&body=${encodeURIComponent(page.cta.emailPrefillBody)}`;
+
   const handleAssessmentSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const subject = encodeURIComponent(
-      `Free SAP Assessment Request: ${assessmentCompany || page.h1Title}`
+      `Free SAP Assessment Request: ${assessmentCompany || page.h1Title}`,
     );
     const body = encodeURIComponent(
-      `Hi Srinithin & YESP SAP Architecture Team,\n\nI would like to request a Free SAP Process & Integration Assessment.\n\nCompany Name: ${assessmentCompany || "Not specified"}\nContact Email / Phone: ${assessmentContact || "Not specified"}\nCurrent SAP Landscape: ${assessmentLandscape}\nPriority Improvement Area: ${assessmentFocus}\nBottlenecks or Key Requirements:\n${assessmentDetails || "General process review"}\n\nPage Reference: ${page.h1Title} (${page.path})\n\nThank you!`
+      `Hi Srinithin & Yesp SAP Architecture Team,\n\nI would like to request a Free SAP Process & Integration Assessment.\n\nCompany Name: ${assessmentCompany || "Not specified"}\nContact Email / Phone: ${assessmentContact || "Not specified"}\nCurrent SAP Landscape: ${assessmentLandscape}\nPriority Improvement Area: ${assessmentFocus}\nBottlenecks or Key Requirements:\n${assessmentDetails || "General process review"}\n\nPage Reference: ${page.h1Title} (${page.path})\n\nThank you!`,
     );
     window.location.href = `mailto:hello@yespstudio.com?subject=${subject}&body=${body}`;
   };
@@ -103,11 +113,17 @@ export default function SapPage() {
         <div className="border-b border-border/50 bg-secondary/30">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-2.5 text-xs text-muted-foreground sm:px-6">
             <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 font-medium">
-              <Link to="/" className="transition-colors hover:text-foreground">Home</Link>
+              <Link to="/" className="transition-colors hover:text-foreground">
+                Home
+              </Link>
               <span>/</span>
-              <Link to="/sap-consulting-india/" className="transition-colors hover:text-foreground">SAP Consulting</Link>
+              <Link to="/sap-consulting-india/" className="transition-colors hover:text-foreground">
+                SAP Consulting
+              </Link>
               <span>/</span>
-              <span className="font-semibold text-foreground truncate max-w-[200px] sm:max-w-none">{page.eyebrow}</span>
+              <span className="font-semibold text-foreground truncate max-w-[200px] sm:max-w-none">
+                {page.eyebrow}
+              </span>
             </nav>
             <div className="flex items-center gap-2">
               {page.isPriorityPillar && (
@@ -147,19 +163,20 @@ export default function SapPage() {
             {/* CTAs */}
             <div className="mt-8 flex flex-wrap items-center gap-3.5 sm:mt-10">
               <a
-                href="#assessment"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
-              >
-                Discuss Your SAP Requirement <ArrowRight className="h-4 w-4" />
-              </a>
-              <a
                 href={bookingUrl}
                 target="_blank"
                 rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
+              >
+                <Calendar className="h-4 w-4" />
+                {page.cta.primaryCtaText || "Book SAP Consultation"}
+              </a>
+              <a
+                href="#assessment"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:px-7 sm:py-4 sm:text-sm shadow-sm"
               >
-                <Calendar className="h-4 w-4 text-primary" />
-                Book a 30-Minute SAP Consultation
+                {page.cta.secondaryCtaText || "Discuss Your SAP Requirement"}{" "}
+                <ArrowRight className="h-4 w-4" />
               </a>
             </div>
 
@@ -167,19 +184,27 @@ export default function SapPage() {
             <div className="mt-10 grid grid-cols-2 gap-3 border-t border-border/50 pt-8 sm:grid-cols-4 sm:gap-6">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                <span className="text-xs font-semibold text-muted-foreground">Direct Senior Architects</span>
+                <span className="text-xs font-semibold text-muted-foreground">
+                  Direct Senior Architects
+                </span>
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-primary" />
-                <span className="text-xs font-semibold text-muted-foreground">Clean Core & BTP First</span>
+                <span className="text-xs font-semibold text-muted-foreground">
+                  Clean Core & BTP First
+                </span>
               </div>
               <div className="flex items-center gap-2">
                 <Zap className="h-4 w-4 shrink-0 text-primary" />
-                <span className="text-xs font-semibold text-muted-foreground">6–12 Week Sprints</span>
+                <span className="text-xs font-semibold text-muted-foreground">
+                  6–12 Week Sprints
+                </span>
               </div>
               <div className="flex items-center gap-2">
                 <Building2 className="h-4 w-4 shrink-0 text-primary" />
-                <span className="text-xs font-semibold text-muted-foreground">Zero Vendor Lock-In</span>
+                <span className="text-xs font-semibold text-muted-foreground">
+                  Zero Vendor Lock-In
+                </span>
               </div>
             </div>
           </div>
@@ -198,7 +223,9 @@ export default function SapPage() {
                     <span className="text-xs font-bold uppercase tracking-widest text-primary">
                       GEO Direct Answers
                     </span>
-                    <h2 className="text-lg font-extrabold sm:text-xl">{page.geoAnswerBlock.heading}</h2>
+                    <h2 className="text-lg font-extrabold sm:text-xl">
+                      {page.geoAnswerBlock.heading}
+                    </h2>
                   </div>
                 </div>
                 <span className="rounded-full border border-border bg-secondary/80 px-3 py-1 text-[11px] font-semibold text-muted-foreground">
@@ -208,7 +235,10 @@ export default function SapPage() {
 
               <div className="mt-6 space-y-6">
                 {page.geoAnswerBlock.items.map((item, idx) => (
-                  <div key={idx} className="rounded-2xl border border-border/80 bg-background/70 p-5 sm:p-6">
+                  <div
+                    key={idx}
+                    className="rounded-2xl border border-border/80 bg-background/70 p-5 sm:p-6"
+                  >
                     <h3 className="text-sm font-bold text-foreground sm:text-base">
                       {item.question}
                     </h3>
@@ -217,7 +247,8 @@ export default function SapPage() {
                     </blockquote>
                     {item.technicalDetails && (
                       <p className="mt-3 text-[11px] font-medium text-muted-foreground/80 sm:text-xs">
-                        <strong className="text-foreground">Technical Architecture:</strong> {item.technicalDetails}
+                        <strong className="text-foreground">Technical Architecture:</strong>{" "}
+                        {item.technicalDetails}
                       </p>
                     )}
                   </div>
@@ -231,7 +262,9 @@ export default function SapPage() {
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-primary">Service Overview</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                Service Overview
+              </p>
               <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
                 {page.overview.h2}
               </h2>
@@ -251,11 +284,13 @@ export default function SapPage() {
                 </p>
                 <div className="mt-6 flex items-center gap-3 border-t border-border/60 pt-4">
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-brand text-xs font-bold text-primary-foreground">
-                    YESP
+                    Yesp
                   </div>
                   <div>
                     <p className="text-xs font-bold text-foreground">Srinithin Somasundaram</p>
-                    <p className="text-[11px] text-muted-foreground">Founder &amp; Chief Architect, Yesp Corporation</p>
+                    <p className="text-[11px] text-muted-foreground">
+                      Founder &amp; Chief Architect, Yesp Corporation
+                    </p>
                   </div>
                 </div>
               </div>
@@ -267,7 +302,9 @@ export default function SapPage() {
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-widest text-primary">Operational Problems</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                Operational Problems
+              </p>
               <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
                 {page.challenges.h2}
               </h2>
@@ -299,7 +336,7 @@ export default function SapPage() {
                       <span className="text-muted-foreground">{challenge.businessImpact}</span>
                     </div>
                     <div className="rounded-xl border border-primary/20 bg-primary/5 p-3 text-foreground">
-                      <span className="font-bold text-primary">YESP Engineering Fix: </span>
+                      <span className="font-bold text-primary">Yesp Engineering Fix: </span>
                       <span className="text-muted-foreground">{challenge.yespSolution}</span>
                     </div>
                   </div>
@@ -312,7 +349,9 @@ export default function SapPage() {
         {/* ── Section 3: Technical Capabilities ────────────────────────────── */}
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary">Capabilities &amp; Architecture</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              Capabilities &amp; Architecture
+            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
               {page.capabilities.h2}
             </h2>
@@ -322,7 +361,9 @@ export default function SapPage() {
           </div>
 
           <div className="mt-6 rounded-2xl border border-border bg-secondary/40 p-4 sm:p-5">
-            <p className="text-xs font-bold uppercase tracking-wider text-foreground">Architectural Guardrails:</p>
+            <p className="text-xs font-bold uppercase tracking-wider text-foreground">
+              Architectural Guardrails:
+            </p>
             <ul className="mt-2.5 grid gap-2 sm:grid-cols-2 text-xs text-muted-foreground">
               {page.capabilities.architectureNotes.map((note, idx) => (
                 <li key={idx} className="flex items-start gap-2">
@@ -369,7 +410,9 @@ export default function SapPage() {
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-widest text-primary">Project Roadmap</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                Project Roadmap
+              </p>
               <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
                 {page.deliverables.h2}
               </h2>
@@ -380,7 +423,10 @@ export default function SapPage() {
 
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {page.deliverables.items.map((deliv, idx) => (
-                <div key={idx} className="rounded-3xl border border-border bg-card p-6 shadow-sm flex flex-col justify-between">
+                <div
+                  key={idx}
+                  className="rounded-3xl border border-border bg-card p-6 shadow-sm flex flex-col justify-between"
+                >
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-extrabold text-primary">
@@ -390,9 +436,15 @@ export default function SapPage() {
                         <Clock className="h-3 w-3 text-primary" /> {deliv.timeline}
                       </span>
                     </div>
-                    <p className="mt-3 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{deliv.phase}</p>
-                    <h3 className="mt-1 text-sm font-extrabold text-foreground sm:text-base">{deliv.title}</h3>
-                    <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{deliv.deliverable}</p>
+                    <p className="mt-3 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                      {deliv.phase}
+                    </p>
+                    <h3 className="mt-1 text-sm font-extrabold text-foreground sm:text-base">
+                      {deliv.title}
+                    </h3>
+                    <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                      {deliv.deliverable}
+                    </p>
                   </div>
                 </div>
               ))}
@@ -403,7 +455,9 @@ export default function SapPage() {
         {/* ── Section 5: Deep-Dive Workflow / Silo Optimization ───────────── */}
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary">Workflow Transformation</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              Workflow Transformation
+            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
               {page.workflowOptimization.h2}
             </h2>
@@ -422,14 +476,16 @@ export default function SapPage() {
                   <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand font-display text-sm font-extrabold text-primary-foreground">
                     {step.stepNumber}
                   </span>
-                  <span className="text-xs font-bold text-muted-foreground md:mt-1">{step.stage}</span>
+                  <span className="text-xs font-bold text-muted-foreground md:mt-1">
+                    {step.stage}
+                  </span>
                 </div>
                 <div className="rounded-2xl border border-border bg-background p-4 text-xs">
                   <p className="font-bold text-destructive">Legacy Bottleneck:</p>
                   <p className="mt-1 text-muted-foreground">{step.currentBottleneck}</p>
                 </div>
                 <div className="rounded-2xl border border-primary/30 bg-primary/5 p-4 text-xs">
-                  <p className="font-bold text-primary">YESP Optimized Flow:</p>
+                  <p className="font-bold text-primary">Yesp Optimized Flow:</p>
                   <p className="mt-1 text-foreground">{step.optimizedWorkflow}</p>
                 </div>
               </div>
@@ -441,7 +497,9 @@ export default function SapPage() {
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-widest text-primary">Ecosystem Connectivity</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                Ecosystem Connectivity
+              </p>
               <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
                 {page.integrations.h2}
               </h2>
@@ -459,7 +517,10 @@ export default function SapPage() {
                   </div>
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {conn.systems.map((sys, sIdx) => (
-                      <span key={sIdx} className="rounded-full bg-secondary px-2.5 py-0.5 text-[11px] font-semibold text-foreground">
+                      <span
+                        key={sIdx}
+                        className="rounded-full bg-secondary px-2.5 py-0.5 text-[11px] font-semibold text-foreground"
+                      >
                         {sys}
                       </span>
                     ))}
@@ -476,14 +537,18 @@ export default function SapPage() {
         {/* ── Section 7: Target Roles & Audience ───────────────────────────── */}
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="rounded-3xl border border-border bg-gradient-to-br from-card via-secondary/20 to-card p-6 shadow-card sm:p-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary">Strategic Alignment</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              Strategic Alignment
+            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">
               {page.audience.h2}
             </h2>
 
             <div className="mt-8 grid gap-6 md:grid-cols-3">
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">Target Decision Makers</h3>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">
+                  Target Decision Makers
+                </h3>
                 <ul className="mt-3 space-y-2 text-xs text-muted-foreground">
                   {page.audience.targetRoles.map((role, idx) => (
                     <li key={idx} className="flex items-start gap-2">
@@ -495,7 +560,9 @@ export default function SapPage() {
               </div>
 
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">Company Profiles</h3>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">
+                  Company Profiles
+                </h3>
                 <ul className="mt-3 space-y-2 text-xs text-muted-foreground">
                   {page.audience.companyProfiles.map((comp, idx) => (
                     <li key={idx} className="flex items-start gap-2">
@@ -507,7 +574,9 @@ export default function SapPage() {
               </div>
 
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">Expected Business Outcomes</h3>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">
+                  Expected Business Outcomes
+                </h3>
                 <ul className="mt-3 space-y-2 text-xs text-muted-foreground">
                   {page.audience.keyOutcomes.map((outcome, idx) => (
                     <li key={idx} className="flex items-start gap-2">
@@ -525,7 +594,9 @@ export default function SapPage() {
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-widest text-primary">Execution Model</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                Execution Model
+              </p>
               <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
                 {page.implementationApproach.h2}
               </h2>
@@ -533,13 +604,18 @@ export default function SapPage() {
 
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {page.implementationApproach.steps.map((st, idx) => (
-                <div key={idx} className="rounded-3xl border border-border bg-card p-6 shadow-sm flex flex-col justify-between">
+                <div
+                  key={idx}
+                  className="rounded-3xl border border-border bg-card p-6 shadow-sm flex flex-col justify-between"
+                >
                   <div>
                     <span className="rounded-full bg-accent px-2.5 py-0.5 text-xs font-extrabold text-primary">
                       Step {st.number}
                     </span>
                     <h3 className="mt-3 text-sm font-bold text-foreground">{st.title}</h3>
-                    <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{st.description}</p>
+                    <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                      {st.description}
+                    </p>
                   </div>
                   <div className="mt-4 border-t border-border/60 pt-3">
                     <p className="text-[11px] font-bold text-primary">Deliverable:</p>
@@ -551,10 +627,12 @@ export default function SapPage() {
           </div>
         </section>
 
-        {/* ── Section 9: Why YESP vs Legacy Consultancies ─────────────────── */}
+        {/* ── Section 9: Why Yesp vs Legacy Consultancies ─────────────────── */}
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary">The YESP Difference</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              The Yesp Difference
+            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
               {page.whyYesp.h2}
             </h2>
@@ -563,10 +641,12 @@ export default function SapPage() {
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {page.whyYesp.differentiators.map((diff, idx) => (
               <div key={idx} className="rounded-3xl border border-border bg-card p-6 shadow-sm">
-                <h3 className="text-sm font-extrabold text-foreground sm:text-base">{diff.title}</h3>
+                <h3 className="text-sm font-extrabold text-foreground sm:text-base">
+                  {diff.title}
+                </h3>
                 <div className="mt-4 space-y-3 text-xs sm:text-sm">
                   <div className="rounded-xl border border-primary/20 bg-primary/5 p-3">
-                    <span className="font-bold text-primary">YESP Delivery: </span>
+                    <span className="font-bold text-primary">Yesp Delivery: </span>
                     <span className="text-foreground">{diff.yespWay}</span>
                   </div>
                   <div className="rounded-xl border border-border bg-background p-3">
@@ -617,7 +697,10 @@ export default function SapPage() {
         </section>
 
         {/* ── High-Intent Conversion Offer: Process & Integration Assessment ──── */}
-        <section id="assessment" className="scroll-mt-20 border-t border-border/70 bg-gradient-to-b from-secondary/40 via-card to-secondary/30 py-16 sm:py-24">
+        <section
+          id="assessment"
+          className="scroll-mt-20 border-t border-border/70 bg-gradient-to-b from-secondary/40 via-card to-secondary/30 py-16 sm:py-24"
+        >
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="grid gap-10 lg:grid-cols-12 lg:gap-12 items-start">
               {/* Left Column: Offer Details */}
@@ -629,31 +712,48 @@ export default function SapPage() {
                   Get a Free SAP Process &amp; Integration Assessment
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  Tell us what you're trying to improve, automate, or integrate. Our senior enterprise architects will review your landscape and blueprint an actionable implementation roadmap within 48 hours.
+                  Tell us what you're trying to improve, automate, or integrate. Our senior
+                  enterprise architects will review your landscape and blueprint an actionable
+                  implementation roadmap within 48 hours.
                 </p>
 
                 <div className="space-y-3.5 pt-2">
                   <div className="flex items-start gap-3 rounded-2xl border border-border/80 bg-background/80 p-4 shadow-sm">
                     <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
                     <div>
-                      <h4 className="text-xs font-bold text-foreground sm:text-sm">Clean Core &amp; Custom Code Audit</h4>
-                      <p className="mt-0.5 text-xs text-muted-foreground">Identify obsolete Z-code, user exits, and migration blockers to prepare for seamless S/4HANA upgrades.</p>
+                      <h4 className="text-xs font-bold text-foreground sm:text-sm">
+                        Clean Core &amp; Custom Code Audit
+                      </h4>
+                      <p className="mt-0.5 text-xs text-muted-foreground">
+                        Identify obsolete Z-code, user exits, and migration blockers to prepare for
+                        seamless S/4HANA upgrades.
+                      </p>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 rounded-2xl border border-border/80 bg-background/80 p-4 shadow-sm">
                     <Zap className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
                     <div>
-                      <h4 className="text-xs font-bold text-foreground sm:text-sm">Integration &amp; API Feasibility</h4>
-                      <p className="mt-0.5 text-xs text-muted-foreground">Architect direct REST/OData or SAP Integration Suite pipelines to CRMs, e-commerce, banking, and custom web portals.</p>
+                      <h4 className="text-xs font-bold text-foreground sm:text-sm">
+                        Integration &amp; API Feasibility
+                      </h4>
+                      <p className="mt-0.5 text-xs text-muted-foreground">
+                        Architect direct REST/OData or SAP Integration Suite pipelines to CRMs,
+                        e-commerce, banking, and custom web portals.
+                      </p>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 rounded-2xl border border-border/80 bg-background/80 p-4 shadow-sm">
                     <FileCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
                     <div>
-                      <h4 className="text-xs font-bold text-foreground sm:text-sm">Sprint Scope &amp; Fixed-Cost Blueprint</h4>
-                      <p className="mt-0.5 text-xs text-muted-foreground">Receive a milestone-driven implementation plan with transparent deliverables and zero junior agency overhead.</p>
+                      <h4 className="text-xs font-bold text-foreground sm:text-sm">
+                        Sprint Scope &amp; Fixed-Cost Blueprint
+                      </h4>
+                      <p className="mt-0.5 text-xs text-muted-foreground">
+                        Receive a milestone-driven implementation plan with transparent deliverables
+                        and zero junior agency overhead.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -709,10 +809,16 @@ export default function SapPage() {
                         onChange={(e) => setAssessmentLandscape(e.target.value)}
                         className="mt-1.5 w-full rounded-xl border border-border bg-background px-3 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
                       >
-                        <option value="SAP S/4HANA (Private / On-Premise)">SAP S/4HANA (Private / On-Prem)</option>
-                        <option value="SAP S/4HANA Cloud (Public Edition)">SAP S/4HANA Cloud (Public)</option>
+                        <option value="SAP S/4HANA (Private / On-Premise)">
+                          SAP S/4HANA (Private / On-Prem)
+                        </option>
+                        <option value="SAP S/4HANA Cloud (Public Edition)">
+                          SAP S/4HANA Cloud (Public)
+                        </option>
                         <option value="SAP ECC 6.0">SAP ECC 6.0</option>
-                        <option value="Evaluating SAP / Migration">Evaluating SAP / Migration</option>
+                        <option value="Evaluating SAP / Migration">
+                          Evaluating SAP / Migration
+                        </option>
                         <option value="Other ERP / Hybrid">Other ERP / Hybrid</option>
                       </select>
                     </div>
@@ -726,12 +832,22 @@ export default function SapPage() {
                         onChange={(e) => setAssessmentFocus(e.target.value)}
                         className="mt-1.5 w-full rounded-xl border border-border bg-background px-3 py-2.5 text-xs text-foreground focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary sm:text-sm"
                       >
-                        <option value="Procurement & P2P Automation">Procurement &amp; P2P Automation</option>
-                        <option value="Finance, AP & AR Automation">Finance, AP &amp; AR Automation</option>
-                        <option value="Sales & Order-to-Cash (O2C)">Sales &amp; Order-to-Cash (O2C)</option>
-                        <option value="SAP BTP & API Integration">SAP BTP &amp; API Integration</option>
+                        <option value="Procurement & P2P Automation">
+                          Procurement &amp; P2P Automation
+                        </option>
+                        <option value="Finance, AP & AR Automation">
+                          Finance, AP &amp; AR Automation
+                        </option>
+                        <option value="Sales & Order-to-Cash (O2C)">
+                          Sales &amp; Order-to-Cash (O2C)
+                        </option>
+                        <option value="SAP BTP & API Integration">
+                          SAP BTP &amp; API Integration
+                        </option>
                         <option value="Vendor / Customer Portals">Vendor / Customer Portals</option>
-                        <option value="S/4HANA Migration & Clean Core">S/4HANA Migration &amp; Clean Core</option>
+                        <option value="S/4HANA Migration & Clean Core">
+                          S/4HANA Migration &amp; Clean Core
+                        </option>
                       </select>
                     </div>
                   </div>
@@ -789,7 +905,9 @@ export default function SapPage() {
         {/* ── Section 11: Frequently Asked Questions ───────────────────────── */}
         <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-20">
           <div className="text-center">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary">Answers &amp; Guidance</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              Answers &amp; Guidance
+            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-4xl">{page.faqs.h2}</h2>
             <p className="mt-2 text-xs text-muted-foreground sm:text-sm">
               Direct, factual answers to common commercial and technical queries.

@@ -1,36 +1,35 @@
 import { SapPageData } from "./sap-data/types";
 import { corePages } from "./sap-data/core-pages";
-import { coreMigrationPages } from "./sap-data/core-migration-pages";
 import { procurementPages } from "./sap-data/procurement-pages";
-import { procurementAutomationPages } from "./sap-data/procurement-automation-pages";
-import { financeSalesPages } from "./sap-data/finance-sales-pages";
-import { financeSalesAutomationPages } from "./sap-data/finance-sales-automation-pages";
-import { btpIntegrationPages } from "./sap-data/btp-integration-pages";
-import { btpExtensionPages } from "./sap-data/btp-extension-pages";
-import { portalPages } from "./sap-data/portal-pages";
-import { industryPages } from "./sap-data/industry-pages";
-import { locationPages } from "./sap-data/location-pages";
-import { industryGeoPages } from "./sap-data/industry-geo-pages";
+import { financePages } from "./sap-data/finance-pages";
+import { salesPages } from "./sap-data/sales-pages";
+import { integrationPages } from "./sap-data/integration-pages";
+import { geoPages } from "./sap-data/geo-pages";
 
 export * from "./sap-data/types";
 
-// The complete 50-page India-first SEO + GEO architecture for YESP's SAP practice
+export interface SapPageGroup {
+  categoryKey: string;
+  label: string;
+  pages: SapPageData[];
+}
+
+// The complete 35 revenue-focused SEO + GEO architecture locked to 4 services:
+// 1. SAP Procurement — Source-to-Pay & Purchase Management
+// 2. SAP Finance — Finance & Accounting Transformation
+// 3. SAP Sales — Order-to-Cash & Sales Operations
+// 4. SAP Integration — Integration, APIs, Automation & Custom Apps
+// plus Core India Pillars and Local/International Hubs
 export const allSapPages: SapPageData[] = [
   ...corePages,
-  ...coreMigrationPages,
   ...procurementPages,
-  ...procurementAutomationPages,
-  ...financeSalesPages,
-  ...financeSalesAutomationPages,
-  ...btpIntegrationPages,
-  ...btpExtensionPages,
-  ...portalPages,
-  ...industryPages,
-  ...locationPages,
-  ...industryGeoPages,
+  ...financePages,
+  ...salesPages,
+  ...integrationPages,
+  ...geoPages,
 ];
 
-// The 10 priority pages to push hardest (commercial buyer intent)
+// The 10 priority commercial pages to publish and push hardest
 export const prioritySapPages = allSapPages
   .filter((p) => p.isPriorityPillar && p.priorityRank !== undefined)
   .sort((a, b) => (a.priorityRank || 99) - (b.priorityRank || 99));
@@ -77,7 +76,7 @@ export function getSapPage(pathname: string): SapPageData | undefined {
 // Generate the complete suite of JSON-LD schemas required by search & AI engines
 export function generateSapSchemas(page: SapPageData) {
   const canonicalUrl = page.seo.canonical;
-  const isCoimbatore = page.id === 24;
+  const isCoimbatore = page.id === 32 || page.path.includes("coimbatore");
 
   const organizationSchema = {
     "@context": "https://schema.org",
@@ -94,10 +93,7 @@ export function generateSapSchemas(page: SapPageData) {
       jobTitle: "Founder & Chief Architect",
       url: "https://yespstudio.com/founder",
     },
-    sameAs: [
-      "https://www.linkedin.com/company/yespstudio",
-      "https://www.instagram.com/yespstudio",
-    ],
+    sameAs: ["https://www.linkedin.com/company/yespstudio", "https://www.instagram.com/yespstudio"],
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -221,7 +217,7 @@ export function generateSapSchemas(page: SapPageData) {
     sameAs: ["https://www.linkedin.com/company/yespstudio"],
   };
 
-  const schemas: any[] = [
+  const schemas: Record<string, unknown>[] = [
     organizationSchema,
     websiteSchema,
     webPageSchema,
@@ -232,7 +228,7 @@ export function generateSapSchemas(page: SapPageData) {
     personSchema,
   ];
 
-  // Accurate LocalBusiness representation (Never fake addresses in cities where there is no physical office)
+  // Accurate LocalBusiness representation
   if (isCoimbatore) {
     schemas.push({
       "@context": "https://schema.org",
@@ -240,7 +236,8 @@ export function generateSapSchemas(page: SapPageData) {
       "@id": "https://yespstudio.com/#localbusiness-coimbatore",
       name: "Yesp Corporation - Headquarters",
       url: "https://yespstudio.com",
-      description: "Headquartered in Tamil Nadu, delivering SAP consulting, S/4HANA implementation, and BTP integration services.",
+      description:
+        "Headquartered in Tamil Nadu, delivering SAP consulting, S/4HANA implementation, and BTP integration services.",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Coimbatore",

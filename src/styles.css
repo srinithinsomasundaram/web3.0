@@ -161,7 +161,10 @@
     scroll-behavior: smooth;
   }
 
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     font-family: var(--font-display);
     letter-spacing: -0.03em;
   }
@@ -196,7 +199,8 @@
 }
 
 @keyframes loader-pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0.35;
     transform: scaleY(0.65);
   }

@@ -43,11 +43,15 @@ export default function YespCorpGlobalArticlePage() {
               </div>
 
               <h1 className="mt-6 text-3xl font-extrabold tracking-tight md:text-5xl leading-tight text-foreground">
-                Yesp Corp Global: Engineering Enterprise Software & Applied AI Systems from India to International Scale
+                Yesp Corp Global: Engineering Enterprise Software & Applied AI Systems from India to
+                International Scale
               </h1>
 
               <p className="mt-6 text-base text-muted-foreground leading-relaxed md:text-lg">
-                An executive breakdown of how Yesp Corporation's global delivery model bridges ground-level manufacturing discipline in Erode and Coimbatore with Bengaluru's technology infrastructure to ship mission-critical software for international clients.
+                An executive breakdown of how Yesp Corporation's global delivery model bridges
+                ground-level manufacturing discipline in Erode and Coimbatore with Bengaluru's
+                technology infrastructure to ship mission-critical software for international
+                clients.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-6 border-t border-border/60 pt-6 text-xs text-muted-foreground">
@@ -71,14 +75,19 @@ export default function YespCorpGlobalArticlePage() {
           {/* Body Content */}
           <div className="mx-auto max-w-4xl px-6 py-16">
             <div className="prose prose-slate dark:prose-invert max-w-none space-y-10 leading-relaxed text-foreground">
-              
               {/* Core Thesis */}
               <section className="rounded-3xl border border-border bg-card p-8 shadow-card space-y-4">
                 <h2 className="text-xl font-bold text-primary flex items-center gap-2.5">
-                  <Zap className="h-5 w-5 text-primary" /> Executive Summary: The Global Software Engine
+                  <Zap className="h-5 w-5 text-primary" /> Executive Summary: The Global Software
+                  Engine
                 </h2>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  As enterprises scale across borders, off-the-shelf SaaS tools fail under complex operational realities. Subscription fees multiply, data becomes trapped in disconnected silos, and manual workarounds accumulate. Yesp Corporation Global Team operates as an engineering powerhouse—shipping custom core software backbones, practical AI agents, and zero-latency database integrations for enterprises across North America, Europe, Asia, and India.
+                  As enterprises scale across borders, off-the-shelf SaaS tools fail under complex
+                  operational realities. Subscription fees multiply, data becomes trapped in
+                  disconnected silos, and manual workarounds accumulate. Yesp Corporation Global
+                  Team operates as an engineering powerhouse—shipping custom core software
+                  backbones, practical AI agents, and zero-latency database integrations for
+                  enterprises across North America, Europe, Asia, and India.
                 </p>
               </section>
 
@@ -88,7 +97,8 @@ export default function YespCorpGlobalArticlePage() {
                   1. The Three-Pillar Geographic Lineage: Erode, Coimbatore, and Bengaluru
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Yesp Corporation’s engineering model is anchored in three distinct technological geographies that form a high-precision delivery pipeline:
+                  Yesp Corporation’s engineering model is anchored in three distinct technological
+                  geographies that form a high-precision delivery pipeline:
                 </p>
                 <div className="grid gap-4 md:grid-cols-3 pt-2">
                   <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
@@ -96,7 +106,8 @@ export default function YespCorpGlobalArticlePage() {
                       <Building2 className="h-4 w-4" /> Erode Grit
                     </div>
                     <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
-                      Rooted in relentless work ethic, operational frugality, and zero tolerance for superficial fluff.
+                      Rooted in relentless work ethic, operational frugality, and zero tolerance for
+                      superficial fluff.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
@@ -104,7 +115,8 @@ export default function YespCorpGlobalArticlePage() {
                       <ShieldCheck className="h-4 w-4" /> Coimbatore Precision
                     </div>
                     <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
-                      Industrial engineering discipline—where systems are built to withstand high continuous loads without failure.
+                      Industrial engineering discipline—where systems are built to withstand high
+                      continuous loads without failure.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
@@ -112,7 +124,8 @@ export default function YespCorpGlobalArticlePage() {
                       <Cpu className="h-4 w-4" /> Bengaluru Scale
                     </div>
                     <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
-                      Global cloud infrastructure, AI telemetry, and asynchronous high-velocity remote engineering execution.
+                      Global cloud infrastructure, AI telemetry, and asynchronous high-velocity
+                      remote engineering execution.
                     </p>
                   </div>
                 </div>
@@ -124,12 +137,17 @@ export default function YespCorpGlobalArticlePage() {
                   2. 100% Remote Asynchronous Delivery for International Clients
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Global enterprises require velocity without timezone friction. Yesp Corporation operates 100% remote, allowing senior engineers to work asynchronously directly with client stakeholders. Every commit, architectural blueprint, and AI agent evaluation is documented transparently in real time.
+                  Global enterprises require velocity without timezone friction. Yesp Corporation
+                  operates 100% remote, allowing senior engineers to work asynchronously directly
+                  with client stakeholders. Every commit, architectural blueprint, and AI agent
+                  evaluation is documented transparently in real time.
                 </p>
                 <ul className="space-y-2 text-xs text-muted-foreground">
                   <li className="flex items-center gap-2 font-semibold text-foreground">
                     <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-                    <span>Direct engineering access—no intermediate account management layers.</span>
+                    <span>
+                      Direct engineering access—no intermediate account management layers.
+                    </span>
                   </li>
                   <li className="flex items-center gap-2 font-semibold text-foreground">
                     <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
@@ -137,7 +155,9 @@ export default function YespCorpGlobalArticlePage() {
                   </li>
                   <li className="flex items-center gap-2 font-semibold text-foreground">
                     <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-                    <span>Zero SaaS bloat—clients own their custom software assets end to end.</span>
+                    <span>
+                      Zero SaaS bloat—clients own their custom software assets end to end.
+                    </span>
                   </li>
                 </ul>
               </section>
@@ -148,7 +168,10 @@ export default function YespCorpGlobalArticlePage() {
                   3. Applied AI Agents vs. Generic Chatbots
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  While generic LLM wrappers flood the market with speculative promises, Yesp AI Labs designs production-grade autonomous agents that execute real enterprise transactions—processing unstructured documents, updating ERP databases, and automating customer operations 24/7 with measurable ROI metrics.
+                  While generic LLM wrappers flood the market with speculative promises, Yesp AI
+                  Labs designs production-grade autonomous agents that execute real enterprise
+                  transactions—processing unstructured documents, updating ERP databases, and
+                  automating customer operations 24/7 with measurable ROI metrics.
                 </p>
               </section>
 
@@ -165,7 +188,9 @@ export default function YespCorpGlobalArticlePage() {
                   </span>
                   <h3 className="text-xl font-bold text-foreground">Srinithin Somasundaram</h3>
                   <p className="text-xs leading-relaxed text-muted-foreground">
-                    Founder & CEO of Yesp Corporation. Srinithin leads the global team in building custom enterprise software, AI agents, and zero-latency systems for international enterprises.
+                    Founder & CEO of Yesp Corporation. Srinithin leads the global team in building
+                    custom enterprise software, AI agents, and zero-latency systems for
+                    international enterprises.
                   </p>
                   <div className="flex items-center gap-4 pt-1 text-xs font-semibold text-primary">
                     <a
@@ -195,7 +220,8 @@ export default function YespCorpGlobalArticlePage() {
                     Ready to build custom software for your enterprise?
                   </h3>
                   <p className="text-xs opacity-90 leading-relaxed">
-                    Book a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp Corporation engineering team.
+                    Book a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp
+                    Corporation engineering team.
                   </p>
                 </div>
                 <a
@@ -207,7 +233,6 @@ export default function YespCorpGlobalArticlePage() {
                   Book a Call <ArrowRight className="h-4 w-4" />
                 </a>
               </section>
-
             </div>
           </div>
         </article>

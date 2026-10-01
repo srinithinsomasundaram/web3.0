@@ -1,13 +1,5 @@
 export type SapCategory =
-  | "core"
-  | "s4hana"
-  | "procurement"
-  | "finance"
-  | "sales"
-  | "btp-integration"
-  | "portals"
-  | "industry"
-  | "location";
+  "core" | "procurement" | "finance" | "sales" | "btp-integration" | "location";
 
 export interface GeoAnswerItem {
   question: string;
@@ -72,7 +64,7 @@ export interface SapPageData {
   priorityRank?: number; // 1 to 10 for top priority pages
   primaryKeyword: string;
   searchIntent: "🔥 Very High" | "🔥 High" | "High";
-  
+
   // Hero Section
   eyebrow: string;
   h1Title: string;
@@ -150,7 +142,7 @@ export interface SapPageData {
     }[];
   };
 
-  // Section 9: Why Choose YESP vs Legacy Consultancies
+  // Section 9: Why Choose Yesp vs Legacy Consultancies
   whyYesp: {
     h2: string;
     differentiators: {

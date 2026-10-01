@@ -42,7 +42,9 @@ export default function ServicesIndexPage() {
               Enterprise Software, AI & Automation
             </h1>
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Yesp Corporation builds custom enterprise software, AI systems, intelligent automation and digital transformation solutions for businesses that need technology built around their operations — not off-the-shelf compromises.
+              Yesp Corporation builds custom enterprise software, AI systems, intelligent automation
+              and digital transformation solutions for businesses that need technology built around
+              their operations — not off-the-shelf compromises.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -65,7 +67,9 @@ export default function ServicesIndexPage() {
 
         {/* Core Service Divisions */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-20">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Service Divisions</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+            Service Divisions
+          </p>
           <h2 className="text-2xl sm:text-3xl font-bold mb-8">Three Core Capabilities</h2>
           <div className="grid gap-5 sm:grid-cols-3">
             {coreServices.map((s) => (
@@ -92,10 +96,13 @@ export default function ServicesIndexPage() {
         {/* SEO Service Pages */}
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Specific Services</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Specific Services
+            </p>
             <h2 className="text-2xl sm:text-3xl font-bold mb-3">What We Build</h2>
             <p className="text-sm text-muted-foreground mb-10 max-w-2xl">
-              Detailed capability pages for the specific services that enterprises most commonly need.
+              Detailed capability pages for the specific services that enterprises most commonly
+              need.
             </p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {seoServices.map((s) => (
@@ -150,7 +157,8 @@ export default function ServicesIndexPage() {
               <div className="space-y-2 max-w-xl">
                 <h2 className="text-2xl font-extrabold sm:text-3xl">Ready to start?</h2>
                 <p className="text-sm opacity-90 leading-relaxed">
-                  Book a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp Corporation team.
+                  Book a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp
+                  Corporation team.
                 </p>
               </div>
               <a

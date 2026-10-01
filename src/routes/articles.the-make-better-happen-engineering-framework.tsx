@@ -49,7 +49,8 @@ export default function Article5() {
           </h1>
 
           <p className="text-lg leading-relaxed text-muted-foreground font-medium">
-            How a commitment to operational simplicity, zero-fluff software, and deterministic automation defines the engineering standard at Yesp Corporation.
+            How a commitment to operational simplicity, zero-fluff software, and deterministic
+            automation defines the engineering standard at Yesp Corporation.
           </p>
 
           <div className="flex items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-sm">
@@ -58,7 +59,8 @@ export default function Article5() {
             </div>
             <div>
               <div className="flex items-center gap-1 text-xs font-bold text-foreground">
-                Srinithin Somasundaram <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
+                Srinithin Somasundaram{" "}
+                <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
               </div>
               <p className="text-xs text-muted-foreground">Founder & CEO, Yesp Corporation</p>
             </div>
@@ -87,11 +89,14 @@ export default function Article5() {
 
         <article className="prose prose-neutral dark:prose-invert max-w-none py-10 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p className="text-base text-foreground font-semibold">
-            When <strong>Srinithin Somasundaram</strong> established <strong>Yesp Corporation</strong>, he selected a simple three-word slogan: <em>"Make Better Happen."</em>
+            When <strong>Srinithin Somasundaram</strong> established{" "}
+            <strong>Yesp Corporation</strong>, he selected a simple three-word slogan:{" "}
+            <em>"Make Better Happen."</em>
           </p>
 
           <p>
-            Far from a marketing motto, it serves as the foundational engineering standard for every platform, database schema, and AI agent pipeline created by the Yesp engineering team.
+            Far from a marketing motto, it serves as the foundational engineering standard for every
+            platform, database schema, and AI agent pipeline created by the Yesp engineering team.
           </p>
 
           <div className="rounded-2xl border border-border bg-secondary/50 p-6 my-6 space-y-2">
@@ -99,18 +104,34 @@ export default function Article5() {
               <Award className="h-4 w-4 text-primary" /> The 4 Guiding Principles:
             </h4>
             <ol className="list-decimal list-inside text-xs space-y-2 text-muted-foreground">
-              <li><strong>Zero-Complexity UI:</strong> Interface design that requires zero training for team members to operate.</li>
-              <li><strong>Business-First Logic:</strong> Building software directly around the client's proven operational workflows.</li>
-              <li><strong>Deterministic Automation:</strong> High-reliability pipelines that execute without silent errors or human oversight.</li>
-              <li><strong>Continuous Modernization:</strong> Future-proofing system backbones against vendor lock-in.</li>
+              <li>
+                <strong>Zero-Complexity UI:</strong> Interface design that requires zero training
+                for team members to operate.
+              </li>
+              <li>
+                <strong>Business-First Logic:</strong> Building software directly around the
+                client's proven operational workflows.
+              </li>
+              <li>
+                <strong>Deterministic Automation:</strong> High-reliability pipelines that execute
+                without silent errors or human oversight.
+              </li>
+              <li>
+                <strong>Continuous Modernization:</strong> Future-proofing system backbones against
+                vendor lock-in.
+              </li>
             </ol>
           </div>
         </article>
 
         <section className="border-t border-border/60 pt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-bold text-foreground uppercase tracking-wider">Partner with Yesp Corporation</p>
-            <p className="text-xs text-muted-foreground mt-1">Transform your business software with Srinithin Somasundaram and team.</p>
+            <p className="text-xs font-bold text-foreground uppercase tracking-wider">
+              Partner with Yesp Corporation
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              Transform your business software with Srinithin Somasundaram and team.
+            </p>
           </div>
           <Link
             to="/contact"

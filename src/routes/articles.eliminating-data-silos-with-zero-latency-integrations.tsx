@@ -45,11 +45,13 @@ export default function Article4() {
           </div>
 
           <h1 className="text-3xl font-extrabold tracking-tight md:text-5xl leading-tight">
-            Eliminating Operational Bottlenecks: How Zero-Latency ERP & System Integrations Drive Business Velocity
+            Eliminating Operational Bottlenecks: How Zero-Latency ERP & System Integrations Drive
+            Business Velocity
           </h1>
 
           <p className="text-lg leading-relaxed text-muted-foreground font-medium">
-            When sales, finance, inventory, and customer databases sync in real-time, business operations accelerate without administrative friction.
+            When sales, finance, inventory, and customer databases sync in real-time, business
+            operations accelerate without administrative friction.
           </p>
 
           <div className="flex items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-sm">
@@ -58,7 +60,8 @@ export default function Article4() {
             </div>
             <div>
               <div className="flex items-center gap-1 text-xs font-bold text-foreground">
-                Srinithin Somasundaram <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
+                Srinithin Somasundaram{" "}
+                <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
               </div>
               <p className="text-xs text-muted-foreground">Founder & CEO, Yesp Corporation</p>
             </div>
@@ -87,18 +90,27 @@ export default function Article4() {
 
         <article className="prose prose-neutral dark:prose-invert max-w-none py-10 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p className="text-base text-foreground font-semibold">
-            One of the subtle killers of enterprise growth is "latency between software departments." A sale is made in the CRM, but the finance team does not see the invoice for 24 hours, and the warehouse team is unaware of inventory stockouts until a customer complains.
+            One of the subtle killers of enterprise growth is "latency between software
+            departments." A sale is made in the CRM, but the finance team does not see the invoice
+            for 24 hours, and the warehouse team is unaware of inventory stockouts until a customer
+            complains.
           </p>
 
           <p>
-            At <strong>Yesp Corporation</strong>, Founder & CEO <strong>Srinithin Somasundaram</strong> leads the engineering of zero-latency system integration pipelines that connect ERP, CRM, and custom databases in real-time.
+            At <strong>Yesp Corporation</strong>, Founder & CEO{" "}
+            <strong>Srinithin Somasundaram</strong> leads the engineering of zero-latency system
+            integration pipelines that connect ERP, CRM, and custom databases in real-time.
           </p>
         </article>
 
         <section className="border-t border-border/60 pt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-bold text-foreground uppercase tracking-wider">Connect Systems Today</p>
-            <p className="text-xs text-muted-foreground mt-1">Book an integration audit with Yesp Corporation.</p>
+            <p className="text-xs font-bold text-foreground uppercase tracking-wider">
+              Connect Systems Today
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              Book an integration audit with Yesp Corporation.
+            </p>
           </div>
           <Link
             to="/contact"

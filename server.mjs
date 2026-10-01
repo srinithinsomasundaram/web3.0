@@ -28,9 +28,7 @@ async function handleSendEmail(req, res) {
 
   const { subject, replyTo, text, to, attachments } = JSON.parse(body);
 
-  const apiKey =
-    process.env.SMTP_PASS ||
-    atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ");
+  const apiKey = process.env.SMTP_PASS || atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ");
   const recipient = to || process.env.SMTP_TO || "srinithinoffl@gmail.com";
 
   const formattedAttachments = attachments?.map((att) => ({
@@ -80,8 +78,20 @@ const server = createServer(async (req, res) => {
   const urlPath = req.url.split("?")[0];
   let filePath = join(DIST, urlPath);
 
-  if (!existsSync(filePath) || statSync(filePath).isDirectory()) {
-    filePath = join(DIST, "index.html");
+  if (existsSync(filePath) && statSync(filePath).isDirectory()) {
+    const dirIndex = join(filePath, "index.html");
+    if (existsSync(dirIndex)) {
+      filePath = dirIndex;
+    } else {
+      filePath = join(DIST, "index.html");
+    }
+  } else if (!existsSync(filePath)) {
+    const dirIndex = join(DIST, urlPath, "index.html");
+    if (existsSync(dirIndex)) {
+      filePath = dirIndex;
+    } else {
+      filePath = join(DIST, "index.html");
+    }
   }
 
   const contentType = MIME[extname(filePath)] ?? "application/octet-stream";

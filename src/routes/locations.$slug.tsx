@@ -21,9 +21,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
           className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
-      {open && (
-        <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>
-      )}
+      {open && <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>}
     </div>
   );
 }
@@ -48,17 +46,32 @@ export default function LocationDetailPage() {
   const isSG = sgSlugs.includes(location.slug);
   const isAE = aeSlugs.includes(location.slug);
 
-  const nationalSlugs = ["india", "united-kingdom", "tamil-nadu", "usa", "australia", "canada", "singapore", "dubai"];
+  const nationalSlugs = [
+    "india",
+    "united-kingdom",
+    "tamil-nadu",
+    "usa",
+    "australia",
+    "canada",
+    "singapore",
+    "dubai",
+  ];
   const isNational = nationalSlugs.includes(location.slug);
   const schemaType = isNational ? "Organization" : "LocalBusiness";
 
-  const addressCountry = isUK ? "GB"
-    : isUS ? "US"
-    : isAU ? "AU"
-    : isCA ? "CA"
-    : isSG ? "SG"
-    : isAE ? "AE"
-    : "IN";
+  const addressCountry = isUK
+    ? "GB"
+    : isUS
+      ? "US"
+      : isAU
+        ? "AU"
+        : isCA
+          ? "CA"
+          : isSG
+            ? "SG"
+            : isAE
+              ? "AE"
+              : "IN";
 
   useSEO({
     title: location.seo.pageTitle,
@@ -79,8 +92,14 @@ export default function LocationDetailPage() {
           addressCountry: addressCountry,
         },
         areaServed: [
-          "India", "United Kingdom", "United States", "Canada",
-          "Australia", "Singapore", "United Arab Emirates", "Worldwide",
+          "India",
+          "United Kingdom",
+          "United States",
+          "Canada",
+          "Australia",
+          "Singapore",
+          "United Arab Emirates",
+          "Worldwide",
         ],
         founder: {
           "@type": "Person",
@@ -117,7 +136,12 @@ export default function LocationDetailPage() {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://yespstudio.com" },
-          { "@type": "ListItem", position: 2, name: "Locations", item: "https://yespstudio.com/locations" },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Locations",
+            item: "https://yespstudio.com/locations",
+          },
           { "@type": "ListItem", position: 3, name: location.city, item: location.seo.canonical },
         ],
       },
@@ -143,7 +167,8 @@ export default function LocationDetailPage() {
           <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/80 px-3 py-1 text-[0.68rem] font-bold text-muted-foreground uppercase tracking-wider mb-5">
               <MapPin className="h-3 w-3 text-primary" />
-              {location.city}{location.region !== location.city && `, ${location.region}`} · {location.country}
+              {location.city}
+              {location.region !== location.city && `, ${location.region}`} · {location.country}
             </div>
             <h1 className="max-w-4xl text-3xl font-extrabold leading-tight sm:text-5xl md:text-6xl">
               {location.seo.h1}
@@ -175,11 +200,18 @@ export default function LocationDetailPage() {
 
         {/* Services in this location */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">What We Do</p>
-          <h2 className="text-2xl sm:text-3xl font-bold mb-8">Services for {location.city} Businesses</h2>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+            What We Do
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-8">
+            Services for {location.city} Businesses
+          </h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {location.services.map((s) => (
-              <div key={s} className="rounded-2xl border border-border bg-card px-5 py-4 text-xs font-bold text-foreground shadow-sm flex items-center gap-2.5">
+              <div
+                key={s}
+                className="rounded-2xl border border-border bg-card px-5 py-4 text-xs font-bold text-foreground shadow-sm flex items-center gap-2.5"
+              >
                 <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
                 {s}
               </div>
@@ -190,8 +222,12 @@ export default function LocationDetailPage() {
         {/* Industries */}
         <section className="border-y border-border/60 bg-secondary/20 py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Industry Focus</p>
-            <h2 className="text-2xl sm:text-3xl font-bold mb-8">Industries We Serve in {location.city}</h2>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Industry Focus
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold mb-8">
+              Industries We Serve in {location.city}
+            </h2>
             <div className="flex flex-wrap gap-3">
               {location.industries.map((ind) => (
                 <span
@@ -210,7 +246,9 @@ export default function LocationDetailPage() {
           <div className="rounded-3xl border border-border bg-card p-6 sm:p-10 shadow-card">
             <div className="flex items-center gap-3 mb-4">
               <MapPin className="h-5 w-5 text-primary shrink-0" />
-              <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Regional Context</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                Regional Context
+              </span>
             </div>
             <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-4">
               {location.city} — Why It Matters to Yesp
@@ -222,11 +260,18 @@ export default function LocationDetailPage() {
         {/* Why Yesp */}
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Advantage</p>
-            <h2 className="text-2xl sm:text-3xl font-bold mb-8">Why {location.city} Businesses Work With Yesp</h2>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Advantage
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold mb-8">
+              Why {location.city} Businesses Work With Yesp
+            </h2>
             <div className="grid gap-3 sm:grid-cols-2">
               {location.whyYesp.map((w) => (
-                <div key={w} className="rounded-2xl border border-border bg-card px-5 py-4 shadow-sm flex items-start gap-3">
+                <div
+                  key={w}
+                  className="rounded-2xl border border-border bg-card px-5 py-4 shadow-sm flex items-start gap-3"
+                >
                   <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                   <p className="text-xs sm:text-sm font-semibold text-foreground">{w}</p>
                 </div>
@@ -239,19 +284,30 @@ export default function LocationDetailPage() {
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16">
           <div className="grid gap-4 sm:grid-cols-3">
             <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-              <p className="text-xs font-bold text-primary uppercase tracking-wider mb-1">Company</p>
+              <p className="text-xs font-bold text-primary uppercase tracking-wider mb-1">
+                Company
+              </p>
               <p className="text-sm font-bold text-foreground">Yesp Corporation</p>
-              <p className="text-xs text-muted-foreground mt-1">Enterprise Software, AI & Automation</p>
+              <p className="text-xs text-muted-foreground mt-1">
+                Enterprise Software, AI & Automation
+              </p>
             </div>
             <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-              <p className="text-xs font-bold text-primary uppercase tracking-wider mb-1">Founded By</p>
-              <Link to="/founder" className="text-sm font-bold text-foreground hover:text-primary transition-colors">
+              <p className="text-xs font-bold text-primary uppercase tracking-wider mb-1">
+                Founded By
+              </p>
+              <Link
+                to="/founder"
+                className="text-sm font-bold text-foreground hover:text-primary transition-colors"
+              >
                 Srinithin Somasundaram
               </Link>
               <p className="text-xs text-muted-foreground mt-1">Founder & CEO</p>
             </div>
             <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-              <p className="text-xs font-bold text-primary uppercase tracking-wider mb-1">Headquarters</p>
+              <p className="text-xs font-bold text-primary uppercase tracking-wider mb-1">
+                Headquarters
+              </p>
               <p className="text-sm font-bold text-foreground">Erode · Coimbatore · Bengaluru</p>
               <p className="text-xs text-muted-foreground mt-1">Tamil Nadu & Karnataka, India</p>
             </div>
@@ -274,19 +330,34 @@ export default function LocationDetailPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="text-xs font-bold uppercase tracking-widest text-primary mb-5">Explore</p>
             <div className="flex flex-wrap gap-3">
-              <Link to="/services" className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm">
+              <Link
+                to="/services"
+                className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
+              >
                 All Services
               </Link>
-              <Link to="/industries" className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm">
+              <Link
+                to="/industries"
+                className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
+              >
                 Industries
               </Link>
-              <Link to="/case-studies" className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm">
+              <Link
+                to="/case-studies"
+                className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
+              >
                 Case Studies
               </Link>
-              <Link to="/about" className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm">
+              <Link
+                to="/about"
+                className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
+              >
                 About Yesp
               </Link>
-              <Link to="/founder" className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm">
+              <Link
+                to="/founder"
+                className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
+              >
                 Founder Profile
               </Link>
             </div>

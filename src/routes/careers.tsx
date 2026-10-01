@@ -150,7 +150,9 @@ function ResumeUploadInput({
             <FileText className="h-5 w-5 shrink-0 text-primary" />
             <div className="min-w-0">
               <p className="font-semibold text-foreground truncate">{file.name}</p>
-              <p className="text-xs text-muted-foreground">{(file.size / 1024 / 1024).toFixed(2)} MB</p>
+              <p className="text-xs text-muted-foreground">
+                {(file.size / 1024 / 1024).toFixed(2)} MB
+              </p>
             </div>
           </div>
           <button
@@ -186,10 +188,14 @@ function ResumeUploadInput({
               }
             }}
           />
-          <label htmlFor="modal-resume-file" className="flex flex-col items-center cursor-pointer w-full">
+          <label
+            htmlFor="modal-resume-file"
+            className="flex flex-col items-center cursor-pointer w-full"
+          >
             <Upload className="h-6 w-6 text-muted-foreground mb-1.5" />
             <p className="text-sm font-semibold text-foreground">
-              Click to upload resume <span className="font-normal text-muted-foreground">or drag & drop</span>
+              Click to upload resume{" "}
+              <span className="font-normal text-muted-foreground">or drag & drop</span>
             </p>
             <p className="mt-0.5 text-xs text-muted-foreground">PDF, DOC or DOCX</p>
           </label>
@@ -276,7 +282,7 @@ export default function CareersPage() {
     } catch (err) {
       setStatus("error");
       setStatusMessage(
-        err instanceof Error ? err.message : "Failed to submit application. Please try again."
+        err instanceof Error ? err.message : "Failed to submit application. Please try again.",
       );
     }
   }
@@ -294,7 +300,8 @@ export default function CareersPage() {
             Build Enterprise Systems & AI From Anywhere
           </h1>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Yesp Corporation operates with a 100% remote workforce. Join our high-autonomy engineering, AI, and growth teams building core software for global enterprises.
+            Yesp Corporation operates with a 100% remote workforce. Join our high-autonomy
+            engineering, AI, and growth teams building core software for global enterprises.
           </p>
         </div>
 
@@ -306,7 +313,8 @@ export default function CareersPage() {
             </div>
             <h3 className="font-bold text-foreground">100% Virtual Mode</h3>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Work asynchronously from wherever you are. No mandatory office commutes or regional location barriers.
+              Work asynchronously from wherever you are. No mandatory office commutes or regional
+              location barriers.
             </p>
           </div>
 
@@ -316,7 +324,8 @@ export default function CareersPage() {
             </div>
             <h3 className="font-bold text-foreground">High Autonomy & Ownership</h3>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              We focus on outcomes and engineering standards, not tracked hours or micromgmt. You own features end-to-end.
+              We focus on outcomes and engineering standards, not tracked hours or micromgmt. You
+              own features end-to-end.
             </p>
           </div>
 
@@ -326,7 +335,8 @@ export default function CareersPage() {
             </div>
             <h3 className="font-bold text-foreground">Make Better Happen</h3>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Our core standard: build clean, reliable systems that genuinely make client operations better every single day.
+              Our core standard: build clean, reliable systems that genuinely make client operations
+              better every single day.
             </p>
           </div>
         </div>
@@ -336,7 +346,9 @@ export default function CareersPage() {
           <div className="flex items-center justify-between">
             <div>
               <h2 className="text-2xl font-bold tracking-tight">Open Remote Positions</h2>
-              <p className="text-xs text-muted-foreground mt-1">Select a position to review role requirements and apply.</p>
+              <p className="text-xs text-muted-foreground mt-1">
+                Select a position to review role requirements and apply.
+              </p>
             </div>
 
             <button
@@ -349,7 +361,10 @@ export default function CareersPage() {
 
           <ul className="divide-y divide-border rounded-2xl border border-border bg-card shadow-sm overflow-hidden">
             {roles.map((role) => (
-              <li key={role.title} className="flex flex-col sm:flex-row sm:items-start gap-5 px-6 py-6 hover:bg-accent/20 transition-colors">
+              <li
+                key={role.title}
+                className="flex flex-col sm:flex-row sm:items-start gap-5 px-6 py-6 hover:bg-accent/20 transition-colors"
+              >
                 <div className="flex-1 space-y-3 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-md bg-accent px-2.5 py-1 text-[0.68rem] font-bold uppercase tracking-wider text-accent-foreground">
@@ -363,7 +378,10 @@ export default function CareersPage() {
                   <p className="text-sm text-muted-foreground leading-relaxed">{role.summary}</p>
                   <ul className="space-y-1.5 pt-1">
                     {role.responsibilities.map((resp, idx) => (
-                      <li key={idx} className="flex items-start gap-2 text-xs text-muted-foreground">
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2 text-xs text-muted-foreground"
+                      >
                         <CheckCircle2 className="h-3.5 w-3.5 text-primary shrink-0 mt-0.5" />
                         <span>{resp}</span>
                       </li>
@@ -394,7 +412,12 @@ export default function CareersPage() {
               </div>
               <DialogTitle className="text-2xl font-bold">Application Submitted!</DialogTitle>
               <DialogDescription className="text-sm text-muted-foreground max-w-md mx-auto leading-relaxed">
-                Thank you <span className="font-semibold text-foreground">{submittedCandidate.name}</span>. Your application for <span className="font-semibold text-foreground">{submittedCandidate.role}</span> has been received. Our team will review your profile and contact you at <span className="font-semibold text-foreground">{submittedCandidate.email}</span>.
+                Thank you{" "}
+                <span className="font-semibold text-foreground">{submittedCandidate.name}</span>.
+                Your application for{" "}
+                <span className="font-semibold text-foreground">{submittedCandidate.role}</span> has
+                been received. Our team will review your profile and contact you at{" "}
+                <span className="font-semibold text-foreground">{submittedCandidate.email}</span>.
               </DialogDescription>
               <button
                 onClick={() => {
@@ -423,7 +446,10 @@ export default function CareersPage() {
 
               <form className="mt-4 space-y-4 text-left" onSubmit={handleSubmit}>
                 <div>
-                  <label htmlFor="modal-role" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1">
+                  <label
+                    htmlFor="modal-role"
+                    className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1"
+                  >
                     Position Applied For
                   </label>
                   <select
@@ -444,7 +470,10 @@ export default function CareersPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="modal-name" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1">
+                  <label
+                    htmlFor="modal-name"
+                    className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1"
+                  >
                     Your Name *
                   </label>
                   <input
@@ -459,7 +488,10 @@ export default function CareersPage() {
 
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div>
-                    <label htmlFor="modal-email" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1">
+                    <label
+                      htmlFor="modal-email"
+                      className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1"
+                    >
                       Email Address *
                     </label>
                     <input
@@ -472,7 +504,10 @@ export default function CareersPage() {
                     />
                   </div>
                   <div>
-                    <label htmlFor="modal-phone" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1">
+                    <label
+                      htmlFor="modal-phone"
+                      className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1"
+                    >
                       Phone / WhatsApp
                     </label>
                     <input
@@ -488,7 +523,10 @@ export default function CareersPage() {
                 <ResumeUploadInput file={resume} onFileChange={setResume} />
 
                 <div>
-                  <label htmlFor="modal-message" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1">
+                  <label
+                    htmlFor="modal-message"
+                    className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1"
+                  >
                     Why are you interested in this role? *
                   </label>
                   <textarea
@@ -502,7 +540,9 @@ export default function CareersPage() {
                 </div>
 
                 {statusMessage && (
-                  <p className="text-center text-xs font-semibold text-destructive">{statusMessage}</p>
+                  <p className="text-center text-xs font-semibold text-destructive">
+                    {statusMessage}
+                  </p>
                 )}
 
                 <div className="pt-2">
@@ -511,7 +551,9 @@ export default function CareersPage() {
                     disabled={status === "sending"}
                     className="w-full rounded-full bg-brand px-6 py-3 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 disabled:opacity-50 cursor-pointer"
                   >
-                    {status === "sending" ? "Submitting application..." : "Submit Candidate Application"}
+                    {status === "sending"
+                      ? "Submitting application..."
+                      : "Submit Candidate Application"}
                   </button>
                 </div>
               </form>

@@ -17,37 +17,47 @@ import {
 const pressReleases = [
   {
     slug: "/press/yesp-corp-global-expansion-and-ai-infrastructure",
-    title: "Yesp Corporation Global Team Announces Expansion of Autonomous AI & Enterprise Software Operations",
+    title:
+      "Yesp Corporation Global Team Announces Expansion of Autonomous AI & Enterprise Software Operations",
     date: "August 10, 2026",
-    summary: "Scaling custom core software backbones, practical AI agents, and zero-latency integration pipelines for international enterprise clients from Bengaluru, Coimbatore, and Erode.",
+    summary:
+      "Scaling custom core software backbones, practical AI agents, and zero-latency integration pipelines for international enterprise clients from Bengaluru, Coimbatore, and Erode.",
     tag: "Global Expansion",
   },
   {
     slug: "/press/srinithin-somasundaram-keynote-future-of-ai",
-    title: "Srinithin Somasundaram Outlines the Future of Practical AI and Custom Enterprise Software Architecture",
+    title:
+      "Srinithin Somasundaram Outlines the Future of Practical AI and Custom Enterprise Software Architecture",
     date: "August 10, 2026",
-    summary: "Executive address highlights how enterprise organizations can transition from experimental AI pilots to ROI-driven operational architectures.",
+    summary:
+      "Executive address highlights how enterprise organizations can transition from experimental AI pilots to ROI-driven operational architectures.",
     tag: "Executive Keynote",
   },
   {
     slug: "/press/make-better-happen-initiative",
-    title: "Yesp Corporation Introduces 'Make Better Happen' Operational Standard for Enterprise System Integrations",
+    title:
+      "Yesp Corporation Introduces 'Make Better Happen' Operational Standard for Enterprise System Integrations",
     date: "August 8, 2026",
-    summary: "New corporate engineering standard focuses on eliminating data fragmentation, reducing manual entry, and building software around actual business logic.",
+    summary:
+      "New corporate engineering standard focuses on eliminating data fragmentation, reducing manual entry, and building software around actual business logic.",
     tag: "Corporate Initiative",
   },
   {
     slug: "/press/global-expansion-bengaluru",
-    title: "Yesp Corporation Accelerates Global Growth with Operational Headquarters in Bengaluru Technology Corridor",
+    title:
+      "Yesp Corporation Accelerates Global Growth with Operational Headquarters in Bengaluru Technology Corridor",
     date: "August 5, 2026",
-    summary: "Strategic expansion connects Erode and Coimbatore engineering teams with Bengaluru's technology ecosystem to serve global enterprise clients.",
+    summary:
+      "Strategic expansion connects Erode and Coimbatore engineering teams with Bengaluru's technology ecosystem to serve global enterprise clients.",
     tag: "Global Expansion",
   },
   {
     slug: "/press/ai-automation-launch",
-    title: "Yesp Corporation Unveils Autonomous Enterprise AI & Automation Platform Led by Founder Srinithin Somasundaram",
+    title:
+      "Yesp Corporation Unveils Autonomous Enterprise AI & Automation Platform Led by Founder Srinithin Somasundaram",
     date: "August 1, 2026",
-    summary: "New enterprise technology release combines bespoke software architecture, autonomous AI agents, and cross-system integrations under the 'Make Better Happen.' standard.",
+    summary:
+      "New enterprise technology release combines bespoke software architecture, autonomous AI agents, and cross-system integrations under the 'Make Better Happen.' standard.",
     tag: "Product Release",
   },
 ];
@@ -62,7 +72,8 @@ export default function PressIndexPage() {
         <section className="border-b border-border/60 bg-gradient-to-b from-background via-card to-background py-20 md:py-28">
           <div className="mx-auto max-w-6xl px-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground shadow-sm">
-              <Newspaper className="h-3.5 w-3.5 text-primary" /> Official Press Center & Corporate Newsroom
+              <Newspaper className="h-3.5 w-3.5 text-primary" /> Official Press Center & Corporate
+              Newsroom
             </div>
 
             <div className="mt-8 grid gap-10 md:grid-cols-12 md:items-center">
@@ -74,7 +85,8 @@ export default function PressIndexPage() {
                   Official Corporate Announcements & Media Releases
                 </p>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground">
-                  Access official press statements, product launches, technology roadmaps, and media resources from Yesp Corporation India.
+                  Access official press statements, product launches, technology roadmaps, and media
+                  resources from Yesp Corporation India.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3 text-xs font-semibold text-muted-foreground">
@@ -91,13 +103,15 @@ export default function PressIndexPage() {
                     to="/founder"
                     className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-xs font-semibold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5"
                   >
-                    <User className="h-3.5 w-3.5" /> Founder Profile (Srinithin Somasundaram) <ArrowRight className="h-3.5 w-3.5" />
+                    <User className="h-3.5 w-3.5" /> Founder Profile (Srinithin Somasundaram){" "}
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                   <Link
                     to="/contact"
                     className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-xs font-semibold text-foreground transition-transform hover:-translate-y-0.5 hover:bg-secondary"
                   >
-                    <Mail className="h-3.5 w-3.5 text-primary" /> Media Relations Desk <ArrowRight className="h-3.5 w-3.5" />
+                    <Mail className="h-3.5 w-3.5 text-primary" /> Media Relations Desk{" "}
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
               </div>
@@ -109,7 +123,9 @@ export default function PressIndexPage() {
                   </div>
                   <h3 className="mt-4 text-lg font-bold text-foreground">Yesp Corporation</h3>
                   <p className="text-xs text-primary font-semibold">Make Better Happen.</p>
-                  <p className="mt-2 text-xs text-muted-foreground">Erode – Coimbatore – Bengaluru</p>
+                  <p className="mt-2 text-xs text-muted-foreground">
+                    Erode – Coimbatore – Bengaluru
+                  </p>
                   <div className="mt-4 border-t border-border/60 pt-4 text-[0.72rem] text-muted-foreground">
                     <p className="font-semibold text-foreground">Enterprise Technology & AI</p>
                     <p>Built for Global Clients</p>
@@ -158,9 +174,7 @@ export default function PressIndexPage() {
                   </Link>
                 </h3>
 
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {pr.summary}
-                </p>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{pr.summary}</p>
 
                 <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-border/40 pt-4">
                   <div className="flex items-center gap-2 text-xs font-bold text-foreground">

@@ -21,9 +21,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
           className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
-      {open && (
-        <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>
-      )}
+      {open && <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>}
     </div>
   );
 }
@@ -82,7 +80,8 @@ export default function IndustryDetailPage() {
               </Link>
               <span className="text-muted-foreground/40">·</span>
               <div className="inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/80 px-3 py-1 text-[0.68rem] font-bold text-muted-foreground uppercase tracking-wider">
-                <MapPin className="h-3 w-3 text-primary" /> Erode · Coimbatore · Bengaluru · 100% Remote
+                <MapPin className="h-3 w-3 text-primary" /> Erode · Coimbatore · Bengaluru · 100%
+                Remote
               </div>
             </div>
 
@@ -110,11 +109,18 @@ export default function IndustryDetailPage() {
 
         {/* Challenges */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Common Challenges</p>
-          <h2 className="text-2xl sm:text-3xl font-bold mb-8">Problems We Solve in {industry.name}</h2>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+            Common Challenges
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-8">
+            Problems We Solve in {industry.name}
+          </h2>
           <div className="grid gap-4 sm:grid-cols-2">
             {industry.challenges.map((c) => (
-              <div key={c} className="rounded-2xl border border-border bg-card p-5 shadow-sm flex items-start gap-3">
+              <div
+                key={c}
+                className="rounded-2xl border border-border bg-card p-5 shadow-sm flex items-start gap-3"
+              >
                 <span className="h-1.5 w-1.5 rounded-full bg-primary mt-1.5 shrink-0" />
                 <p className="text-xs sm:text-sm font-medium text-muted-foreground">{c}</p>
               </div>
@@ -125,11 +131,18 @@ export default function IndustryDetailPage() {
         {/* Solutions */}
         <section className="border-y border-border/60 bg-secondary/20 py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">What We Build</p>
-            <h2 className="text-2xl sm:text-3xl font-bold mb-8">Solutions for {industry.subtitle}</h2>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              What We Build
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold mb-8">
+              Solutions for {industry.subtitle}
+            </h2>
             <div className="grid gap-4 sm:grid-cols-2">
               {industry.solutions.map((s) => (
-                <div key={s} className="rounded-2xl border border-border bg-card px-5 py-4 shadow-sm flex items-start gap-3">
+                <div
+                  key={s}
+                  className="rounded-2xl border border-border bg-card px-5 py-4 shadow-sm flex items-start gap-3"
+                >
                   <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                   <p className="text-xs sm:text-sm font-semibold text-foreground">{s}</p>
                 </div>
@@ -140,11 +153,16 @@ export default function IndustryDetailPage() {
 
         {/* Capabilities */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Technical Capabilities</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+            Technical Capabilities
+          </p>
           <h2 className="text-2xl sm:text-3xl font-bold mb-8">How We Deliver</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {industry.capabilities.map((c) => (
-              <div key={c} className="rounded-2xl border border-border bg-card px-4 py-3.5 text-xs font-bold text-foreground shadow-sm flex items-center gap-2.5">
+              <div
+                key={c}
+                className="rounded-2xl border border-border bg-card px-4 py-3.5 text-xs font-bold text-foreground shadow-sm flex items-center gap-2.5"
+              >
                 <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
                 {c}
               </div>
@@ -155,7 +173,9 @@ export default function IndustryDetailPage() {
         {/* Related Services */}
         <section className="border-t border-border/60 bg-secondary/20 py-12 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Related Services</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Related Services
+            </p>
             <h2 className="text-2xl font-bold mb-8">Services We Apply in {industry.subtitle}</h2>
             <div className="flex flex-wrap gap-3">
               {industry.relatedServices.map((slug) => (
@@ -187,9 +207,12 @@ export default function IndustryDetailPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="flex flex-col items-start gap-5 rounded-3xl bg-brand p-8 sm:p-10 text-primary-foreground md:flex-row md:items-center md:justify-between">
               <div className="space-y-2 max-w-xl">
-                <h2 className="text-xl font-extrabold sm:text-2xl">Ready to modernize your {industry.subtitle} operations?</h2>
+                <h2 className="text-xl font-extrabold sm:text-2xl">
+                  Ready to modernize your {industry.subtitle} operations?
+                </h2>
                 <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
-                  Start with a 20–30 minute discovery call with the Yesp Corporation engineering team.
+                  Start with a 20–30 minute discovery call with the Yesp Corporation engineering
+                  team.
                 </p>
               </div>
               <a

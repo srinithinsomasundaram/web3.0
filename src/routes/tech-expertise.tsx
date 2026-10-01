@@ -200,17 +200,10 @@ const BENCHMARKS = [
 export default function TechExpertisePage() {
   const [selectedFilter, setSelectedFilter] = useState<string>("All");
 
-  const categories = [
-    "All",
-    "Backend",
-    "AI & ML",
-    "Cloud & Infra",
-    "Frontend",
-    "Data & Sync",
-  ];
+  const categories = ["All", "Backend", "AI & ML", "Cloud & Infra", "Frontend", "Data & Sync"];
 
   const filteredPillars = TECH_PILLARS.filter(
-    (p) => selectedFilter === "All" || p.category === selectedFilter
+    (p) => selectedFilter === "All" || p.category === selectedFilter,
   );
 
   return (
@@ -230,13 +223,16 @@ export default function TechExpertisePage() {
             </h1>
 
             <p className="mt-4 text-sm text-muted-foreground leading-relaxed md:text-base max-w-2xl">
-              Yesp Corporation builds high-concurrency backends, autonomous AI agent platforms, zero-latency ERP integration bridges, and ultra-fast web platforms for scaling global enterprises.
+              Yesp Corporation builds high-concurrency backends, autonomous AI agent platforms,
+              zero-latency ERP integration bridges, and ultra-fast web platforms for scaling global
+              enterprises.
             </p>
 
             {/* Location Lineage Pill */}
             <div className="mt-6 flex flex-wrap items-center gap-4 text-xs font-medium text-muted-foreground border-t border-border/60 pt-4">
               <span className="flex items-center gap-1.5 text-foreground font-semibold">
-                <Globe className="h-3.5 w-3.5 text-primary" /> Regional Lineage: Erode · Coimbatore · Bengaluru
+                <Globe className="h-3.5 w-3.5 text-primary" /> Regional Lineage: Erode · Coimbatore
+                · Bengaluru
               </span>
               <span>·</span>
               <span className="text-primary font-semibold">100% Remote Global Operations</span>
@@ -285,7 +281,8 @@ export default function TechExpertisePage() {
                 Core Architectural Pillars
               </h2>
               <p className="text-sm text-muted-foreground max-w-xl">
-                Explore our full spectrum of technology capabilities, frameworks, and deployment standards.
+                Explore our full spectrum of technology capabilities, frameworks, and deployment
+                standards.
               </p>
             </div>
 
@@ -396,7 +393,9 @@ export default function TechExpertisePage() {
                 How We Engineer Technology
               </h2>
               <p className="text-sm text-muted-foreground">
-                Every line of code deployed by Yesp Corporation adheres to strict engineering principles rooted in Erode grit, Coimbatore industrial precision, and Bengaluru scale.
+                Every line of code deployed by Yesp Corporation adheres to strict engineering
+                principles rooted in Erode grit, Coimbatore industrial precision, and Bengaluru
+                scale.
               </p>
             </div>
 
@@ -407,7 +406,8 @@ export default function TechExpertisePage() {
                 </div>
                 <h3 className="text-lg font-bold text-foreground">Zero Technical Debt</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  We write clean, strictly typed codebases with high test coverage, strict linting rules, and clear documentation.
+                  We write clean, strictly typed codebases with high test coverage, strict linting
+                  rules, and clear documentation.
                 </p>
               </div>
 
@@ -417,7 +417,8 @@ export default function TechExpertisePage() {
                 </div>
                 <h3 className="text-lg font-bold text-foreground">Sub-Latency SLAs</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  Database queries are indexed, payloads are gzipped, assets are edge-cached, and network roundtrips are minimized.
+                  Database queries are indexed, payloads are gzipped, assets are edge-cached, and
+                  network roundtrips are minimized.
                 </p>
               </div>
 
@@ -427,7 +428,8 @@ export default function TechExpertisePage() {
                 </div>
                 <h3 className="text-lg font-bold text-foreground">Deterministic AI Safety</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  Autonomous AI agents operate within defined schema parameters, verified JSON outputs, and automated validation fallbacks.
+                  Autonomous AI agents operate within defined schema parameters, verified JSON
+                  outputs, and automated validation fallbacks.
                 </p>
               </div>
             </div>
@@ -445,7 +447,8 @@ export default function TechExpertisePage() {
                 Need to architect a high-scale tech backbone or AI platform?
               </h3>
               <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
-                Connect directly with Srinithin Somasundaram and the Yesp Corporation engineering team for a technical architecture review.
+                Connect directly with Srinithin Somasundaram and the Yesp Corporation engineering
+                team for a technical architecture review.
               </p>
             </div>
 

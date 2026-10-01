@@ -45,7 +45,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "single sign-on SSO platform, OIDC SSO provider, OAuth2 SSO, enterprise SSO solution, SSO authentication platform India, custom SSO development, auth0 alternative SSO, identity provider SSO, federated identity SSO",
       canonical: "https://yespstudio.com/yesp-accounts/single-sign-on",
       h1: "Single Sign-On (SSO) for Modern Applications",
-      subheading: "One identity. Every app. Zero repeated logins. Yesp Accounts SSO connects all your applications to a single authentication layer.",
+      subheading:
+        "One identity. Every app. Zero repeated logins. Yesp Accounts SSO connects all your applications to a single authentication layer.",
     },
     overview:
       "Yesp Accounts delivers enterprise SSO built on open standards — OIDC (OpenID Connect) and OAuth 2.0. Users authenticate once and gain seamless access to every connected application without repeated login prompts.",
@@ -92,7 +93,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "multi-factor authentication MFA platform, TOTP MFA, email OTP authentication, SMS OTP login, MFA for SaaS applications, two-factor authentication 2FA, enterprise MFA solution, auth0 alternative MFA, MFA authentication India",
       canonical: "https://yespstudio.com/yesp-accounts/multi-factor-authentication",
       h1: "Multi-Factor Authentication for Every Login",
-      subheading: "TOTP. Email OTP. Passkeys. Yesp Accounts MFA adds a second identity verification layer to every login — for every user, every application.",
+      subheading:
+        "TOTP. Email OTP. Passkeys. Yesp Accounts MFA adds a second identity verification layer to every login — for every user, every application.",
     },
     overview:
       "Yesp Accounts provides multiple MFA methods out of the box — TOTP authenticator apps (Google Authenticator, Authy), email one-time passwords, SMS OTP, and hardware-backed passkeys. Users can enrol and manage their own MFA factors from the self-service account console.",
@@ -135,7 +137,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "passkey authentication, WebAuthn passkeys, FIDO2 authentication, passwordless login platform, biometric authentication, hardware security key login, passkey developer platform, auth0 passkeys alternative, passkey SSO",
       canonical: "https://yespstudio.com/yesp-accounts/passkeys",
       h1: "Passkey Authentication — Passwordless Login with WebAuthn",
-      subheading: "No passwords. No phishing. Touch ID, Face ID, or security keys — Yesp Accounts passkeys deliver hardware-backed authentication for every application.",
+      subheading:
+        "No passwords. No phishing. Touch ID, Face ID, or security keys — Yesp Accounts passkeys deliver hardware-backed authentication for every application.",
     },
     overview:
       "Yesp Accounts passkeys use the WebAuthn (W3C Web Authentication) and FIDO2 standards to deliver cryptographic, hardware-backed authentication. Private keys never leave the device — making passkeys immune to phishing, credential stuffing and server-side database breaches.",
@@ -178,7 +181,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "multi-tenant authentication, organization management auth, B2B SaaS authentication, tenant isolation authentication, organization SSO, role-based access control SaaS, B2B auth platform, multi-tenant user management, auth0 organizations alternative",
       canonical: "https://yespstudio.com/yesp-accounts/organization-management",
       h1: "Multi-Tenant Organization Management for B2B Applications",
-      subheading: "Separate namespaces. Per-org SSO. Role-based access. Yesp Accounts organisations give your B2B SaaS the multi-tenant auth layer it needs from day one.",
+      subheading:
+        "Separate namespaces. Per-org SSO. Role-based access. Yesp Accounts organisations give your B2B SaaS the multi-tenant auth layer it needs from day one.",
     },
     overview:
       "Yesp Accounts organisations give every B2B SaaS application a complete multi-tenant identity layer. Each organisation is an isolated namespace with its own users, roles, applications, and SSO configuration — allowing your customers to bring their own identity provider or use Yesp Accounts auth.",
@@ -221,7 +225,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "OAuth2 authentication API, OIDC API provider, authentication API for developers, JWT authentication API, token introspection endpoint, JWKS endpoint, OAuth2 authorization server, auth API India, custom authentication API, developer authentication platform",
       canonical: "https://yespstudio.com/yesp-accounts/oauth-api",
       h1: "OAuth2 & OIDC Authentication API for Developers",
-      subheading: "Standard-compliant. Developer-first. Yesp Accounts exposes the full OAuth2 and OIDC API surface — so any application, language or framework can authenticate.",
+      subheading:
+        "Standard-compliant. Developer-first. Yesp Accounts exposes the full OAuth2 and OIDC API surface — so any application, language or framework can authenticate.",
     },
     overview:
       "Yesp Accounts acts as a fully compliant OAuth2 authorization server and OIDC identity provider — exposing all standard endpoints developers expect. Any application that can speak OAuth2 can integrate with Yesp Accounts without custom code.",
@@ -266,7 +271,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "session management authentication, active session control, remote session revocation, user session visibility, device session tracking, session security platform, auth session management, force logout authentication, session federation SSO",
       canonical: "https://yespstudio.com/yesp-accounts/session-management",
       h1: "Session Management & Active Session Control",
-      subheading: "See every device. Revoke any session. Yesp Accounts gives users and administrators full visibility and control over every active authentication session.",
+      subheading:
+        "See every device. Revoke any session. Yesp Accounts gives users and administrators full visibility and control over every active authentication session.",
     },
     overview:
       "Yesp Accounts provides a complete session management layer — users can see every active device and session from their self-service console, and administrators have full visibility into organisation-wide session activity with the ability to force-revoke any session.",
@@ -309,7 +315,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "smart login authentication, adaptive authentication, risk-based authentication, intelligent login flow, contextual authentication, device trust authentication, low-friction login, adaptive MFA, smart auth platform",
       canonical: "https://yespstudio.com/yesp-accounts/smart-login",
       h1: "Smart Login — Adaptive Authentication for Every User",
-      subheading: "Trusted device? Instant access. New device or unusual context? Step up to MFA. Yesp Accounts Smart Login matches security to risk, automatically.",
+      subheading:
+        "Trusted device? Instant access. New device or unusual context? Step up to MFA. Yesp Accounts Smart Login matches security to risk, automatically.",
     },
     overview:
       "Yesp Accounts Smart Login uses contextual signals — device fingerprint, login history, IP reputation, and session patterns — to determine the appropriate authentication challenge for each login attempt. Low-risk logins flow through instantly; high-risk logins trigger step-up verification.",
@@ -346,14 +353,16 @@ export const accountsFeatures: AccountsFeature[] = [
     category: "geo",
     badge: "India",
     seo: {
-      pageTitle: "Authentication Platform for India — Auth0 Alternative | Yesp Accounts | Yesp Corporation",
+      pageTitle:
+        "Authentication Platform for India — Auth0 Alternative | Yesp Accounts | Yesp Corporation",
       description:
         "Yesp Accounts is an Indian authentication platform — SSO, MFA, passkeys, multi-tenant organisations, OAuth2 API. Built in India, priced for Indian SaaS, compliant with Indian data regulations.",
       keywords:
         "authentication platform India, auth0 alternative India, SSO platform India, MFA platform India, identity management India, OAuth2 provider India, Indian SaaS authentication, DPDP compliant authentication India, user authentication platform India, login system India, identity provider India",
       canonical: "https://yespstudio.com/yesp-accounts/india",
       h1: "Authentication Platform Built for Indian Businesses and SaaS Companies",
-      subheading: "SSO. MFA. Passkeys. Multi-tenant orgs. Yesp Accounts is the Auth0 alternative built in India — priced for Indian SaaS, architected for Indian data compliance.",
+      subheading:
+        "SSO. MFA. Passkeys. Multi-tenant orgs. Yesp Accounts is the Auth0 alternative built in India — priced for Indian SaaS, architected for Indian data compliance.",
     },
     overview:
       "Yesp Accounts is an enterprise authentication platform built by Yesp Corporation — based in Erode, Coimbatore, and Bengaluru. Indian SaaS companies and enterprises can use Yesp Accounts to add production-grade authentication to their applications without dependency on expensive US-based auth vendors.",
@@ -404,7 +413,8 @@ export const accountsFeatures: AccountsFeature[] = [
         "authentication platform USA, auth0 alternative United States, self-hosted authentication platform, enterprise SSO USA, OAuth2 provider USA, OIDC platform USA, multi-tenant authentication SaaS, authentication API United States, user identity platform USA, login platform US companies",
       canonical: "https://yespstudio.com/yesp-accounts/usa",
       h1: "Enterprise Authentication Platform for US Businesses",
-      subheading: "SSO. MFA. Passkeys. OAuth2. Yesp Accounts gives US companies enterprise-grade authentication — self-hostable, open standards compliant, at 40–60% of comparable platform costs.",
+      subheading:
+        "SSO. MFA. Passkeys. OAuth2. Yesp Accounts gives US companies enterprise-grade authentication — self-hostable, open standards compliant, at 40–60% of comparable platform costs.",
     },
     overview:
       "US businesses spending $20,000–$100,000+ per year on Auth0 or Okta for authentication infrastructure can deploy Yesp Accounts — a fully self-hostable, OIDC-compliant authentication platform — at a significant cost reduction without sacrificing enterprise features.",
@@ -440,14 +450,16 @@ export const accountsFeatures: AccountsFeature[] = [
     category: "geo",
     badge: "United Kingdom",
     seo: {
-      pageTitle: "Authentication Platform for UK Businesses — GDPR Ready | Yesp Accounts | Yesp Corporation",
+      pageTitle:
+        "Authentication Platform for UK Businesses — GDPR Ready | Yesp Accounts | Yesp Corporation",
       description:
         "Yesp Accounts is a GDPR-ready, self-hostable authentication platform for UK businesses — SSO, MFA, passkeys, OAuth2 API, and multi-tenant organisations. UK data residency. Full ICO compliance support.",
       keywords:
         "authentication platform UK, auth0 alternative UK, GDPR compliant authentication, self-hosted authentication UK, UK data residency authentication, enterprise SSO UK, OIDC provider UK, ICO compliant authentication, identity platform United Kingdom, user authentication UK businesses",
       canonical: "https://yespstudio.com/yesp-accounts/uk",
       h1: "GDPR-Ready Authentication Platform for UK Businesses",
-      subheading: "UK data residency. GDPR architecture. SSO, MFA, passkeys, OAuth2. Yesp Accounts gives UK businesses enterprise authentication with full ICO compliance control.",
+      subheading:
+        "UK data residency. GDPR architecture. SSO, MFA, passkeys, OAuth2. Yesp Accounts gives UK businesses enterprise authentication with full ICO compliance control.",
     },
     overview:
       "UK businesses operating under GDPR and the UK Data Protection Act 2018 need authentication infrastructure that keeps user data within UK jurisdiction. Yesp Accounts is self-hostable — deployable on UK AWS, Azure, or GCP regions — giving UK companies full data residency and GDPR compliance without dependency on US auth vendors.",
@@ -483,14 +495,16 @@ export const accountsFeatures: AccountsFeature[] = [
     category: "geo",
     badge: "Australia",
     seo: {
-      pageTitle: "Authentication Platform for Australian Businesses | Yesp Accounts | Yesp Corporation",
+      pageTitle:
+        "Authentication Platform for Australian Businesses | Yesp Accounts | Yesp Corporation",
       description:
         "Yesp Accounts is a self-hostable authentication platform for Australian businesses — SSO, MFA, passkeys, OAuth2, organisations. Australian data residency. Privacy Act 1988 compliant architecture.",
       keywords:
         "authentication platform Australia, auth0 alternative Australia, Australian Privacy Act authentication, self-hosted authentication Australia, Australian data residency auth, enterprise SSO Australia, OAuth2 provider Australia, user identity platform Australia, login platform Australian companies",
       canonical: "https://yespstudio.com/yesp-accounts/australia",
       h1: "Authentication Platform for Australian Businesses — Privacy Act Ready",
-      subheading: "Australian data residency. Privacy Act 1988 aware. SSO, MFA, passkeys. Yesp Accounts gives Australian businesses enterprise authentication without US data transfer.",
+      subheading:
+        "Australian data residency. Privacy Act 1988 aware. SSO, MFA, passkeys. Yesp Accounts gives Australian businesses enterprise authentication without US data transfer.",
     },
     overview:
       "Australian businesses subject to the Privacy Act 1988 and Australian Privacy Principles (APPs) can deploy Yesp Accounts within Australian AWS (Sydney), Azure (Australia East), or any Australian cloud infrastructure — keeping user authentication data in Australian jurisdiction.",
@@ -522,14 +536,16 @@ export const accountsFeatures: AccountsFeature[] = [
     category: "geo",
     badge: "Singapore",
     seo: {
-      pageTitle: "Authentication Platform for Singapore Businesses — PDPA Ready | Yesp Accounts | Yesp Corporation",
+      pageTitle:
+        "Authentication Platform for Singapore Businesses — PDPA Ready | Yesp Accounts | Yesp Corporation",
       description:
         "Yesp Accounts is a PDPA-ready, self-hostable authentication platform for Singapore businesses — SSO, MFA, passkeys, OAuth2. Singapore data residency. MAS fintech awareness.",
       keywords:
         "authentication platform Singapore, auth0 alternative Singapore, PDPA compliant authentication Singapore, self-hosted authentication Singapore, Singapore data residency authentication, enterprise SSO Singapore, MAS authentication Singapore, identity platform Singapore, OAuth2 provider Singapore",
       canonical: "https://yespstudio.com/yesp-accounts/singapore",
       h1: "PDPA-Ready Authentication Platform for Singapore Businesses",
-      subheading: "Singapore data residency. PDPA compliance. MAS fintech awareness. SSO, MFA, passkeys — enterprise authentication for Singapore enterprises and startups.",
+      subheading:
+        "Singapore data residency. PDPA compliance. MAS fintech awareness. SSO, MFA, passkeys — enterprise authentication for Singapore enterprises and startups.",
     },
     overview:
       "Singapore businesses subject to the Personal Data Protection Act (PDPA) and MAS Technology Risk Management Guidelines can deploy Yesp Accounts within Singapore AWS or GCP infrastructure — delivering enterprise authentication with full data localisation.",
@@ -561,14 +577,16 @@ export const accountsFeatures: AccountsFeature[] = [
     category: "geo",
     badge: "UAE",
     seo: {
-      pageTitle: "Authentication Platform for Dubai & UAE Businesses | Yesp Accounts | Yesp Corporation",
+      pageTitle:
+        "Authentication Platform for Dubai & UAE Businesses | Yesp Accounts | Yesp Corporation",
       description:
         "Yesp Accounts is an enterprise authentication platform for Dubai and UAE businesses — SSO, MFA, passkeys, OAuth2, multi-tenant organisations. UAE data residency. Arabic-ready.",
       keywords:
         "authentication platform Dubai UAE, auth0 alternative UAE, enterprise SSO Dubai, identity platform Dubai, self-hosted authentication UAE, UAE data residency authentication, OAuth2 provider UAE, MFA platform Dubai, user authentication Dubai, fintech authentication UAE",
       canonical: "https://yespstudio.com/yesp-accounts/dubai",
       h1: "Enterprise Authentication Platform for Dubai and UAE Businesses",
-      subheading: "UAE data residency. Arabic-ready. SSO, MFA, passkeys, OAuth2 — enterprise authentication for Dubai and UAE enterprises.",
+      subheading:
+        "UAE data residency. Arabic-ready. SSO, MFA, passkeys, OAuth2 — enterprise authentication for Dubai and UAE enterprises.",
     },
     overview:
       "UAE businesses can deploy Yesp Accounts within UAE-based cloud infrastructure — AWS Middle East (UAE), Azure UAE North — keeping user authentication data within UAE jurisdiction and meeting PDPL (Personal Data Protection Law) obligations.",

@@ -36,7 +36,11 @@ const industries = [
     subtitle: "Tech & SaaS",
     description:
       "Custom core software backbones, multi-tenant databases, API mesh integrations, and high-velocity cloud architecture built for scaling technology companies.",
-    highlights: ["Custom Multi-Tenant Backbones", "Zero-Latency API Mesh", "High-Velocity Telemetry"],
+    highlights: [
+      "Custom Multi-Tenant Backbones",
+      "Zero-Latency API Mesh",
+      "High-Velocity Telemetry",
+    ],
   },
   {
     icon: HeartPulse,
@@ -44,7 +48,11 @@ const industries = [
     subtitle: "Medical & HealthTech",
     description:
       "HIPAA-compliant document intelligence, automated patient workflow pipelines, and real-time EMR/EHR database synchronization built for hospitals and health systems.",
-    highlights: ["Patient Workflow Automation", "EMR / EHR Sync Engine", "Medical Document Intelligence"],
+    highlights: [
+      "Patient Workflow Automation",
+      "EMR / EHR Sync Engine",
+      "Medical Document Intelligence",
+    ],
   },
   {
     icon: Factory,
@@ -57,11 +65,26 @@ const industries = [
 ];
 
 const problems = [
-  { q: "Too much manual work?", a: "We automate repetitive workflows with deterministic AI pipelines." },
-  { q: "Systems don't communicate?", a: "We integrate ERP, CRM, and internal databases with zero latency." },
-  { q: "Data silos & information overload?", a: "We build unified real-time executive dashboard backbones." },
-  { q: "Customer operations overloaded?", a: "We deploy autonomous AI agents that run 24/7 client operations." },
-  { q: "Legacy systems slowing you down?", a: "We modernize and extend core business infrastructure." },
+  {
+    q: "Too much manual work?",
+    a: "We automate repetitive workflows with deterministic AI pipelines.",
+  },
+  {
+    q: "Systems don't communicate?",
+    a: "We integrate ERP, CRM, and internal databases with zero latency.",
+  },
+  {
+    q: "Data silos & information overload?",
+    a: "We build unified real-time executive dashboard backbones.",
+  },
+  {
+    q: "Customer operations overloaded?",
+    a: "We deploy autonomous AI agents that run 24/7 client operations.",
+  },
+  {
+    q: "Legacy systems slowing you down?",
+    a: "We modernize and extend core business infrastructure.",
+  },
 ];
 
 const steps = [
@@ -142,7 +165,8 @@ export default function Index() {
 
               {/* Subhead */}
               <p className="max-w-2xl text-xs sm:text-base md:text-lg leading-relaxed text-slate-300">
-                Custom software backbones, applied AI agents, and intelligent workflow automation built for global scaling enterprises in Tech, Medical, and Manufacturing.
+                Custom software backbones, applied AI agents, and intelligent workflow automation
+                built for global scaling enterprises in Tech, Medical, and Manufacturing.
               </p>
 
               {/* Action CTA Buttons */}
@@ -187,7 +211,8 @@ export default function Index() {
                 SAP Consulting & Integration for Growing Businesses
               </h2>
               <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-                Procurement, finance, sales and SAP BTP integration services for businesses that need SAP to move faster, connect cleaner and remove manual work.
+                Procurement, finance, sales and SAP BTP integration services for businesses that
+                need SAP to move faster, connect cleaner and remove manual work.
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
                 <Link
@@ -212,12 +237,30 @@ export default function Index() {
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2">
-              {[
-                ["SAP Procurement", "Optimize sourcing, purchasing, vendor processes and procure-to-pay.", "/sap-procurement-consulting/"],
-                ["SAP Finance", "Improve accounting, reporting, reconciliations and financial processes.", "/sap-finance-consulting/"],
-                ["SAP Sales", "Streamline quotations, orders, deliveries and billing visibility.", "/sap-sales-consulting/"],
-                ["SAP BTP Integration", "Connect SAP with CRMs, portals, apps, APIs and third-party systems.", "/sap-btp-consulting/"],
-              ].map(([title, text, url]) => (
+              {(
+                [
+                  [
+                    "SAP Procurement",
+                    "Optimize sourcing, purchasing, vendor processes and procure-to-pay.",
+                    "/sap-procurement-consulting-india",
+                  ],
+                  [
+                    "SAP Finance",
+                    "Improve accounting, reporting, reconciliations and financial processes.",
+                    "/sap-finance-consulting-india",
+                  ],
+                  [
+                    "SAP Sales",
+                    "Streamline quotations, orders, deliveries and billing visibility.",
+                    "/sap-sales-consulting-india",
+                  ],
+                  [
+                    "SAP Integration",
+                    "Connect SAP with CRMs, portals, apps, APIs and third-party systems.",
+                    "/sap-integration-services-india",
+                  ],
+                ] as const
+              ).map(([title, text, url]) => (
                 <Link
                   key={title}
                   to={url}
@@ -232,9 +275,12 @@ export default function Index() {
         </section>
 
         {/* Section: Yesp One Platform Showcase */}
-        <section id="yesp-one" className="relative overflow-hidden border-b border-border/60 bg-gradient-to-b from-card/80 via-secondary/30 to-background py-12 sm:py-20 px-4 sm:px-6">
+        <section
+          id="yesp-one"
+          className="relative overflow-hidden border-b border-border/60 bg-gradient-to-b from-card/80 via-secondary/30 to-background py-12 sm:py-20 px-4 sm:px-6"
+        >
           <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl opacity-70" />
-          
+
           <div className="mx-auto max-w-6xl">
             <div className="rounded-3xl border border-primary/30 bg-gradient-to-b from-card/95 to-secondary/40 p-6 sm:p-10 md:p-14 shadow-elevated backdrop-blur-md">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 sm:gap-12">
@@ -245,7 +291,11 @@ export default function Index() {
                   </div>
 
                   <div className="pt-1">
-                    <img src={yespOneLogo} alt="Yesp One Logo" className="h-12 sm:h-16 w-auto object-contain drop-shadow-md" />
+                    <img
+                      src={yespOneLogo}
+                      alt="Yesp One Logo"
+                      className="h-12 sm:h-16 w-auto object-contain drop-shadow-md"
+                    />
                   </div>
 
                   <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-foreground">
@@ -254,7 +304,9 @@ export default function Index() {
                   </h2>
 
                   <p className="text-xs sm:text-base leading-relaxed text-muted-foreground">
-                    Yesp One brings sales, inventory, purchasing, finance, and AI workflows together into a single custom-engineered platform. No bloat, no unused subscriptions — built specifically for how your business runs.
+                    Yesp One brings sales, inventory, purchasing, finance, and AI workflows together
+                    into a single custom-engineered platform. No bloat, no unused subscriptions —
+                    built specifically for how your business runs.
                   </p>
 
                   <div className="flex flex-wrap items-center gap-3 pt-3">
@@ -284,7 +336,9 @@ export default function Index() {
                       <Boxes className="h-4 w-4" />
                       <span>Custom Built MVP</span>
                     </div>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">Start with what you need today (e.g. Stock Control), expand when ready.</p>
+                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
+                      Start with what you need today (e.g. Stock Control), expand when ready.
+                    </p>
                   </div>
 
                   <div className="rounded-2xl border border-border/70 bg-card/90 p-4.5 shadow-sm transition-all hover:border-primary/40">
@@ -292,7 +346,9 @@ export default function Index() {
                       <Bot className="h-4 w-4" />
                       <span>AI & Automation Integrated</span>
                     </div>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">Automated approvals, alert triggers, and document intelligence built in.</p>
+                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
+                      Automated approvals, alert triggers, and document intelligence built in.
+                    </p>
                   </div>
 
                   <div className="rounded-2xl border border-border/70 bg-card/90 p-4.5 shadow-sm transition-all hover:border-primary/40">
@@ -300,7 +356,9 @@ export default function Index() {
                       <ShieldCheck className="h-4 w-4" />
                       <span>100% Managed by Yesp</span>
                     </div>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">Dedicated engineering team for build, maintenance, and ongoing updates.</p>
+                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
+                      Dedicated engineering team for build, maintenance, and ongoing updates.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -317,7 +375,10 @@ export default function Index() {
               </p>
               <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">What We Do</h2>
             </div>
-            <Link to="/services" className="text-xs font-bold text-primary hover:underline flex items-center gap-1">
+            <Link
+              to="/services"
+              className="text-xs font-bold text-primary hover:underline flex items-center gap-1"
+            >
               All Services <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
@@ -326,8 +387,7 @@ export default function Index() {
             {coreServices.map((d) => (
               <Link
                 key={d.name}
-                to="/services/$slug"
-                params={{ slug: d.slug }}
+                to={`/services/${d.slug}`}
                 className="group rounded-3xl border border-border bg-card p-5 sm:p-7 shadow-card transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-elevated flex flex-col justify-between"
               >
                 <div>
@@ -352,9 +412,12 @@ export default function Index() {
               <p className="text-[0.68rem] sm:text-xs font-bold uppercase tracking-widest text-primary">
                 Focused Industry Expertise
               </p>
-              <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">Industries We Work With</h2>
+              <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">
+                Industries We Work With
+              </h2>
               <p className="mt-2 text-xs sm:text-sm text-muted-foreground max-w-xl">
-                We specialize exclusively in three core sectors where custom software precision and automated AI execution deliver immediate operational impact.
+                We specialize exclusively in three core sectors where custom software precision and
+                automated AI execution deliver immediate operational impact.
               </p>
             </div>
 
@@ -376,8 +439,12 @@ export default function Index() {
                         </span>
                       </div>
                       <div>
-                        <h3 className="text-base sm:text-lg font-bold text-foreground">{ind.title}</h3>
-                        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{ind.description}</p>
+                        <h3 className="text-base sm:text-lg font-bold text-foreground">
+                          {ind.title}
+                        </h3>
+                        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                          {ind.description}
+                        </p>
                       </div>
                     </div>
 
@@ -397,7 +464,10 @@ export default function Index() {
         </section>
 
         {/* Section: Selected Client Work */}
-        <section id="work" className="relative overflow-hidden border-y border-border/60 bg-gradient-to-b from-card/90 via-secondary/40 to-card/90">
+        <section
+          id="work"
+          className="relative overflow-hidden border-y border-border/60 bg-gradient-to-b from-card/90 via-secondary/40 to-card/90"
+        >
           <div className="pointer-events-none absolute -right-24 top-1/4 h-72 w-72 sm:h-96 sm:w-96 rounded-full bg-brand/15 blur-3xl opacity-70" />
           <div className="pointer-events-none absolute -left-24 bottom-1/4 h-72 w-72 sm:h-96 sm:w-96 rounded-full bg-primary/10 blur-3xl opacity-60" />
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:24px_24px] opacity-10" />
@@ -412,7 +482,10 @@ export default function Index() {
                   Selected Client Work
                 </h2>
               </div>
-              <Link to="/case-studies" className="text-xs font-bold text-primary hover:underline flex items-center gap-1">
+              <Link
+                to="/case-studies"
+                className="text-xs font-bold text-primary hover:underline flex items-center gap-1"
+              >
                 View all case studies <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
@@ -423,8 +496,7 @@ export default function Index() {
                 .map((c) => (
                   <Link
                     key={c.slug}
-                    to="/case-studies"
-                    hash={c.slug}
+                    to={`/case-studies#${c.slug}`}
                     className="group relative rounded-3xl border border-border/80 bg-card/90 p-5 sm:p-7 shadow-card backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-elevated flex flex-col justify-between"
                   >
                     <div>
@@ -459,7 +531,9 @@ export default function Index() {
             <p className="text-[0.68rem] sm:text-xs font-semibold uppercase tracking-wider opacity-60">
               Operational Challenges
             </p>
-            <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">Enterprise Problems We Solve</h2>
+            <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">
+              Enterprise Problems We Solve
+            </h2>
 
             <div className="mt-8 sm:mt-10 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 sm:grid-cols-2">
               {problems.map((p) => (
@@ -521,7 +595,9 @@ export default function Index() {
                         <span className="h-2 w-2 rounded-full bg-primary animate-ping" />
                       )}
                     </div>
-                    <h3 className={`text-base sm:text-lg font-bold transition-colors ${isActive ? "text-primary" : "text-foreground"}`}>
+                    <h3
+                      className={`text-base sm:text-lg font-bold transition-colors ${isActive ? "text-primary" : "text-foreground"}`}
+                    >
                       {s.t}
                     </h3>
                     <p className="text-xs leading-relaxed text-muted-foreground">{s.d}</p>
@@ -529,7 +605,9 @@ export default function Index() {
 
                   <div className="mt-3.5 pt-2.5 border-t border-border/40 flex items-center justify-between text-[0.65rem] font-semibold text-muted-foreground">
                     <span>Phase {s.n}</span>
-                    <ChevronRight className={`h-3.5 w-3.5 transition-transform ${isActive ? "text-primary translate-x-1" : "opacity-40"}`} />
+                    <ChevronRight
+                      className={`h-3.5 w-3.5 transition-transform ${isActive ? "text-primary translate-x-1" : "opacity-40"}`}
+                    />
                   </div>
                 </li>
               );
@@ -543,7 +621,9 @@ export default function Index() {
             <p className="text-[0.68rem] sm:text-xs font-semibold uppercase tracking-wider text-muted-foreground">
               Engineering Advantage
             </p>
-            <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">Why Choose Yesp Corporation</h2>
+            <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">
+              Why Choose Yesp Corporation
+            </h2>
 
             <ul className="mt-8 sm:mt-10 grid gap-3 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {reasons.map((r) => (
@@ -560,9 +640,12 @@ export default function Index() {
             {/* Discovery CTA Banner */}
             <div className="mt-10 sm:mt-14 flex flex-col items-start justify-between gap-5 rounded-3xl bg-brand p-6 sm:p-10 text-primary-foreground md:flex-row md:items-center">
               <div className="max-w-xl space-y-1.5">
-                <h3 className="text-xl font-extrabold sm:text-3xl">Let's identify your software opportunity.</h3>
+                <h3 className="text-xl font-extrabold sm:text-3xl">
+                  Let's identify your software opportunity.
+                </h3>
                 <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
-                  A 20–30 minute discovery conversation with Srinithin Somasundaram and the Yesp Corporation engineering team.
+                  A 20–30 minute discovery conversation with Srinithin Somasundaram and the Yesp
+                  Corporation engineering team.
                 </p>
               </div>
               <a

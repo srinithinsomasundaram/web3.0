@@ -21,9 +21,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
           className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
-      {open && (
-        <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>
-      )}
+      {open && <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>}
     </div>
   );
 }
@@ -36,17 +34,18 @@ export default function ServiceDetailPage() {
     return <Navigate to="/" replace />;
   }
 
-  const faqSchema = service.faq.length > 0
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: service.faq.map((item) => ({
-          "@type": "Question",
-          name: item.q,
-          acceptedAnswer: { "@type": "Answer", text: item.a },
-        })),
-      }
-    : null;
+  const faqSchema =
+    service.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: service.faq.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: { "@type": "Answer", text: item.a },
+          })),
+        }
+      : null;
 
   useSEO({
     title: service.seo.pageTitle,
@@ -104,7 +103,8 @@ export default function ServiceDetailPage() {
               </Link>
               <span className="text-muted-foreground/40">·</span>
               <div className="inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/80 px-3 py-1 text-[0.68rem] font-bold text-muted-foreground uppercase tracking-wider">
-                <MapPin className="h-3 w-3 text-primary" /> Erode · Coimbatore · Bengaluru · 100% Remote
+                <MapPin className="h-3 w-3 text-primary" /> Erode · Coimbatore · Bengaluru · 100%
+                Remote
               </div>
             </div>
 
@@ -142,7 +142,10 @@ export default function ServiceDetailPage() {
           </h2>
           <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
             {service.outcomes.map((outcome) => (
-              <article key={outcome} className="rounded-3xl border border-border bg-card p-6 shadow-card space-y-3">
+              <article
+                key={outcome}
+                className="rounded-3xl border border-border bg-card p-6 shadow-card space-y-3"
+              >
                 <span className="block h-1.5 w-10 rounded-full bg-primary" />
                 <p className="text-xs sm:text-sm font-bold leading-relaxed text-foreground flex items-start gap-2">
                   <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
@@ -162,7 +165,8 @@ export default function ServiceDetailPage() {
               </p>
               <h2 className="mt-2 text-2xl sm:text-3xl md:text-4xl font-bold">What We Build</h2>
               <p className="mt-3 text-xs sm:text-sm leading-relaxed text-muted-foreground">
-                We keep the scope practical: clear workflows, measurable outcomes, zero-latency integrations, and systems your team can actually operate.
+                We keep the scope practical: clear workflows, measurable outcomes, zero-latency
+                integrations, and systems your team can actually operate.
               </p>
             </div>
             <ul className="grid gap-3 sm:grid-cols-2">
@@ -187,7 +191,10 @@ export default function ServiceDetailPage() {
           <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">How It Works</h2>
           <ol className="mt-8 grid gap-4 sm:gap-6 md:grid-cols-4">
             {service.process.map((step, index) => (
-              <li key={step} className="rounded-2xl border border-border bg-card p-5 shadow-card space-y-2">
+              <li
+                key={step}
+                className="rounded-2xl border border-border bg-card p-5 shadow-card space-y-2"
+              >
                 <span className="font-display text-xs font-extrabold text-primary bg-accent px-2.5 py-0.5 rounded-full">
                   {String(index + 1).padStart(2, "0")}
                 </span>
@@ -222,15 +229,18 @@ export default function ServiceDetailPage() {
                 Related Services
               </p>
               <div className="flex flex-wrap gap-3">
-                {relatedServices.map((s) => s && (
-                  <Link
-                    key={s.slug}
-                    to={`/services/${s.slug}`}
-                    className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
-                  >
-                    {s.title.split(" — ")[0]}
-                  </Link>
-                ))}
+                {relatedServices.map(
+                  (s) =>
+                    s && (
+                      <Link
+                        key={s.slug}
+                        to={`/services/${s.slug}`}
+                        className="rounded-full border border-border bg-card px-4 py-2 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary transition-colors shadow-sm"
+                      >
+                        {s.title.split(" — ")[0]}
+                      </Link>
+                    ),
+                )}
               </div>
             </div>
           </section>
@@ -241,9 +251,12 @@ export default function ServiceDetailPage() {
           <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
             <div className="flex flex-col items-start gap-5 rounded-3xl bg-brand p-6 sm:p-10 text-primary-foreground md:flex-row md:items-center md:justify-between">
               <div className="space-y-1.5 max-w-xl">
-                <h2 className="text-xl font-extrabold sm:text-2xl">Need this inside your business?</h2>
+                <h2 className="text-xl font-extrabold sm:text-2xl">
+                  Need this inside your business?
+                </h2>
                 <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
-                  Start with a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp Corporation engineering team.
+                  Start with a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp
+                  Corporation engineering team.
                 </p>
               </div>
               <a

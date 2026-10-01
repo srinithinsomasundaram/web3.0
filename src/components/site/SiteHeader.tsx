@@ -12,8 +12,7 @@ export function SiteHeader() {
   const profileRef = useRef<HTMLDivElement>(null);
   const { pathname } = useLocation();
 
-  const isSapActive =
-    pathname.startsWith("/sap-") || pathname.includes("/industries/sap-");
+  const isSapActive = pathname.startsWith("/sap-") || pathname.includes("/industries/sap-");
 
   // Close dropdown on outside click
   useEffect(() => {
@@ -31,7 +30,11 @@ export function SiteHeader() {
       <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         {/* Brand Logo */}
         <Link to="/" className="flex min-w-0 items-center gap-3">
-          <img src={logo} alt="Yesp Corporation logo" className="h-9 w-9 object-contain sm:h-10 sm:w-10" />
+          <img
+            src={logo}
+            alt="Yesp Corporation logo"
+            className="h-9 w-9 object-contain sm:h-10 sm:w-10"
+          />
           <span className="flex min-w-0 flex-col leading-none">
             <span className="font-display text-lg font-extrabold tracking-normal text-foreground sm:text-xl">
               Yesp
@@ -51,9 +54,15 @@ export function SiteHeader() {
             className="inline-flex items-center transition-transform hover:scale-105 active:scale-95"
             title="Yesp One Platform"
           >
-            <img src={yespOneLogo} alt="Yesp One Logo" className="h-8 sm:h-9 w-auto object-contain drop-shadow-sm" />
+            <img
+              src={yespOneLogo}
+              alt="Yesp One Logo"
+              className="h-8 sm:h-9 w-auto object-contain drop-shadow-sm"
+            />
           </a>
-          <a href="/#solutions" className="transition-colors hover:text-foreground">Solutions</a>
+          <a href="/#solutions" className="transition-colors hover:text-foreground">
+            Solutions
+          </a>
           <Link
             to="/sap-consulting-india/"
             className={`transition-colors hover:text-foreground ${
@@ -62,7 +71,9 @@ export function SiteHeader() {
           >
             SAP
           </Link>
-          <a href="/#process" className="transition-colors hover:text-foreground">Process</a>
+          <a href="/#process" className="transition-colors hover:text-foreground">
+            Process
+          </a>
           <NavLink
             to="/about"
             className={({ isActive }) =>
@@ -187,7 +198,11 @@ export function SiteHeader() {
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-between border-b border-border/40 pb-3 text-primary font-bold hover:opacity-80"
             >
-              <img src={yespOneLogo} alt="Yesp One Platform" className="h-7 w-auto object-contain" />
+              <img
+                src={yespOneLogo}
+                alt="Yesp One Platform"
+                className="h-7 w-auto object-contain"
+              />
               <ArrowRight className="h-4 w-4 opacity-50" />
             </a>
             <a
@@ -272,7 +287,6 @@ export function SiteHeader() {
               <span>Contact Us</span>
               <ArrowRight className="h-4 w-4 opacity-50" />
             </Link>
-
           </nav>
         </div>
       )}

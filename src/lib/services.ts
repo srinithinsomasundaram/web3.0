@@ -236,7 +236,8 @@ export const services: Service[] = [
       "Integrate with existing tools and scale after validation",
     ],
     seo: {
-      pageTitle: "Enterprise Software Development Company — Custom Business Software | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software Development Company — Custom Business Software | Yesp Corporation",
       description:
         "Yesp Corporation is an enterprise software development company based in India (Erode, Coimbatore, Bengaluru) building custom ERP, SaaS platforms, business applications and integrations for global enterprises.",
       keywords:
@@ -270,7 +271,12 @@ export const services: Service[] = [
         a: "Yes. Yesp Corporation is an enterprise software development company rooted in Erode, built in Coimbatore and operating from Bengaluru, India. We serve enterprise clients globally with 100% remote delivery.",
       },
     ],
-    related: ["digital", "system-integration", "custom-saas-development", "legacy-system-modernization"],
+    related: [
+      "digital",
+      "system-integration",
+      "custom-saas-development",
+      "legacy-system-modernization",
+    ],
   },
 
   {
@@ -573,7 +579,12 @@ export const services: Service[] = [
         a: "Yes. Yesp Corporation is a digital transformation company based in Erode, Coimbatore and Bengaluru in India. We help enterprise businesses across India and globally modernize their operations with custom software, AI and automation.",
       },
     ],
-    related: ["enterprise-software-development", "legacy-system-modernization", "business-process-automation", "ai-automation"],
+    related: [
+      "enterprise-software-development",
+      "legacy-system-modernization",
+      "business-process-automation",
+      "ai-automation",
+    ],
   },
 
   {
@@ -756,7 +767,13 @@ export const services: Service[] = [
         a: "Yes. Yesp Corporation is an AI agent development company based in Coimbatore and Bengaluru, India. We build custom AI agents for enterprise businesses across India and globally.",
       },
     ],
-    related: ["ai-labs", "ai-development", "ai-automation", "ai-voice-agents", "document-intelligence"],
+    related: [
+      "ai-labs",
+      "ai-development",
+      "ai-automation",
+      "ai-voice-agents",
+      "document-intelligence",
+    ],
   },
 
   // ─── Generative AI ────────────────────────────────────────────────────────
@@ -1000,7 +1017,12 @@ export const services: Service[] = [
         a: "Yes. Manufacturing ERP development is one of our core use cases — covering production planning, inventory control, purchase order management, supplier management, shop floor tracking and quality control modules.",
       },
     ],
-    related: ["enterprise-software-development", "system-integration", "business-process-automation", "legacy-system-modernization"],
+    related: [
+      "enterprise-software-development",
+      "system-integration",
+      "business-process-automation",
+      "legacy-system-modernization",
+    ],
   },
 
   // ─── Sales Automation ─────────────────────────────────────────────────────
@@ -1065,7 +1087,13 @@ export const services: Service[] = [
         a: "Yes. Yesp has delivered lead generation and sales automation systems as documented in our case studies — covering automated lead capture, AI qualification, CRM routing and follow-up automation.",
       },
     ],
-    related: ["ai-agents", "ai-voice-agents", "crm-development", "ai-automation", "business-process-automation"],
+    related: [
+      "ai-agents",
+      "ai-voice-agents",
+      "crm-development",
+      "ai-automation",
+      "business-process-automation",
+    ],
   },
 
   // ─── CRM Development ─────────────────────────────────────────────────────
@@ -1126,7 +1154,12 @@ export const services: Service[] = [
         a: "Yes. We build AI into custom CRM systems — lead scoring, next-action recommendations, automated email drafting, call transcript summarization and anomaly detection in pipeline health. AI CRM features are implemented where they create measurable sales impact.",
       },
     ],
-    related: ["sales-automation", "enterprise-software-development", "ai-agents", "system-integration"],
+    related: [
+      "sales-automation",
+      "enterprise-software-development",
+      "ai-agents",
+      "system-integration",
+    ],
   },
 ];
 
@@ -1135,9 +1168,9 @@ export function getService(slug: string): Service | undefined {
 }
 
 export const coreServices = services.filter((s) =>
-  ["digital", "ai-labs", "growth"].includes(s.slug)
+  ["digital", "ai-labs", "growth"].includes(s.slug),
 );
 
-export const seoServices = services.filter((s) =>
-  !["digital", "ai-labs", "growth"].includes(s.slug)
+export const seoServices = services.filter(
+  (s) => !["digital", "ai-labs", "growth"].includes(s.slug),
 );

@@ -9,7 +9,8 @@ import { useState } from "react";
 const problems = [
   {
     problem: "Too much manual work in your business?",
-    solution: "We automate repeatable workflows with AI pipelines — eliminating manual data entry, routing and follow-up.",
+    solution:
+      "We automate repeatable workflows with AI pipelines — eliminating manual data entry, routing and follow-up.",
     services: [
       { label: "AI Automation", to: "/services/ai-automation" },
       { label: "Business Process Automation", to: "/services/business-process-automation" },
@@ -18,7 +19,8 @@ const problems = [
   },
   {
     problem: "Struggling to follow up on every sales lead?",
-    solution: "We build AI lead qualification and sales automation systems that respond to every lead instantly and route qualified prospects to your sales team.",
+    solution:
+      "We build AI lead qualification and sales automation systems that respond to every lead instantly and route qualified prospects to your sales team.",
     services: [
       { label: "Sales & Lead Automation", to: "/services/sales-automation" },
       { label: "AI Voice Agents", to: "/services/ai-voice-agents" },
@@ -27,7 +29,8 @@ const problems = [
   },
   {
     problem: "Systems that don't talk to each other?",
-    solution: "We integrate ERP, CRM, databases and business tools with zero-latency connections so information flows in real time across your operations.",
+    solution:
+      "We integrate ERP, CRM, databases and business tools with zero-latency connections so information flows in real time across your operations.",
     services: [
       { label: "System Integration", to: "/services/system-integration" },
       { label: "ERP Development", to: "/services/erp-development" },
@@ -36,7 +39,8 @@ const problems = [
   },
   {
     problem: "Drowning in documents that require manual processing?",
-    solution: "We build document intelligence systems that read, classify and extract data from invoices, contracts and records automatically.",
+    solution:
+      "We build document intelligence systems that read, classify and extract data from invoices, contracts and records automatically.",
     services: [
       { label: "Document Intelligence", to: "/services/document-intelligence" },
       { label: "AI Agents", to: "/services/ai-agents" },
@@ -45,7 +49,8 @@ const problems = [
   },
   {
     problem: "Call centre costs growing faster than revenue?",
-    solution: "We deploy AI voice agents that handle inbound calls, qualify leads and book appointments — 24/7, without call centre headcount.",
+    solution:
+      "We deploy AI voice agents that handle inbound calls, qualify leads and book appointments — 24/7, without call centre headcount.",
     services: [
       { label: "AI Voice Agents", to: "/services/ai-voice-agents" },
       { label: "Sales Automation", to: "/services/sales-automation" },
@@ -54,7 +59,8 @@ const problems = [
   },
   {
     problem: "Locked into aging legacy software you can't replace easily?",
-    solution: "We modernize legacy systems in phases — keeping operations running while replacing the technology underneath.",
+    solution:
+      "We modernize legacy systems in phases — keeping operations running while replacing the technology underneath.",
     services: [
       { label: "Legacy System Modernization", to: "/services/legacy-system-modernization" },
       { label: "Digital Transformation", to: "/services/digital-transformation" },
@@ -63,7 +69,8 @@ const problems = [
   },
   {
     problem: "Need AI in your product but don't know where to start?",
-    solution: "We integrate generative AI, LLMs and AI agents into existing products and platforms — with reliability engineering built in.",
+    solution:
+      "We integrate generative AI, LLMs and AI agents into existing products and platforms — with reliability engineering built in.",
     services: [
       { label: "Generative AI", to: "/services/generative-ai" },
       { label: "AI Development", to: "/services/ai-development" },
@@ -72,7 +79,8 @@ const problems = [
   },
   {
     problem: "SaaS subscription costs spiralling out of control?",
-    solution: "We build custom software and SaaS platforms that replace multiple subscriptions with a single owned system — built for your business.",
+    solution:
+      "We build custom software and SaaS platforms that replace multiple subscriptions with a single owned system — built for your business.",
     services: [
       { label: "Custom SaaS Development", to: "/services/custom-saas-development" },
       { label: "Enterprise Software", to: "/services/enterprise-software-development" },
@@ -81,7 +89,8 @@ const problems = [
   },
   {
     problem: "No real-time visibility across your business operations?",
-    solution: "We build operational dashboards, ERP integrations and data systems that give management real-time visibility across every department.",
+    solution:
+      "We build operational dashboards, ERP integrations and data systems that give management real-time visibility across every department.",
     services: [
       { label: "ERP Development", to: "/services/erp-development" },
       { label: "System Integration", to: "/services/system-integration" },
@@ -90,10 +99,9 @@ const problems = [
   },
   {
     problem: "Business not discoverable on Google or AI search engines?",
-    solution: "We build the SEO and GEO infrastructure — content architecture, structured data and entity signals — that makes businesses visible in traditional and AI-driven search.",
-    services: [
-      { label: "SEO & GEO Growth", to: "/services/growth" },
-    ],
+    solution:
+      "We build the SEO and GEO infrastructure — content architecture, structured data and entity signals — that makes businesses visible in traditional and AI-driven search.",
+    services: [{ label: "SEO & GEO Growth", to: "/services/growth" }],
   },
 ];
 
@@ -130,7 +138,9 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         className="flex w-full items-center justify-between gap-4 py-4 text-left text-sm font-bold text-foreground hover:text-primary transition-colors"
       >
         <span>{q}</span>
-        <ChevronDown className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
+        <ChevronDown
+          className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+        />
       </button>
       {open && <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>}
     </div>
@@ -182,7 +192,8 @@ export default function SolutionsPage() {
         "@context": "https://schema.org",
         "@type": "ItemList",
         name: "Business Solutions by Yesp Corporation",
-        description: "Enterprise software, AI and automation solutions for common business problems",
+        description:
+          "Enterprise software, AI and automation solutions for common business problems",
         itemListElement: problems.map((p, i) => ({
           "@type": "ListItem",
           position: i + 1,
@@ -206,7 +217,8 @@ export default function SolutionsPage() {
               What Problem Are You Trying to Solve?
             </h1>
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Yesp Corporation builds enterprise software, AI systems and automation that fix the real operational problems businesses face — not generic technology deployments.
+              Yesp Corporation builds enterprise software, AI systems and automation that fix the
+              real operational problems businesses face — not generic technology deployments.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -229,7 +241,9 @@ export default function SolutionsPage() {
 
         {/* Problem → Solution Grid */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-20">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Common Business Problems</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+            Common Business Problems
+          </p>
           <h2 className="text-2xl sm:text-3xl font-bold mb-10">Problems We Solve</h2>
           <div className="grid gap-5 sm:grid-cols-2">
             {problems.map((p) => (
@@ -260,7 +274,9 @@ export default function SolutionsPage() {
         {/* Keyword cloud for crawlers + real users */}
         <section className="border-t border-border/60 bg-secondary/20 py-10 sm:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-4">What Businesses Search For</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-4">
+              What Businesses Search For
+            </p>
             <div className="flex flex-wrap gap-2">
               {solutionKeywords.map((kw) => (
                 <span
@@ -276,11 +292,16 @@ export default function SolutionsPage() {
 
         {/* Service landscape quick nav */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-20">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">All Capabilities</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+            All Capabilities
+          </p>
           <h2 className="text-2xl sm:text-3xl font-bold mb-8">What Yesp Builds</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { label: "Enterprise Software Development", to: "/services/enterprise-software-development" },
+              {
+                label: "Enterprise Software Development",
+                to: "/services/enterprise-software-development",
+              },
               { label: "AI Development", to: "/services/ai-development" },
               { label: "AI Automation", to: "/services/ai-automation" },
               { label: "AI Agents", to: "/services/ai-agents" },
@@ -312,7 +333,9 @@ export default function SolutionsPage() {
         {/* Industry links */}
         <section className="border-t border-border/60 bg-secondary/20 py-10 sm:py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-4">By Industry</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-4">
+              By Industry
+            </p>
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "Technology & SaaS", to: "/industries/technology" },
@@ -352,7 +375,8 @@ export default function SolutionsPage() {
               <div className="space-y-2 max-w-xl">
                 <h2 className="text-2xl font-extrabold sm:text-3xl">Ready to solve it?</h2>
                 <p className="text-sm opacity-90 leading-relaxed">
-                  Book a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp Corporation team. We'll identify the right approach for your specific problem.
+                  Book a 20–30 minute discovery call with Srinithin Somasundaram and the Yesp
+                  Corporation team. We'll identify the right approach for your specific problem.
                 </p>
               </div>
               <a

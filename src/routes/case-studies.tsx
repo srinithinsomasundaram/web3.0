@@ -1,4 +1,3 @@
-
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { caseStudies } from "@/lib/case-studies";
@@ -23,11 +22,13 @@ export default function CaseStudiesPage() {
             </div>
 
             <h1 className="mt-6 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-              Complex Workflows, Turned Into <span className="text-gradient-brand">Working Systems.</span>
+              Complex Workflows, Turned Into{" "}
+              <span className="text-gradient-brand">Working Systems.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              A deep look into how Yesp Corporation architects enterprise software, deploys practical AI agents, and eliminates operational friction.
+              A deep look into how Yesp Corporation architects enterprise software, deploys
+              practical AI agents, and eliminates operational friction.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-2">
@@ -87,7 +88,9 @@ export default function CaseStudiesPage() {
               <div className="space-y-8">
                 <div className="rounded-3xl border border-border/60 bg-card/60 p-6 sm:p-8 space-y-3">
                   <h3 className="text-base font-bold text-foreground">Client Challenge</h3>
-                  <p className="text-xs sm:text-sm leading-relaxed text-muted-foreground">{c.challenge}</p>
+                  <p className="text-xs sm:text-sm leading-relaxed text-muted-foreground">
+                    {c.challenge}
+                  </p>
                 </div>
 
                 <div className="rounded-3xl border border-border/60 bg-card/60 p-6 sm:p-8 space-y-3">
@@ -122,9 +125,12 @@ export default function CaseStudiesPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="flex flex-col items-start justify-between gap-6 rounded-3xl bg-brand p-8 sm:p-12 text-primary-foreground md:flex-row md:items-center">
               <div className="max-w-xl space-y-2">
-                <h3 className="text-2xl font-extrabold sm:text-3xl">Want to see similar results for your business?</h3>
+                <h3 className="text-2xl font-extrabold sm:text-3xl">
+                  Want to see similar results for your business?
+                </h3>
                 <p className="text-xs sm:text-sm opacity-90 leading-relaxed">
-                  Book a discovery call with Yesp Corporation to evaluate your software architecture and automation opportunities.
+                  Book a discovery call with Yesp Corporation to evaluate your software architecture
+                  and automation opportunities.
                 </p>
               </div>
               <a

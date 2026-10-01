@@ -82,9 +82,7 @@ export default function App() {
               pathSet.add(alias.replace(/\/$/, ""));
             });
           }
-          return Array.from(pathSet).map((p) => (
-            <Route key={p} path={p} element={<SapPage />} />
-          ));
+          return Array.from(pathSet).map((p) => <Route key={p} path={p} element={<SapPage />} />);
         })}
         <Route path="/sap-consulting" element={<SapPage />} />
         <Route path="/sap-consulting/" element={<SapPage />} />
@@ -116,17 +114,41 @@ export default function App() {
         <Route path="/press/ai-automation-launch" element={<PressAiAutomationPage />} />
         <Route path="/press/global-expansion-bengaluru" element={<PressGlobalExpansionPage />} />
         <Route path="/press/make-better-happen-initiative" element={<PressMakeBetterPage />} />
-        <Route path="/press/srinithin-somasundaram-keynote-future-of-ai" element={<PressKeynotePage />} />
-        <Route path="/press/yesp-corp-global-expansion-and-ai-infrastructure" element={<PressAiInfraPage />} />
+        <Route
+          path="/press/srinithin-somasundaram-keynote-future-of-ai"
+          element={<PressKeynotePage />}
+        />
+        <Route
+          path="/press/yesp-corp-global-expansion-and-ai-infrastructure"
+          element={<PressAiInfraPage />}
+        />
 
         {/* Executive Articles */}
         <Route path="/articles" element={<ArticlesIndexPage />} />
-        <Route path="/articles/building-custom-enterprise-software-vs-saas" element={<ArticleSaasPage />} />
-        <Route path="/articles/eliminating-data-silos-with-zero-latency-integrations" element={<ArticleIntegrationsPage />} />
-        <Route path="/articles/eroded-coimbatore-bengaluru-tech-lineage" element={<ArticleLineagePage />} />
-        <Route path="/articles/practical-ai-agents-in-enterprise-workflows" element={<ArticleAiAgentsPage />} />
-        <Route path="/articles/the-make-better-happen-engineering-framework" element={<ArticleFrameworkPage />} />
-        <Route path="/articles/yesp-corp-global-engineering-and-ai-delivery" element={<ArticleAiDeliveryPage />} />
+        <Route
+          path="/articles/building-custom-enterprise-software-vs-saas"
+          element={<ArticleSaasPage />}
+        />
+        <Route
+          path="/articles/eliminating-data-silos-with-zero-latency-integrations"
+          element={<ArticleIntegrationsPage />}
+        />
+        <Route
+          path="/articles/eroded-coimbatore-bengaluru-tech-lineage"
+          element={<ArticleLineagePage />}
+        />
+        <Route
+          path="/articles/practical-ai-agents-in-enterprise-workflows"
+          element={<ArticleAiAgentsPage />}
+        />
+        <Route
+          path="/articles/the-make-better-happen-engineering-framework"
+          element={<ArticleFrameworkPage />}
+        />
+        <Route
+          path="/articles/yesp-corp-global-engineering-and-ai-delivery"
+          element={<ArticleAiDeliveryPage />}
+        />
 
         {/* Search & Utility Pages */}
         <Route path="/search" element={<SearchPage />} />

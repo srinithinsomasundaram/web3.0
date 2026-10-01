@@ -45,11 +45,13 @@ export default function Article3() {
           </div>
 
           <h1 className="text-3xl font-extrabold tracking-tight md:text-5xl leading-tight">
-            The Engineering Lineage: How Erode Grit, Coimbatore Precision, and Bengaluru Tech Scale Global Software
+            The Engineering Lineage: How Erode Grit, Coimbatore Precision, and Bengaluru Tech Scale
+            Global Software
           </h1>
 
           <p className="text-lg leading-relaxed text-muted-foreground font-medium">
-            Building world-class enterprise software requires a blend of ground-level operational values, industrial manufacturing discipline, and global technology scale.
+            Building world-class enterprise software requires a blend of ground-level operational
+            values, industrial manufacturing discipline, and global technology scale.
           </p>
 
           <div className="flex items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-sm">
@@ -58,7 +60,8 @@ export default function Article3() {
             </div>
             <div>
               <div className="flex items-center gap-1 text-xs font-bold text-foreground">
-                Srinithin Somasundaram <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
+                Srinithin Somasundaram{" "}
+                <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
               </div>
               <p className="text-xs text-muted-foreground">Founder & CEO, Yesp Corporation</p>
             </div>
@@ -87,36 +90,57 @@ export default function Article3() {
 
         <article className="prose prose-neutral dark:prose-invert max-w-none py-10 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p className="text-base text-foreground font-semibold">
-            Every technology organization is shaped by its origins. At <strong>Yesp Corporation</strong>, our core engineering philosophy is defined by three distinct locations in South India: <strong>Erode, Coimbatore, and Bengaluru</strong>.
+            Every technology organization is shaped by its origins. At{" "}
+            <strong>Yesp Corporation</strong>, our core engineering philosophy is defined by three
+            distinct locations in South India: <strong>Erode, Coimbatore, and Bengaluru</strong>.
           </p>
 
           <div className="grid gap-6 md:grid-cols-3 my-8">
             <div className="rounded-2xl border border-border bg-card p-6 shadow-sm space-y-2">
-              <div className="text-xs font-bold uppercase tracking-wider text-primary">01. Rooted in Erode</div>
+              <div className="text-xs font-bold uppercase tracking-wider text-primary">
+                01. Rooted in Erode
+              </div>
               <h4 className="font-bold text-foreground text-sm">Ground-Level Values</h4>
-              <p className="text-xs text-muted-foreground">Endurance, operational accountability, and building authentic value without fluff.</p>
+              <p className="text-xs text-muted-foreground">
+                Endurance, operational accountability, and building authentic value without fluff.
+              </p>
             </div>
             <div className="rounded-2xl border border-border bg-card p-6 shadow-sm space-y-2">
-              <div className="text-xs font-bold uppercase tracking-wider text-primary">02. Built in Coimbatore</div>
+              <div className="text-xs font-bold uppercase tracking-wider text-primary">
+                02. Built in Coimbatore
+              </div>
               <h4 className="font-bold text-foreground text-sm">Industrial Precision</h4>
-              <p className="text-xs text-muted-foreground">Manufacturing discipline, high tolerances, and building systems engineered to last.</p>
+              <p className="text-xs text-muted-foreground">
+                Manufacturing discipline, high tolerances, and building systems engineered to last.
+              </p>
             </div>
             <div className="rounded-2xl border border-border bg-card p-6 shadow-sm space-y-2">
-              <div className="text-xs font-bold uppercase tracking-wider text-primary">03. Operating in Bengaluru</div>
+              <div className="text-xs font-bold uppercase tracking-wider text-primary">
+                03. Operating in Bengaluru
+              </div>
               <h4 className="font-bold text-foreground text-sm">Global Tech Scale</h4>
-              <p className="text-xs text-muted-foreground">Modern distributed architecture, cloud infrastructure, and international client delivery.</p>
+              <p className="text-xs text-muted-foreground">
+                Modern distributed architecture, cloud infrastructure, and international client
+                delivery.
+              </p>
             </div>
           </div>
 
           <p>
-            "This combination ensures we never lose touch with practical business reality while delivering state-of-the-art software systems," writes <strong>Srinithin Somasundaram</strong>.
+            "This combination ensures we never lose touch with practical business reality while
+            delivering state-of-the-art software systems," writes{" "}
+            <strong>Srinithin Somasundaram</strong>.
           </p>
         </article>
 
         <section className="border-t border-border/60 pt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-bold text-foreground uppercase tracking-wider">Learn More About Yesp Corporation</p>
-            <p className="text-xs text-muted-foreground mt-1">Read Srinithin Somasundaram's full Founder Biography.</p>
+            <p className="text-xs font-bold text-foreground uppercase tracking-wider">
+              Learn More About Yesp Corporation
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              Read Srinithin Somasundaram's full Founder Biography.
+            </p>
           </div>
           <Link
             to="/founder"

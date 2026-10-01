@@ -48,7 +48,8 @@ export default function FounderPage() {
                   Founder & Chief Executive Officer — Yesp Corporation
                 </p>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-                  Building enterprise software, artificial intelligence systems, and intelligent automation that power real operational transformations for global businesses.
+                  Building enterprise software, artificial intelligence systems, and intelligent
+                  automation that power real operational transformations for global businesses.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3 text-xs font-semibold text-muted-foreground">
@@ -71,7 +72,8 @@ export default function FounderPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full bg-[#0A66C2] px-5 py-2.5 text-xs font-semibold text-white shadow-elevated transition-transform hover:-translate-y-0.5"
                   >
-                    <Linkedin className="h-4 w-4" /> LinkedIn Profile <ExternalLink className="h-3 w-3 opacity-80" />
+                    <Linkedin className="h-4 w-4" /> LinkedIn Profile{" "}
+                    <ExternalLink className="h-3 w-3 opacity-80" />
                   </a>
                   <a
                     href="https://www.instagram.com/srinithin.somasundaram/"
@@ -79,7 +81,8 @@ export default function FounderPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#F77737] px-5 py-2.5 text-xs font-semibold text-white shadow-elevated transition-transform hover:-translate-y-0.5"
                   >
-                    <Instagram className="h-4 w-4" /> Instagram Profile <ExternalLink className="h-3 w-3 opacity-80" />
+                    <Instagram className="h-4 w-4" /> Instagram Profile{" "}
+                    <ExternalLink className="h-3 w-3 opacity-80" />
                   </a>
                 </div>
               </div>
@@ -100,12 +103,13 @@ export default function FounderPage() {
 
                   <div className="mt-5 space-y-1">
                     <div className="inline-flex items-center gap-1 text-xs font-bold text-primary">
-                      <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" /> Verified Founder & CEO
+                      <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />{" "}
+                      Verified Founder & CEO
                     </div>
                     <h3 className="text-xl font-bold text-foreground">Srinithin Somasundaram</h3>
                     <p className="text-xs text-muted-foreground">Founder & CEO, Yesp Corporation</p>
                   </div>
-                  
+
                   <div className="mt-4 flex justify-center items-center gap-3 border-t border-border/60 pt-4">
                     <a
                       href="https://www.linkedin.com/in/srinithinsomasundaram/"
@@ -148,7 +152,9 @@ export default function FounderPage() {
                 "Technology should simplify operations, not complicate them."
               </h2>
               <p className="text-sm leading-relaxed text-muted-foreground">
-                Under the leadership of Srinithin Somasundaram, Yesp Corporation was built on a foundational standard: technology must solve concrete operational challenges, connect fragmented workflows, and deliver measurable business velocity.
+                Under the leadership of Srinithin Somasundaram, Yesp Corporation was built on a
+                foundational standard: technology must solve concrete operational challenges,
+                connect fragmented workflows, and deliver measurable business velocity.
               </p>
 
               <div className="rounded-2xl border border-border bg-card p-6 shadow-card space-y-3">
@@ -156,7 +162,8 @@ export default function FounderPage() {
                   <Award className="h-4 w-4 text-primary" /> The Standard of Better
                 </h4>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  "Make Better Happen. is not just a marketing tagline — it is the engineering standard behind every system, AI model, and workflow engine we architect."
+                  "Make Better Happen. is not just a marketing tagline — it is the engineering
+                  standard behind every system, AI model, and workflow engine we architect."
                 </p>
                 <p className="text-xs font-bold text-primary">— Srinithin Somasundaram</p>
               </div>
@@ -164,11 +171,13 @@ export default function FounderPage() {
 
             <div className="md:col-span-7 space-y-8">
               <article className="rounded-3xl border border-border bg-card p-8 shadow-card space-y-6">
-                <h3 className="text-xl font-bold text-foreground">
-                  About Srinithin Somasundaram
-                </h3>
+                <h3 className="text-xl font-bold text-foreground">About Srinithin Somasundaram</h3>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Srinithin Somasundaram is an enterprise technology strategist, software architect, and founder who advocates for practical, high-impact business systems. Recognizing that enterprise growth is frequently bottlenecked by disconnected software, legacy manual entry, and fragmented tools, he established Yesp Corporation to engineer custom enterprise platforms, intelligent AI agents, and automated data pipelines.
+                  Srinithin Somasundaram is an enterprise technology strategist, software architect,
+                  and founder who advocates for practical, high-impact business systems. Recognizing
+                  that enterprise growth is frequently bottlenecked by disconnected software, legacy
+                  manual entry, and fragmented tools, he established Yesp Corporation to engineer
+                  custom enterprise platforms, intelligent AI agents, and automated data pipelines.
                 </p>
 
                 <div className="grid gap-4 sm:grid-cols-2 pt-2">
@@ -191,7 +200,9 @@ export default function FounderPage() {
                 </div>
 
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Whether building custom ERP extensions, AI decision support systems, or automated revenue operations, Srinithin ensures every project combines deep domain understanding with world-class engineering execution.
+                  Whether building custom ERP extensions, AI decision support systems, or automated
+                  revenue operations, Srinithin ensures every project combines deep domain
+                  understanding with world-class engineering execution.
                 </p>
               </article>
             </div>
@@ -210,7 +221,8 @@ export default function FounderPage() {
                   Public Relations & Executive Announcements
                 </h2>
                 <p className="mt-2 text-sm text-muted-foreground max-w-2xl">
-                  Media inquiries, speaking engagements, executive quotes, and press kit resources regarding Srinithin Somasundaram and Yesp Corporation.
+                  Media inquiries, speaking engagements, executive quotes, and press kit resources
+                  regarding Srinithin Somasundaram and Yesp Corporation.
                 </p>
               </div>
 
@@ -229,7 +241,8 @@ export default function FounderPage() {
                 </div>
                 <h3 className="text-base font-bold text-foreground">Executive Press Releases</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  Official corporate announcements regarding enterprise AI deployments, product launches, and strategic technology developments.
+                  Official corporate announcements regarding enterprise AI deployments, product
+                  launches, and strategic technology developments.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/srinithinsomasundaram/"
@@ -247,7 +260,8 @@ export default function FounderPage() {
                 </div>
                 <h3 className="text-base font-bold text-foreground">Thought Leadership</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  Keynotes, technical commentary, and articles by Srinithin Somasundaram on AI automation, system integrations, and modern enterprise software.
+                  Keynotes, technical commentary, and articles by Srinithin Somasundaram on AI
+                  automation, system integrations, and modern enterprise software.
                 </p>
                 <a
                   href="https://www.instagram.com/srinithin.somasundaram/"
@@ -265,7 +279,8 @@ export default function FounderPage() {
                 </div>
                 <h3 className="text-base font-bold text-foreground">Media & Press Enquiries</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  For interview requests, podcast appearances, or media statements with Srinithin Somasundaram, please contact our PR desk.
+                  For interview requests, podcast appearances, or media statements with Srinithin
+                  Somasundaram, please contact our PR desk.
                 </p>
                 <Link
                   to="/contact"
@@ -289,7 +304,8 @@ export default function FounderPage() {
                 Rooted in Erode · Built in Coimbatore · Operating in Bengaluru
               </h2>
               <p className="mt-3 text-sm text-muted-foreground">
-                Srinithin Somasundaram's journey reflects a unique combination of regional grit, engineering discipline, and global operational ambition.
+                Srinithin Somasundaram's journey reflects a unique combination of regional grit,
+                engineering discipline, and global operational ambition.
               </p>
             </div>
 
@@ -300,7 +316,9 @@ export default function FounderPage() {
                 </div>
                 <h3 className="text-lg font-bold text-foreground">Rooted in Erode</h3>
                 <p className="text-xs leading-relaxed text-muted-foreground">
-                  Ground-level values, resilience, and a deep appreciation for authentic business operations. The foundation of discipline and endurance that defines Srinithin's approach.
+                  Ground-level values, resilience, and a deep appreciation for authentic business
+                  operations. The foundation of discipline and endurance that defines Srinithin's
+                  approach.
                 </p>
               </div>
 
@@ -310,7 +328,8 @@ export default function FounderPage() {
                 </div>
                 <h3 className="text-lg font-bold text-foreground">Built in Coimbatore</h3>
                 <p className="text-xs leading-relaxed text-muted-foreground">
-                  The engineering forge. Influenced by Coimbatore's industrial heritage of manufacturing precision, craft, and building resilient systems engineered to last.
+                  The engineering forge. Influenced by Coimbatore's industrial heritage of
+                  manufacturing precision, craft, and building resilient systems engineered to last.
                 </p>
               </div>
 
@@ -320,7 +339,8 @@ export default function FounderPage() {
                 </div>
                 <h3 className="text-lg font-bold text-foreground">Operating in Bengaluru</h3>
                 <p className="text-xs leading-relaxed text-muted-foreground">
-                  The global technology capital. Headquartered in Bengaluru to partner with scaling enterprises worldwide and build technology for global markets.
+                  The global technology capital. Headquartered in Bengaluru to partner with scaling
+                  enterprises worldwide and build technology for global markets.
                 </p>
               </div>
             </div>
@@ -334,7 +354,8 @@ export default function FounderPage() {
               Core Leadership Convictions
             </h2>
             <p className="mt-3 text-sm text-muted-foreground">
-              Principles guiding Srinithin Somasundaram and the engineering teams at Yesp Corporation.
+              Principles guiding Srinithin Somasundaram and the engineering teams at Yesp
+              Corporation.
             </p>
           </div>
 
@@ -361,7 +382,10 @@ export default function FounderPage() {
                 icon: ShieldCheck,
               },
             ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-border bg-card p-6 shadow-card space-y-3">
+              <div
+                key={item.title}
+                className="rounded-2xl border border-border bg-card p-6 shadow-card space-y-3"
+              >
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent text-primary">
                   <item.icon className="h-5 w-5" />
                 </div>
@@ -390,7 +414,10 @@ export default function FounderPage() {
                   Who is Srinithin Somasundaram?
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                  Srinithin Somasundaram is the Founder & CEO of <strong>Yesp Corporation</strong>, an enterprise technology company headquartered in Bengaluru, India. He leads the company's strategic vision, engineering custom enterprise software, AI systems, and intelligent automation solutions for international businesses.
+                  Srinithin Somasundaram is the Founder & CEO of <strong>Yesp Corporation</strong>,
+                  an enterprise technology company headquartered in Bengaluru, India. He leads the
+                  company's strategic vision, engineering custom enterprise software, AI systems,
+                  and intelligent automation solutions for international businesses.
                 </p>
               </div>
 
@@ -399,7 +426,25 @@ export default function FounderPage() {
                   Where can I connect with Srinithin Somasundaram online?
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                  You can connect with Srinithin Somasundaram on LinkedIn (<a href="https://www.linkedin.com/in/srinithinsomasundaram/" target="_blank" rel="noopener noreferrer" className="text-primary underline">linkedin.com/in/srinithinsomasundaram/</a>) and Instagram (<a href="https://www.instagram.com/srinithin.somasundaram/" target="_blank" rel="noopener noreferrer" className="text-primary underline">instagram.com/srinithin.somasundaram/</a>).
+                  You can connect with Srinithin Somasundaram on LinkedIn (
+                  <a
+                    href="https://www.linkedin.com/in/srinithinsomasundaram/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary underline"
+                  >
+                    linkedin.com/in/srinithinsomasundaram/
+                  </a>
+                  ) and Instagram (
+                  <a
+                    href="https://www.instagram.com/srinithin.somasundaram/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary underline"
+                  >
+                    instagram.com/srinithin.somasundaram/
+                  </a>
+                  ).
                 </p>
               </div>
 
@@ -408,7 +453,12 @@ export default function FounderPage() {
                   What is the origin story and lineage of Srinithin Somasundaram?
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                  Srinithin Somasundaram's technical journey is summarized by the lineage: <em>Rooted in Erode, built in Coimbatore, operating in Bengaluru for global clients</em>. This represents foundational values in Erode, industrial engineering craftsmanship in Coimbatore, and global technology deployment from Bengaluru.
+                  Srinithin Somasundaram's technical journey is summarized by the lineage:{" "}
+                  <em>
+                    Rooted in Erode, built in Coimbatore, operating in Bengaluru for global clients
+                  </em>
+                  . This represents foundational values in Erode, industrial engineering
+                  craftsmanship in Coimbatore, and global technology deployment from Bengaluru.
                 </p>
               </div>
 
@@ -417,7 +467,9 @@ export default function FounderPage() {
                   What is Srinithin Somasundaram's slogan for Yesp Corporation?
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                  Srinithin established the official company slogan: <strong>"Make Better Happen."</strong> It serves as the standard for how Yesp Corporation approaches enterprise software, automation, and AI integrations.
+                  Srinithin established the official company slogan:{" "}
+                  <strong>"Make Better Happen."</strong> It serves as the standard for how Yesp
+                  Corporation approaches enterprise software, automation, and AI integrations.
                 </p>
               </div>
             </div>
@@ -428,9 +480,12 @@ export default function FounderPage() {
         <section className="mx-auto max-w-6xl px-6 py-20">
           <div className="flex flex-col items-center justify-between gap-8 rounded-3xl bg-brand p-10 text-primary-foreground md:flex-row">
             <div className="max-w-xl">
-              <h2 className="text-2xl font-bold md:text-3xl">Get connected with Yesp Corporation.</h2>
+              <h2 className="text-2xl font-bold md:text-3xl">
+                Get connected with Yesp Corporation.
+              </h2>
               <p className="mt-2 text-sm opacity-90">
-                Explore how Srinithin Somasundaram and the Yesp engineering team can modernize your business software and AI workflows.
+                Explore how Srinithin Somasundaram and the Yesp engineering team can modernize your
+                business software and AI workflows.
               </p>
             </div>
             <div className="flex flex-wrap gap-4">

@@ -34,78 +34,96 @@ const SEARCH_DATABASE: SearchPageItem[] = [
     category: "Pages",
     path: "https://one.yespstudio.com/",
     description: "Flexible business technology service: understand → build → manage → improve.",
-    keywords: "yesp one core erp custom software business core system inventory sales finance automation",
+    keywords:
+      "yesp one core erp custom software business core system inventory sales finance automation",
   },
   {
     id: "home",
     title: "Homepage (Executive Portal)",
     category: "Pages",
     path: "/",
-    description: "Main corporate portal, 3 core industries (Tech, Medical, Manufacturing), active pipeline, and methodology.",
-    keywords: "home yesp corporation executive portal make better happen solutions process industries tech medical manufacturing",
+    description:
+      "Main corporate portal, 3 core industries (Tech, Medical, Manufacturing), active pipeline, and methodology.",
+    keywords:
+      "home yesp corporation executive portal make better happen solutions process industries tech medical manufacturing",
   },
   {
     id: "tech-expertise",
     title: "Technical Expertise & Architecture Stack",
     category: "Pages",
     path: "/tech-expertise",
-    description: "Core technical stack across Backend, Autonomous AI, Cloud Infra, Frontend, and Real-Time Data Sync.",
-    keywords: "tech expertise stack architecture node typescript python go postgresql react aws docker AI microservices kafka redis",
+    description:
+      "Core technical stack across Backend, Autonomous AI, Cloud Infra, Frontend, and Real-Time Data Sync.",
+    keywords:
+      "tech expertise stack architecture node typescript python go postgresql react aws docker AI microservices kafka redis",
   },
   {
     id: "about",
     title: "About Yesp Corporation",
     category: "Pages",
     path: "/about",
-    description: "Corporate slogan 'Make Better Happen.', brand story, principles, and regional tech lineage across Erode, Coimbatore, and Bengaluru.",
-    keywords: "about brand principles story lineage erode coimbatore bengaluru global team make better happen",
+    description:
+      "Corporate slogan 'Make Better Happen.', brand story, principles, and regional tech lineage across Erode, Coimbatore, and Bengaluru.",
+    keywords:
+      "about brand principles story lineage erode coimbatore bengaluru global team make better happen",
   },
   {
     id: "founder",
     title: "Founder Profile (Srinithin Somasundaram)",
     category: "Pages",
     path: "/founder",
-    description: "Founder biography, leadership principles, vision for applied AI agents, and custom enterprise software backbones.",
-    keywords: "founder srinithin somasundaram profile ceo biography vision leadership CEO entrepreneur",
+    description:
+      "Founder biography, leadership principles, vision for applied AI agents, and custom enterprise software backbones.",
+    keywords:
+      "founder srinithin somasundaram profile ceo biography vision leadership CEO entrepreneur",
   },
   {
     id: "case-studies",
     title: "Selected Client Work & Proof",
     category: "Pages",
     path: "/case-studies",
-    description: "Enterprise case studies, benchmark performance stats, zero-latency system proof, and client transformation impact.",
-    keywords: "client work case studies portfolio proof metrics enterprise success stories benchmarks ROI",
+    description:
+      "Enterprise case studies, benchmark performance stats, zero-latency system proof, and client transformation impact.",
+    keywords:
+      "client work case studies portfolio proof metrics enterprise success stories benchmarks ROI",
   },
   {
     id: "careers",
     title: "Careers (100% Remote)",
     category: "Pages",
     path: "/careers",
-    description: "Global engineering and AI career opportunities, candidate application portal, and remote team culture.",
-    keywords: "careers jobs remote hiring software engineer ai engineer apply culture jobs full time India",
+    description:
+      "Global engineering and AI career opportunities, candidate application portal, and remote team culture.",
+    keywords:
+      "careers jobs remote hiring software engineer ai engineer apply culture jobs full time India",
   },
   {
     id: "contact",
     title: "Contact & Discovery Call",
     category: "Pages",
     path: "/contact",
-    description: "Direct executive contact form, office hub locations, email contacts, and consultation call booking.",
-    keywords: "contact talk to us reach out booking schedule call email office erode coimbatore bengaluru inquiry",
+    description:
+      "Direct executive contact form, office hub locations, email contacts, and consultation call booking.",
+    keywords:
+      "contact talk to us reach out booking schedule call email office erode coimbatore bengaluru inquiry",
   },
   {
     id: "sitelinks",
     title: "Sitelinks Directory & HTML Sitemap",
     category: "Pages",
     path: "/sitelinks",
-    description: "Complete navigation directory indexing all site pages, XML sitemap link, and technical crawler directives.",
-    keywords: "sitelinks sitemap directory navigation index list all pages crawler technical SEO XML",
+    description:
+      "Complete navigation directory indexing all site pages, XML sitemap link, and technical crawler directives.",
+    keywords:
+      "sitelinks sitemap directory navigation index list all pages crawler technical SEO XML",
   },
   {
     id: "cookies",
     title: "Cookie & Privacy Policy",
     category: "Pages",
     path: "/cookies",
-    description: "Enterprise data protection policy, cookie directives, consent preferences, and privacy standards.",
+    description:
+      "Enterprise data protection policy, cookie directives, consent preferences, and privacy standards.",
     keywords: "cookies privacy policy legal data protection terms consent GDPR compliance",
   },
 
@@ -115,24 +133,30 @@ const SEARCH_DATABASE: SearchPageItem[] = [
     title: "Yesp Digital (Enterprise Software)",
     category: "Services",
     path: "/services/digital",
-    description: "Custom core software backbones, business portals, ERP integrations, and zero-latency API architectures.",
-    keywords: "services digital custom enterprise software backend erp portals api integration core backbone SaaS replacement",
+    description:
+      "Custom core software backbones, business portals, ERP integrations, and zero-latency API architectures.",
+    keywords:
+      "services digital custom enterprise software backend erp portals api integration core backbone SaaS replacement",
   },
   {
     id: "service-ai-labs",
     title: "Yesp AI Labs (Applied AI Agents)",
     category: "Services",
     path: "/services/ai-labs",
-    description: "Autonomous AI agents, document intelligence engines, voice AI assistants, and workflow automation.",
-    keywords: "services ai labs artificial intelligence autonomous agents workflow automation document intelligence voice ai LLM RAG",
+    description:
+      "Autonomous AI agents, document intelligence engines, voice AI assistants, and workflow automation.",
+    keywords:
+      "services ai labs artificial intelligence autonomous agents workflow automation document intelligence voice ai LLM RAG",
   },
   {
     id: "service-growth",
     title: "Yesp Growth (Lead Systems & GEO)",
     category: "Services",
     path: "/services/growth",
-    description: "High-conversion web platforms, search engine optimization (SEO), and generative engine optimization (GEO).",
-    keywords: "services growth lead engine conversion geo generative engine optimization search seo web design performance",
+    description:
+      "High-conversion web platforms, search engine optimization (SEO), and generative engine optimization (GEO).",
+    keywords:
+      "services growth lead engine conversion geo generative engine optimization search seo web design performance",
   },
 
   // Executive Articles
@@ -141,56 +165,70 @@ const SEARCH_DATABASE: SearchPageItem[] = [
     title: "Executive Articles Index",
     category: "Articles",
     path: "/articles",
-    description: "Full directory of technology essays, architectural blueprints, and engineering leadership articles.",
-    keywords: "articles insights essays directory research engineering framework software architecture leadership",
+    description:
+      "Full directory of technology essays, architectural blueprints, and engineering leadership articles.",
+    keywords:
+      "articles insights essays directory research engineering framework software architecture leadership",
   },
   {
     id: "article-global-delivery",
     title: "Yesp Corp Global: Engineering & AI Delivery",
     category: "Articles",
     path: "/articles/yesp-corp-global-engineering-and-ai-delivery",
-    description: "How Yesp Corp Global delivers enterprise software and applied AI systems from India to international clients.",
-    keywords: "article yesp corp global delivery model erode coimbatore bengaluru international clients software scale",
+    description:
+      "How Yesp Corp Global delivers enterprise software and applied AI systems from India to international clients.",
+    keywords:
+      "article yesp corp global delivery model erode coimbatore bengaluru international clients software scale",
   },
   {
     id: "article-framework",
     title: "The 'Make Better Happen' Engineering Framework",
     category: "Articles",
     path: "/articles/the-make-better-happen-engineering-framework",
-    description: "Operational engineering standard for building zero-complexity core software backbones.",
-    keywords: "article framework engineering standard make better happen simplicity performance reliability quality",
+    description:
+      "Operational engineering standard for building zero-complexity core software backbones.",
+    keywords:
+      "article framework engineering standard make better happen simplicity performance reliability quality",
   },
   {
     id: "article-data-silos",
     title: "Eliminating Data Silos with Zero-Latency ERP",
     category: "Articles",
     path: "/articles/eliminating-data-silos-with-zero-latency-integrations",
-    description: "Architectural blueprint for real-time cross-system synchronization and eliminating fragmented software silos.",
-    keywords: "article data silos zero latency erp database synchronization integration event streaming CDC Kafka",
+    description:
+      "Architectural blueprint for real-time cross-system synchronization and eliminating fragmented software silos.",
+    keywords:
+      "article data silos zero latency erp database synchronization integration event streaming CDC Kafka",
   },
   {
     id: "article-tech-lineage",
     title: "The Erode – Coimbatore – Bengaluru Lineage",
     category: "Articles",
     path: "/articles/eroded-coimbatore-bengaluru-tech-lineage",
-    description: "How Erode discipline, Coimbatore manufacturing grit, and Bengaluru tech scale power Yesp Corporation.",
-    keywords: "article tech lineage erode coimbatore bengaluru manufacturing engineering software scale India tech hubs",
+    description:
+      "How Erode discipline, Coimbatore manufacturing grit, and Bengaluru tech scale power Yesp Corporation.",
+    keywords:
+      "article tech lineage erode coimbatore bengaluru manufacturing engineering software scale India tech hubs",
   },
   {
     id: "article-practical-ai",
     title: "Deploying Practical AI Agents in Enterprise Workflows",
     category: "Articles",
     path: "/articles/practical-ai-agents-in-enterprise-workflows",
-    description: "Moving past hype to deploy ROI-driven autonomous AI agents in real enterprise operations.",
-    keywords: "article practical ai agents enterprise workflows automation roi llm integrations production AI",
+    description:
+      "Moving past hype to deploy ROI-driven autonomous AI agents in real enterprise operations.",
+    keywords:
+      "article practical ai agents enterprise workflows automation roi llm integrations production AI",
   },
   {
     id: "article-custom-vs-saas",
     title: "Custom Software Backbones vs SaaS Bloat",
     category: "Articles",
     path: "/articles/building-custom-enterprise-software-vs-saas",
-    description: "Why scaling enterprises are replacing fragmented SaaS subscriptions with owned custom backbones.",
-    keywords: "article custom software vs saas bloat cost reduction enterprise tech architecture ownership",
+    description:
+      "Why scaling enterprises are replacing fragmented SaaS subscriptions with owned custom backbones.",
+    keywords:
+      "article custom software vs saas bloat cost reduction enterprise tech architecture ownership",
   },
 
   // Press Center
@@ -199,48 +237,60 @@ const SEARCH_DATABASE: SearchPageItem[] = [
     title: "Official Press Center Index",
     category: "Press",
     path: "/press",
-    description: "Corporate announcements, product launches, media assets, and executive statements.",
-    keywords: "press center newsroom media releases corporate announcements news statements PR media kit",
+    description:
+      "Corporate announcements, product launches, media assets, and executive statements.",
+    keywords:
+      "press center newsroom media releases corporate announcements news statements PR media kit",
   },
   {
     id: "press-global-expansion",
     title: "Yesp Corp Global Expansion & AI Infrastructure",
     category: "Press",
     path: "/press/yesp-corp-global-expansion-and-ai-infrastructure",
-    description: "Official press release announcing the international expansion of Yesp Corp autonomous AI & software operations.",
-    keywords: "press global expansion ai infrastructure autonomous agents enterprise software announcement global operations",
+    description:
+      "Official press release announcing the international expansion of Yesp Corp autonomous AI & software operations.",
+    keywords:
+      "press global expansion ai infrastructure autonomous agents enterprise software announcement global operations",
   },
   {
     id: "press-keynote",
     title: "Srinithin Somasundaram Keynote on Future of AI",
     category: "Press",
     path: "/press/srinithin-somasundaram-keynote-future-of-ai",
-    description: "Executive keynote address on practical AI agent deployment and core software engineering.",
-    keywords: "press keynote srinithin somasundaram future of ai address presentation speech technology trends",
+    description:
+      "Executive keynote address on practical AI agent deployment and core software engineering.",
+    keywords:
+      "press keynote srinithin somasundaram future of ai address presentation speech technology trends",
   },
   {
     id: "press-make-better-standard",
     title: "'Make Better Happen' Operational Initiative",
     category: "Press",
     path: "/press/make-better-happen-initiative",
-    description: "Corporate announcement of zero-complexity integration standards across enterprise clients.",
-    keywords: "press make better happen initiative operational standard announcement corporate strategy release",
+    description:
+      "Corporate announcement of zero-complexity integration standards across enterprise clients.",
+    keywords:
+      "press make better happen initiative operational standard announcement corporate strategy release",
   },
   {
     id: "press-bengaluru-hub",
     title: "Global Expansion in Bengaluru Tech Corridor",
     category: "Press",
     path: "/press/global-expansion-bengaluru",
-    description: "Strategic expansion connecting Erode and Coimbatore engineering hubs with Bengaluru international platform.",
-    keywords: "press bengaluru expansion tech corridor hub office software growth tech hub expansion",
+    description:
+      "Strategic expansion connecting Erode and Coimbatore engineering hubs with Bengaluru international platform.",
+    keywords:
+      "press bengaluru expansion tech corridor hub office software growth tech hub expansion",
   },
   {
     id: "press-ai-launch",
     title: "Autonomous Enterprise AI Platform Release",
     category: "Press",
     path: "/press/ai-automation-launch",
-    description: "Official product launch of Yesp AI Labs autonomous agent engine for enterprise operations.",
-    keywords: "press ai automation launch product release engine agent platform autonomous launch release",
+    description:
+      "Official product launch of Yesp AI Labs autonomous agent engine for enterprise operations.",
+    keywords:
+      "press ai automation launch product release engine agent platform autonomous launch release",
   },
 ];
 
@@ -258,8 +308,7 @@ export default function SearchPage() {
   const categories = ["All", "Pages", "Services", "Articles", "Press"];
 
   const filteredItems = SEARCH_DATABASE.filter((item) => {
-    const matchesCategory =
-      selectedCategory === "All" || item.category === selectedCategory;
+    const matchesCategory = selectedCategory === "All" || item.category === selectedCategory;
 
     if (!query.trim()) return matchesCategory;
 
@@ -306,14 +355,16 @@ export default function SearchPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-8">
             <div className="space-y-3">
               <div className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/80 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground shadow-sm">
-                <Search className="h-3.5 w-3.5 text-primary" /> Corporate Directory & Capabilities Index
+                <Search className="h-3.5 w-3.5 text-primary" /> Corporate Directory & Capabilities
+                Index
               </div>
 
               <h1 className="text-3xl font-extrabold tracking-tight md:text-5xl text-foreground">
                 Executive <span className="text-gradient-brand">Directory Search.</span>
               </h1>
               <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
-                Explore Yesp Corporation's enterprise capabilities, applied AI frameworks, executive articles, and official news announcements.
+                Explore Yesp Corporation's enterprise capabilities, applied AI frameworks, executive
+                articles, and official news announcements.
               </p>
             </div>
 
@@ -439,9 +490,12 @@ export default function SearchPage() {
             ) : (
               <div className="col-span-full py-20 text-center space-y-3 rounded-3xl border border-border bg-card p-8 shadow-card">
                 <Sparkles className="h-8 w-8 text-primary mx-auto opacity-70" />
-                <h3 className="text-lg font-bold text-foreground">No directory results found for "{query}"</h3>
+                <h3 className="text-lg font-bold text-foreground">
+                  No directory results found for "{query}"
+                </h3>
                 <p className="text-xs text-muted-foreground max-w-sm mx-auto">
-                  Try searching for keywords like "Yesp Core", "AI", "Digital", "Press", "Founder", "Tech", or "About".
+                  Try searching for keywords like "Yesp Core", "AI", "Digital", "Press", "Founder",
+                  "Tech", or "About".
                 </p>
               </div>
             )}

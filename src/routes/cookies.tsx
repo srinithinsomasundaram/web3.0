@@ -1,4 +1,3 @@
-
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 
@@ -44,8 +43,8 @@ export default function CookiePolicy() {
         <h2 className="mt-12 text-2xl font-bold">Managing your choice</h2>
         <p className="mt-4 text-base leading-relaxed text-muted-foreground">
           You can accept or decline non-essential cookies using the banner shown on your first
-          visit. Your choice is stored locally in your browser. To change it, clear this site's
-          data in your browser settings and reload the page — the banner will appear again.
+          visit. Your choice is stored locally in your browser. To change it, clear this site's data
+          in your browser settings and reload the page — the banner will appear again.
         </p>
 
         <h2 className="mt-12 text-2xl font-bold">Questions</h2>

@@ -89,7 +89,8 @@ export const locations: Location[] = [
         "software development company Coimbatore, AI company Coimbatore, enterprise software Coimbatore, custom software development Coimbatore, IT company Coimbatore, software company Tamil Nadu",
       canonical: "https://yespstudio.com/locations/coimbatore",
       h1: "Enterprise Software & AI Development Company in Coimbatore",
-      subheading: "Custom software, AI systems and business automation for Coimbatore businesses and global enterprises.",
+      subheading:
+        "Custom software, AI systems and business automation for Coimbatore businesses and global enterprises.",
     },
     faq: [
       {
@@ -151,7 +152,8 @@ export const locations: Location[] = [
         "software company Erode, IT company Erode Tamil Nadu, software development Erode, AI company Erode, enterprise software Erode, technology company Erode",
       canonical: "https://yespstudio.com/locations/erode",
       h1: "Enterprise Software & AI Company Founded in Erode, Tamil Nadu",
-      subheading: "Rooted in Erode's industrial heritage. Building enterprise software and AI for businesses across India and globally.",
+      subheading:
+        "Rooted in Erode's industrial heritage. Building enterprise software and AI for businesses across India and globally.",
     },
     faq: [
       {
@@ -212,7 +214,8 @@ export const locations: Location[] = [
         "software development company Bengaluru, AI company Bengaluru, enterprise software Bengaluru, custom software Bengaluru, IT company Bengaluru, software company Bangalore",
       canonical: "https://yespstudio.com/locations/bengaluru",
       h1: "Enterprise Software & AI Development Company in Bengaluru",
-      subheading: "Custom software, AI systems and automation for Bengaluru enterprises and global clients.",
+      subheading:
+        "Custom software, AI systems and automation for Bengaluru enterprises and global clients.",
     },
     faq: [
       {
@@ -271,7 +274,8 @@ export const locations: Location[] = [
         "software development company Chennai, AI company Chennai, enterprise software Chennai, custom software Chennai, IT company Chennai, software company Tamil Nadu Chennai",
       canonical: "https://yespstudio.com/locations/chennai",
       h1: "Enterprise Software & AI Development Company Serving Chennai",
-      subheading: "Custom software, AI automation and digital transformation for businesses in Chennai, Tamil Nadu.",
+      subheading:
+        "Custom software, AI automation and digital transformation for businesses in Chennai, Tamil Nadu.",
     },
     faq: [
       {
@@ -330,7 +334,8 @@ export const locations: Location[] = [
         "enterprise software company India, AI development company India, custom software development India, AI automation company India, software development company India, digital transformation India, IT company India",
       canonical: "https://yespstudio.com/locations/india",
       h1: "Enterprise Software & AI Development Company in India",
-      subheading: "Rooted in Tamil Nadu. Building enterprise software, AI systems and automation for Indian businesses and global enterprises.",
+      subheading:
+        "Rooted in Tamil Nadu. Building enterprise software, AI systems and automation for Indian businesses and global enterprises.",
     },
     faq: [
       {
@@ -399,7 +404,8 @@ export const locations: Location[] = [
         "software development company Mumbai, AI company Mumbai, enterprise software Mumbai, custom software development Mumbai, AI automation Mumbai, IT company Mumbai, software company Maharashtra, ERP integration Mumbai, digital transformation Mumbai",
       canonical: "https://yespstudio.com/locations/mumbai",
       h1: "Enterprise Software & AI Development Company Serving Mumbai",
-      subheading: "Custom software, AI automation and business technology for Mumbai enterprises and Maharashtra businesses.",
+      subheading:
+        "Custom software, AI automation and business technology for Mumbai enterprises and Maharashtra businesses.",
     },
     faq: [
       {
@@ -452,14 +458,16 @@ export const locations: Location[] = [
       "Tamil Nadu engineering precision serving national-scale businesses",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company Serving Delhi NCR | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company Serving Delhi NCR | Yesp Corporation",
       description:
         "Yesp Corporation provides enterprise software, AI automation and digital transformation for businesses in Delhi, Noida, Gurgaon and the NCR region. Custom software and AI systems for Delhi enterprises.",
       keywords:
         "software development company Delhi, AI company Delhi, enterprise software Delhi NCR, custom software Delhi, software development Noida, AI automation Gurgaon, IT company Delhi NCR, ERP development Delhi, digital transformation Delhi",
       canonical: "https://yespstudio.com/locations/delhi",
       h1: "Enterprise Software & AI Development Company Serving Delhi NCR",
-      subheading: "Custom software, AI development and digital transformation for Delhi, Noida, Gurgaon and NCR businesses.",
+      subheading:
+        "Custom software, AI development and digital transformation for Delhi, Noida, Gurgaon and NCR businesses.",
     },
     faq: [
       {
@@ -508,14 +516,16 @@ export const locations: Location[] = [
       "100% remote delivery for Hyderabad enterprise clients",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company Serving Hyderabad | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company Serving Hyderabad | Yesp Corporation",
       description:
         "Yesp Corporation builds enterprise software, AI automation and document intelligence for pharmaceutical, IT, fintech and manufacturing businesses in Hyderabad, Telangana. Custom software company serving Hyderabad.",
       keywords:
         "software development company Hyderabad, AI company Hyderabad, enterprise software Hyderabad, custom software Hyderabad, pharma software Hyderabad, AI automation Hyderabad, IT company Hyderabad, ERP development Hyderabad, digital transformation Hyderabad, software company Telangana",
       canonical: "https://yespstudio.com/locations/hyderabad",
       h1: "Enterprise Software & AI Development Company Serving Hyderabad",
-      subheading: "Custom software, AI systems and automation for pharmaceutical, IT and fintech businesses in Hyderabad.",
+      subheading:
+        "Custom software, AI systems and automation for pharmaceutical, IT and fintech businesses in Hyderabad.",
     },
     faq: [
       {
@@ -571,7 +581,8 @@ export const locations: Location[] = [
         "software development company Pune, AI company Pune, enterprise software Pune, custom software Pune, manufacturing software Pune, ERP integration Pune, IT company Pune, automotive software Pune, digital transformation Pune, software company Maharashtra Pune",
       canonical: "https://yespstudio.com/locations/pune",
       h1: "Enterprise Software & AI Development Company Serving Pune",
-      subheading: "Custom software, ERP integration and AI automation for automotive, manufacturing and IT businesses in Pune.",
+      subheading:
+        "Custom software, ERP integration and AI automation for automotive, manufacturing and IT businesses in Pune.",
     },
     faq: [
       {
@@ -628,7 +639,8 @@ export const locations: Location[] = [
         "software company Tamil Nadu, AI company Tamil Nadu, enterprise software Tamil Nadu, custom software Tamil Nadu, IT company Tamil Nadu, software development Tamil Nadu, AI automation Tamil Nadu, ERP software Tamil Nadu, digital transformation Tamil Nadu, technology company Tamil Nadu",
       canonical: "https://yespstudio.com/locations/tamil-nadu",
       h1: "Enterprise Software & AI Company in Tamil Nadu",
-      subheading: "Founded in Erode. Built in Coimbatore. Serving businesses across Tamil Nadu and globally.",
+      subheading:
+        "Founded in Erode. Built in Coimbatore. Serving businesses across Tamil Nadu and globally.",
     },
     faq: [
       {
@@ -687,14 +699,16 @@ export const locations: Location[] = [
       "100% remote delivery for UK clients worldwide",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company for UK Businesses | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company for UK Businesses | Yesp Corporation",
       description:
         "Yesp Corporation is an enterprise software and AI development company serving UK businesses. Custom software, AI automation, SaaS development and digital transformation delivered from India for UK enterprises. GDPR-aware.",
       keywords:
         "enterprise software company UK, AI development company UK, custom software development UK, software development company UK, AI automation UK, business automation UK, SaaS development UK, digital transformation UK, Indian software company UK, AI company UK, enterprise software development UK, software development outsourcing UK",
       canonical: "https://yespstudio.com/locations/united-kingdom",
       h1: "Enterprise Software & AI Development for UK Businesses",
-      subheading: "Indian engineering precision. UK enterprise standards. 100% remote delivery for businesses across the United Kingdom.",
+      subheading:
+        "Indian engineering precision. UK enterprise standards. 100% remote delivery for businesses across the United Kingdom.",
     },
     faq: [
       {
@@ -758,14 +772,16 @@ export const locations: Location[] = [
       "Afternoon overlap for London client collaboration",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company for London Businesses | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company for London Businesses | Yesp Corporation",
       description:
         "Yesp Corporation builds enterprise software, AI automation and custom SaaS for London businesses. Custom software development, AI development and digital transformation delivered from India for London enterprises.",
       keywords:
         "software development company London, AI development company London, enterprise software London, custom software London, AI automation London, AI company London, fintech software development London, digital transformation London, SaaS development London, business automation London, software development outsourcing London",
       canonical: "https://yespstudio.com/locations/london",
       h1: "Enterprise Software & AI Development for London Businesses",
-      subheading: "Custom software, AI automation and digital transformation for businesses across London and the South East.",
+      subheading:
+        "Custom software, AI automation and digital transformation for businesses across London and the South East.",
     },
     faq: [
       {
@@ -818,14 +834,16 @@ export const locations: Location[] = [
       "100% remote delivery with direct UK client communication",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company for Manchester Businesses | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company for Manchester Businesses | Yesp Corporation",
       description:
         "Yesp Corporation builds enterprise software, AI automation and custom systems for businesses in Manchester and Northern England. Manufacturing, logistics, healthcare and technology software from India.",
       keywords:
         "software development company Manchester, AI company Manchester, enterprise software Manchester, custom software Manchester, AI automation Manchester, manufacturing software Manchester, digital transformation Manchester, software development North England, IT company Manchester, business automation Manchester",
       canonical: "https://yespstudio.com/locations/manchester",
       h1: "Enterprise Software & AI Development for Manchester Businesses",
-      subheading: "Custom software, AI automation and business systems for Manchester and Northern England enterprises.",
+      subheading:
+        "Custom software, AI automation and business systems for Manchester and Northern England enterprises.",
     },
     faq: [
       {
@@ -878,14 +896,16 @@ export const locations: Location[] = [
       "India-competitive engineering rates for Birmingham enterprise clients",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company for Birmingham Businesses | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company for Birmingham Businesses | Yesp Corporation",
       description:
         "Yesp Corporation builds enterprise software, ERP integration and AI automation for manufacturing, automotive and business services companies in Birmingham and the West Midlands.",
       keywords:
         "software development company Birmingham, AI company Birmingham, enterprise software Birmingham, custom software Birmingham, manufacturing software Birmingham, ERP integration Birmingham, digital transformation Birmingham, IT company Birmingham, business automation Birmingham, software company West Midlands",
       canonical: "https://yespstudio.com/locations/birmingham",
       h1: "Enterprise Software & AI Development for Birmingham Businesses",
-      subheading: "Custom software, ERP integration and AI automation for Birmingham and West Midlands enterprises.",
+      subheading:
+        "Custom software, ERP integration and AI automation for Birmingham and West Midlands enterprises.",
     },
     faq: [
       {
@@ -937,14 +957,16 @@ export const locations: Location[] = [
       "Full IP ownership and NDA-backed confidentiality on all projects",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development Company for US Businesses | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development Company for US Businesses | Yesp Corporation",
       description:
         "Yesp Corporation delivers enterprise software, AI development and business automation for US companies. Senior engineering team, founder-led accountability, 40–60% cost advantage. Trusted by businesses across the United States.",
       keywords:
         "software development company for US businesses, offshore software development USA, AI development company United States, enterprise software development USA, dedicated development team USA, custom software development United States, AI automation company USA, software outsourcing USA, Indian software company for US clients",
       canonical: "https://yespstudio.com/locations/usa",
       h1: "Enterprise Software & AI Development Partner for US Businesses",
-      subheading: "Senior engineering. Founder-led accountability. 40–60% cost advantage. Delivered for American businesses across every industry.",
+      subheading:
+        "Senior engineering. Founder-led accountability. 40–60% cost advantage. Delivered for American businesses across every industry.",
     },
     faq: [
       {
@@ -1015,7 +1037,8 @@ export const locations: Location[] = [
         "software development company New York, AI company New York, enterprise software development NYC, custom software New York, AI automation New York, fintech software development New York, healthcare software New York, software development company Manhattan, IT company New York City, offshore software development New York",
       canonical: "https://yespstudio.com/locations/new-york",
       h1: "Enterprise Software & AI Development for New York Businesses",
-      subheading: "Financial services precision. Healthcare scale. Real estate intelligence. Built for New York enterprises by a senior engineering team.",
+      subheading:
+        "Financial services precision. Healthcare scale. Real estate intelligence. Built for New York enterprises by a senior engineering team.",
     },
     faq: [
       {
@@ -1071,14 +1094,16 @@ export const locations: Location[] = [
       "India engineering depth at Bay Area product standards",
     ],
     seo: {
-      pageTitle: "AI Development Company for San Francisco Startups & Enterprises | Yesp Corporation",
+      pageTitle:
+        "AI Development Company for San Francisco Startups & Enterprises | Yesp Corporation",
       description:
         "Yesp Corporation builds AI systems, SaaS platforms and intelligent automation for San Francisco companies. LLM integration, AI agents, generative AI development. PST timezone, startup velocity, senior engineers.",
       keywords:
         "AI development company San Francisco, software development company San Francisco, AI startup development Bay Area, LLM development San Francisco, SaaS development company San Francisco, AI automation San Francisco, generative AI company Bay Area, enterprise software development San Francisco, AI engineering company California",
       canonical: "https://yespstudio.com/locations/san-francisco",
       h1: "AI Development & Engineering Partner for San Francisco Companies",
-      subheading: "LLMs. AI agents. Generative AI. SaaS platforms. Built for San Francisco companies that demand AI-native engineering from day one.",
+      subheading:
+        "LLMs. AI agents. Generative AI. SaaS platforms. Built for San Francisco companies that demand AI-native engineering from day one.",
     },
     faq: [
       {
@@ -1142,7 +1167,8 @@ export const locations: Location[] = [
         "software development company Dubai, AI company Dubai UAE, enterprise software Dubai, fintech development Dubai, real estate software Dubai, custom software development UAE, IT company Dubai, digital transformation Dubai, AI automation UAE, software outsourcing Dubai, technology company Dubai",
       canonical: "https://yespstudio.com/locations/dubai",
       h1: "Enterprise Software & AI Solutions for Dubai and UAE Businesses",
-      subheading: "Fintech platforms. Real estate systems. AI automation. Built for Dubai enterprises with Gulf business understanding.",
+      subheading:
+        "Fintech platforms. Real estate systems. AI automation. Built for Dubai enterprises with Gulf business understanding.",
     },
     faq: [
       {
@@ -1203,14 +1229,16 @@ export const locations: Location[] = [
       "Full IP ownership and NDA protection for all Australian clients",
     ],
     seo: {
-      pageTitle: "Enterprise Software & AI Development for Australian Businesses | Yesp Corporation",
+      pageTitle:
+        "Enterprise Software & AI Development for Australian Businesses | Yesp Corporation",
       description:
         "Yesp Corporation builds enterprise software, AI systems and business automation for Australian companies. Healthcare, fintech, resources, agritech — AEST timezone, senior engineers, 40–60% cost advantage.",
       keywords:
         "software development company Australia, AI company Australia, enterprise software development Australia, offshore software development Australia, custom software Australia, AI automation Australia, healthcare software Australia, fintech development Australia, IT company Australia, software outsourcing Australia, Indian software company for Australian clients",
       canonical: "https://yespstudio.com/locations/australia",
       h1: "Enterprise Software & AI Development Partner for Australian Businesses",
-      subheading: "Healthcare technology. Financial services platforms. AI automation. Built for Australian enterprises with AEST overlap and full IP protection.",
+      subheading:
+        "Healthcare technology. Financial services platforms. AI automation. Built for Australian enterprises with AEST overlap and full IP protection.",
     },
     faq: [
       {
@@ -1276,7 +1304,8 @@ export const locations: Location[] = [
         "software development company Sydney, AI company Sydney, enterprise software Sydney, fintech development Sydney, custom software development Sydney NSW, IT company Sydney, AI automation Sydney, offshore software development Sydney, digital transformation Sydney, software outsourcing Sydney",
       canonical: "https://yespstudio.com/locations/sydney",
       h1: "Enterprise Software & AI Development for Sydney Businesses",
-      subheading: "Financial services platforms. Healthcare systems. AI automation. Built for Sydney enterprises with AEST availability and full delivery accountability.",
+      subheading:
+        "Financial services platforms. Healthcare systems. AI automation. Built for Sydney enterprises with AEST availability and full delivery accountability.",
     },
     faq: [
       {
@@ -1336,7 +1365,8 @@ export const locations: Location[] = [
         "software development company Singapore, AI company Singapore, enterprise software Singapore, fintech development Singapore, custom software Singapore, MAS fintech software Singapore, logistics software Singapore, AI automation Singapore, IT company Singapore, smart city software Singapore, APAC software development Singapore",
       canonical: "https://yespstudio.com/locations/singapore",
       h1: "Enterprise Software & AI Solutions for Singapore Businesses",
-      subheading: "Fintech. Logistics. Smart Nation. AI automation. Built for Singapore enterprises with APAC multi-country integration expertise.",
+      subheading:
+        "Fintech. Logistics. Smart Nation. AI automation. Built for Singapore enterprises with APAC multi-country integration expertise.",
     },
     faq: [
       {
@@ -1404,7 +1434,8 @@ export const locations: Location[] = [
         "software development company Canada, AI company Canada, enterprise software development Canada, offshore software development Canada, custom software Canada, AI automation Canada, healthcare software Canada, fintech development Canada, PIPEDA compliant software development, IT company Canada, Indian software company for Canadian clients",
       canonical: "https://yespstudio.com/locations/canada",
       h1: "Enterprise Software & AI Development Partner for Canadian Businesses",
-      subheading: "Healthcare systems. Financial services. AI development. Built for Canadian enterprises with PIPEDA awareness and bilingual platform support.",
+      subheading:
+        "Healthcare systems. Financial services. AI development. Built for Canadian enterprises with PIPEDA awareness and bilingual platform support.",
     },
     faq: [
       {
@@ -1472,7 +1503,8 @@ export const locations: Location[] = [
         "software development company Toronto, AI company Toronto, enterprise software Toronto, fintech development Toronto, custom software development Toronto Ontario, healthcare software Toronto, AI automation Toronto, IT company Toronto, offshore software development Toronto, startup software development Toronto, AI development company Ontario",
       canonical: "https://yespstudio.com/locations/toronto",
       h1: "Enterprise Software & AI Development for Toronto Businesses",
-      subheading: "Financial services. Healthcare systems. AI products. Built for Toronto enterprises with EST availability and full delivery accountability.",
+      subheading:
+        "Financial services. Healthcare systems. AI products. Built for Toronto enterprises with EST availability and full delivery accountability.",
     },
     faq: [
       {

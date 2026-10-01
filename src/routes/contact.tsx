@@ -73,7 +73,7 @@ export default function ContactPage() {
       setStatusMessage(
         err instanceof Error
           ? err.message
-          : "Failed to send message. Please try again or email us directly at hello@yespstudio.com."
+          : "Failed to send message. Please try again or email us directly at hello@yespstudio.com.",
       );
     }
   }
@@ -91,7 +91,8 @@ export default function ContactPage() {
             Let's Talk About Your Enterprise Goals
           </h1>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Whether you need a custom core software backbone, applied AI agents, or workflow automation, we're here to help you Make Better Happen.
+            Whether you need a custom core software backbone, applied AI agents, or workflow
+            automation, we're here to help you Make Better Happen.
           </p>
         </div>
 
@@ -101,7 +102,8 @@ export default function ContactPage() {
             <div className="rounded-2xl border border-border bg-card p-6 sm:p-8 space-y-6 shadow-sm">
               <h2 className="text-xl font-bold">Direct Discovery Call</h2>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Schedule a 30-minute discovery call directly with our technical leadership team to discuss your project requirements.
+                Schedule a 30-minute discovery call directly with our technical leadership team to
+                discuss your project requirements.
               </p>
               <a
                 href={bookingUrl}
@@ -120,7 +122,10 @@ export default function ContactPage() {
                   <Mail className="h-4 w-4 text-primary shrink-0" />
                   <div>
                     <p className="font-semibold">General & Sales Enquiries</p>
-                    <a href="mailto:hello@yespstudio.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    <a
+                      href="mailto:hello@yespstudio.com"
+                      className="text-muted-foreground hover:text-primary transition-colors"
+                    >
                       hello@yespstudio.com
                     </a>
                   </div>
@@ -129,7 +134,10 @@ export default function ContactPage() {
                   <Mail className="h-4 w-4 text-primary shrink-0" />
                   <div>
                     <p className="font-semibold">Founder Direct</p>
-                    <a href="mailto:srinithin@yespstudio.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    <a
+                      href="mailto:srinithin@yespstudio.com"
+                      className="text-muted-foreground hover:text-primary transition-colors"
+                    >
                       srinithin@yespstudio.com
                     </a>
                   </div>
@@ -158,7 +166,11 @@ export default function ContactPage() {
                   </div>
                   <h3 className="text-2xl font-bold">Message Received!</h3>
                   <p className="text-sm text-muted-foreground max-w-md mx-auto leading-relaxed">
-                    Thank you, <span className="font-semibold text-foreground">{submittedData.name}</span>. We've received your enquiry and will respond to <span className="font-semibold text-foreground">{submittedData.email}</span> within 24 hours.
+                    Thank you,{" "}
+                    <span className="font-semibold text-foreground">{submittedData.name}</span>.
+                    We've received your enquiry and will respond to{" "}
+                    <span className="font-semibold text-foreground">{submittedData.email}</span>{" "}
+                    within 24 hours.
                   </p>
                   <button
                     onClick={() => {
@@ -181,7 +193,10 @@ export default function ContactPage() {
 
                   <div className="space-y-4">
                     <div>
-                      <label htmlFor="name" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1.5">
+                      <label
+                        htmlFor="name"
+                        className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1.5"
+                      >
                         Your Name *
                       </label>
                       <input
@@ -195,7 +210,10 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label htmlFor="email" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1.5">
+                      <label
+                        htmlFor="email"
+                        className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1.5"
+                      >
                         Work Email *
                       </label>
                       <input
@@ -209,7 +227,10 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label htmlFor="message" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1.5">
+                      <label
+                        htmlFor="message"
+                        className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block mb-1.5"
+                      >
                         How can we help you? *
                       </label>
                       <textarea

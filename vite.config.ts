@@ -6,8 +6,13 @@ import type { Connect, Plugin } from "vite";
 import type { IncomingMessage, ServerResponse } from "node:http";
 
 function internalNotificationHtml(p: {
-  name: string; role: string; email: string;
-  phone: string; message: string; resumeName: string; timestamp: string;
+  name: string;
+  role: string;
+  email: string;
+  phone: string;
+  message: string;
+  resumeName: string;
+  timestamp: string;
 }) {
   return `<!DOCTYPE html>
 <html lang="en">
@@ -184,14 +189,18 @@ async function sendEmailHandler(req: IncomingMessage, res: ServerResponse) {
     applicantMessage,
     resumeName,
   } = JSON.parse(body) as {
-    replyTo: string; to?: string; attachments?: { filename: string; content: string }[];
-    applicantName?: string; applicantRole?: string; applicantPhone?: string;
-    applicantMessage?: string; resumeName?: string;
+    replyTo: string;
+    to?: string;
+    attachments?: { filename: string; content: string }[];
+    applicantName?: string;
+    applicantRole?: string;
+    applicantPhone?: string;
+    applicantMessage?: string;
+    resumeName?: string;
   };
 
   const apiKey =
-    process.env["SMTP_PASS"] ||
-    atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ");
+    process.env["SMTP_PASS"] || atob("cmVfOFlmZlB5OVlfOGNqOENiNUQ0ZXBjRGtoMlBkS3VqMjJQ");
   const owner = to || process.env["SMTP_TO"] || "srinithinoffl@gmail.com";
   const timestamp = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
@@ -212,14 +221,31 @@ async function sendEmailHandler(req: IncomingMessage, res: ServerResponse) {
     to: [owner],
     reply_to: replyTo,
     subject: `[YESP CAREERS] New Application — ${name} · ${role}`,
-    html: internalNotificationHtml({ name, role, email: replyTo, phone, message, resumeName: resume, timestamp }),
+    html: internalNotificationHtml({
+      name,
+      role,
+      email: replyTo,
+      phone,
+      message,
+      resumeName: resume,
+      timestamp,
+    }),
     ...(formattedAttachments.length ? { attachments: formattedAttachments } : {}),
   });
 
   if (!notifResult.ok) {
-    console.error("[send-email] notification failed:", notifResult.status, JSON.stringify(notifResult.data));
+    console.error(
+      "[send-email] notification failed:",
+      notifResult.status,
+      JSON.stringify(notifResult.data),
+    );
     res.writeHead(502, { "Content-Type": "application/json" });
-    res.end(JSON.stringify({ ok: false, error: `Email service error (${notifResult.status}): ${JSON.stringify(notifResult.data)}` }));
+    res.end(
+      JSON.stringify({
+        ok: false,
+        error: `Email service error (${notifResult.status}): ${JSON.stringify(notifResult.data)}`,
+      }),
+    );
     return;
   }
 
@@ -234,7 +260,12 @@ async function sendEmailHandler(req: IncomingMessage, res: ServerResponse) {
   })
     .then((r) => {
       if (r.ok) console.log("[send-email] confirmation sent →", r.data.id, "→", replyTo);
-      else console.warn("[send-email] confirmation skipped (domain restriction):", r.status, JSON.stringify(r.data));
+      else
+        console.warn(
+          "[send-email] confirmation skipped (domain restriction):",
+          r.status,
+          JSON.stringify(r.data),
+        );
     })
     .catch((e) => console.warn("[send-email] confirmation error:", e?.message));
 
@@ -243,7 +274,11 @@ async function sendEmailHandler(req: IncomingMessage, res: ServerResponse) {
 }
 
 function sendEmailPlugin(): Plugin {
-  const middleware: Connect.HandleFunction = async (req, res, next) => {
+  const middleware: Connect.HandleFunction = async (
+    req: IncomingMessage,
+    res: ServerResponse,
+    next: Connect.NextFunction,
+  ) => {
     if (req.method === "POST" && req.url === "/api/send-email") {
       try {
         await sendEmailHandler(req, res);

@@ -50,7 +50,8 @@ export default function Article2() {
           </h1>
 
           <p className="text-lg leading-relaxed text-muted-foreground font-medium">
-            While many organizations experiment with generic chatbots, leading enterprises are quiet quietly deploying autonomous AI agents that run real production operations.
+            While many organizations experiment with generic chatbots, leading enterprises are quiet
+            quietly deploying autonomous AI agents that run real production operations.
           </p>
 
           <div className="flex items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-sm">
@@ -59,7 +60,8 @@ export default function Article2() {
             </div>
             <div>
               <div className="flex items-center gap-1 text-xs font-bold text-foreground">
-                Srinithin Somasundaram <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
+                Srinithin Somasundaram{" "}
+                <CheckCircle2 className="h-3.5 w-3.5 fill-primary text-primary-foreground" />
               </div>
               <p className="text-xs text-muted-foreground">Founder & CEO, Yesp Corporation</p>
             </div>
@@ -88,32 +90,54 @@ export default function Article2() {
 
         <article className="prose prose-neutral dark:prose-invert max-w-none py-10 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p className="text-base text-foreground font-semibold">
-            Artificial Intelligence has reached a pivotal transition point. The era of novelty demos is giving way to hard operational requirements: Does your AI system reduce processing times, eliminate data errors, and lower cost-per-transaction?
+            Artificial Intelligence has reached a pivotal transition point. The era of novelty demos
+            is giving way to hard operational requirements: Does your AI system reduce processing
+            times, eliminate data errors, and lower cost-per-transaction?
           </p>
 
           <p>
-            According to <strong>Srinithin Somasundaram</strong>, Founder & CEO of Yesp Corporation, the difference between failed AI pilots and successful enterprise deployments lies in <em>task specificity</em>.
+            According to <strong>Srinithin Somasundaram</strong>, Founder & CEO of Yesp Corporation,
+            the difference between failed AI pilots and successful enterprise deployments lies in{" "}
+            <em>task specificity</em>.
           </p>
 
-          <h3 className="text-xl font-bold text-foreground pt-4">What Makes an Enterprise AI Agent "Practical"?</h3>
+          <h3 className="text-xl font-bold text-foreground pt-4">
+            What Makes an Enterprise AI Agent "Practical"?
+          </h3>
 
           <div className="rounded-2xl border border-border bg-secondary/50 p-6 my-6 space-y-3">
             <ul className="list-disc list-inside text-xs space-y-2 text-muted-foreground">
-              <li><strong>Deep API Integration:</strong> The agent does not just output text — it reads from internal databases, calls microservices, and updates ERP systems automatically.</li>
-              <li><strong>Deterministic Guardrails:</strong> Critical financial or compliance actions pass through strict validation before execution.</li>
-              <li><strong>Human-in-the-Loop Supervision:</strong> Complex edge cases are flagged directly to senior staff for approval.</li>
+              <li>
+                <strong>Deep API Integration:</strong> The agent does not just output text — it
+                reads from internal databases, calls microservices, and updates ERP systems
+                automatically.
+              </li>
+              <li>
+                <strong>Deterministic Guardrails:</strong> Critical financial or compliance actions
+                pass through strict validation before execution.
+              </li>
+              <li>
+                <strong>Human-in-the-Loop Supervision:</strong> Complex edge cases are flagged
+                directly to senior staff for approval.
+              </li>
             </ul>
           </div>
 
           <p>
-            At <strong>Yesp Corporation</strong>, we architect custom AI agent pipelines that handle document intelligence, automated customer dispatch, and supply chain forecasting for global enterprises.
+            At <strong>Yesp Corporation</strong>, we architect custom AI agent pipelines that handle
+            document intelligence, automated customer dispatch, and supply chain forecasting for
+            global enterprises.
           </p>
         </article>
 
         <section className="border-t border-border/60 pt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-bold text-foreground uppercase tracking-wider">Explore Enterprise AI Architecture</p>
-            <p className="text-xs text-muted-foreground mt-1">Contact Srinithin Somasundaram and the Yesp AI engineering team.</p>
+            <p className="text-xs font-bold text-foreground uppercase tracking-wider">
+              Explore Enterprise AI Architecture
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              Contact Srinithin Somasundaram and the Yesp AI engineering team.
+            </p>
           </div>
           <Link
             to="/contact"

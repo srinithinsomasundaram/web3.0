@@ -37,15 +37,39 @@ const capabilities = [
   { name: "Sales", icon: ShoppingCart, description: "Lead tracking, pipeline & order workflows" },
   { name: "Customers", icon: Users, description: "360° client management & support history" },
   { name: "Purchase", icon: Receipt, description: "Vendor POs, procurement & cost tracking" },
-  { name: "Inventory", icon: Boxes, description: "Stock control, batch tracking & multi-warehouse" },
+  {
+    name: "Inventory",
+    icon: Boxes,
+    description: "Stock control, batch tracking & multi-warehouse",
+  },
   { name: "Production", icon: Cpu, description: "Job cards, BOM, shop floor & capacity planning" },
-  { name: "Finance", icon: Building2, description: "Invoicing, ledger sync & operational cashflow" },
+  {
+    name: "Finance",
+    icon: Building2,
+    description: "Invoicing, ledger sync & operational cashflow",
+  },
   { name: "Employees", icon: UserCheck, description: "Attendance, payroll & team allocation" },
-  { name: "Projects", icon: FolderGit2, description: "Milestones, task tracking & resource planning" },
-  { name: "Approvals", icon: FileCheck2, description: "Custom multi-level authorization workflows" },
+  {
+    name: "Projects",
+    icon: FolderGit2,
+    description: "Milestones, task tracking & resource planning",
+  },
+  {
+    name: "Approvals",
+    icon: FileCheck2,
+    description: "Custom multi-level authorization workflows",
+  },
   { name: "Reports", icon: BarChart3, description: "Real-time executive dashboards & analytics" },
-  { name: "Automation", icon: Bot, description: "AI agents, automated alerts & background triggers" },
-  { name: "Integrations", icon: Zap, description: "Zero-latency connection to your existing tools" },
+  {
+    name: "Automation",
+    icon: Bot,
+    description: "AI agents, automated alerts & background triggers",
+  },
+  {
+    name: "Integrations",
+    icon: Zap,
+    description: "Zero-latency connection to your existing tools",
+  },
 ];
 
 const steps = [
@@ -130,7 +154,9 @@ export default function YespOnePage() {
 
     if (!name || !email || !details) {
       setStatus("error");
-      setStatusMsg("Please provide your name, email, and a brief description of your business needs.");
+      setStatusMsg(
+        "Please provide your name, email, and a brief description of your business needs.",
+      );
       return;
     }
 
@@ -163,7 +189,9 @@ export default function YespOnePage() {
       form.reset();
     } catch (err) {
       setStatus("error");
-      setStatusMsg(err instanceof Error ? err.message : "Failed to submit assessment. Please try again.");
+      setStatusMsg(
+        err instanceof Error ? err.message : "Failed to submit assessment. Please try again.",
+      );
     }
   }
 
@@ -243,8 +271,8 @@ export default function YespOnePage() {
               Not another off-the-shelf software.
             </p>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              <strong className="text-foreground">Yesp One</strong> is a flexible business technology service where we build your digital system
-              around your actual requirements.
+              <strong className="text-foreground">Yesp One</strong> is a flexible business
+              technology service where we build your digital system around your actual requirements.
             </p>
 
             <div className="mt-10 grid gap-6 sm:grid-cols-2">
@@ -254,8 +282,8 @@ export default function YespOnePage() {
                 </span>
                 <h3 className="mt-2 text-xl font-bold">Start with what you need today.</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Focus strictly on solving your immediate operational bottlenecks without paying for
-                  unused features or bloat.
+                  Focus strictly on solving your immediate operational bottlenecks without paying
+                  for unused features or bloat.
                 </p>
               </div>
 
@@ -265,8 +293,8 @@ export default function YespOnePage() {
                 </span>
                 <h3 className="mt-2 text-xl font-bold">Add what you need tomorrow.</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Expand smoothly as your operations grow. Add new modules, approvals, and AI automation
-                  whenever ready.
+                  Expand smoothly as your operations grow. Add new modules, approvals, and AI
+                  automation whenever ready.
                 </p>
               </div>
             </div>
@@ -284,7 +312,8 @@ export default function YespOnePage() {
                 How It Works
               </p>
               <p className="mt-4 text-muted-foreground">
-                A structured, 6-step lifecycle to transform manual operations into an automated core.
+                A structured, 6-step lifecycle to transform manual operations into an automated
+                core.
               </p>
             </div>
 
@@ -329,7 +358,8 @@ export default function YespOnePage() {
                 Your requirements. Your workflows. Your system.
               </p>
               <p className="mt-2 text-sm text-muted-foreground">
-                <strong className="text-foreground">Yesp One</strong> can bring different parts of your business together into one seamless ecosystem:
+                <strong className="text-foreground">Yesp One</strong> can bring different parts of
+                your business together into one seamless ecosystem:
               </p>
             </div>
 
@@ -471,7 +501,8 @@ export default function YespOnePage() {
                 <span className="text-3xl font-extrabold tracking-tight sm:text-5xl">?</span>
               </div>
               <p className="mt-4 text-muted-foreground">
-                Built ground-up to eliminate the risk, cost, and friction of traditional software projects.
+                Built ground-up to eliminate the risk, cost, and friction of traditional software
+                projects.
               </p>
             </div>
 
@@ -526,7 +557,11 @@ export default function YespOnePage() {
 
             <div className="mt-12 pt-8 border-t border-border/40 flex flex-col items-center justify-center gap-2">
               <div className="flex items-center justify-center">
-                <img src={yespOneLogo} alt="Yesp One Logo" className="h-10 sm:h-12 w-auto object-contain" />
+                <img
+                  src={yespOneLogo}
+                  alt="Yesp One Logo"
+                  className="h-10 sm:h-12 w-auto object-contain"
+                />
               </div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
                 Built around your business.
@@ -573,7 +608,8 @@ export default function YespOnePage() {
                 </div>
                 <h4 className="text-lg font-bold text-foreground">Assessment Received!</h4>
                 <p className="text-xs text-muted-foreground max-w-sm mx-auto leading-relaxed">
-                  Thank you. An enterprise solution engineer will analyze your requirements and reach out within 24 hours.
+                  Thank you. An enterprise solution engineer will analyze your requirements and
+                  reach out within 24 hours.
                 </p>
                 <button
                   type="button"
@@ -589,7 +625,9 @@ export default function YespOnePage() {
             ) : (
               <form onSubmit={handleAssessmentSubmit} className="mt-6 space-y-4 text-left">
                 <div>
-                  <label className="block text-xs font-bold text-foreground mb-1">Your Name *</label>
+                  <label className="block text-xs font-bold text-foreground mb-1">
+                    Your Name *
+                  </label>
                   <input
                     type="text"
                     name="name"
@@ -601,7 +639,9 @@ export default function YespOnePage() {
 
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div>
-                    <label className="block text-xs font-bold text-foreground mb-1">Work Email *</label>
+                    <label className="block text-xs font-bold text-foreground mb-1">
+                      Work Email *
+                    </label>
                     <input
                       type="email"
                       name="email"
@@ -611,7 +651,9 @@ export default function YespOnePage() {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-foreground mb-1">Phone / WhatsApp</label>
+                    <label className="block text-xs font-bold text-foreground mb-1">
+                      Phone / WhatsApp
+                    </label>
                     <input
                       type="tel"
                       name="phone"
@@ -622,7 +664,9 @@ export default function YespOnePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-foreground mb-1">Company / Organization</label>
+                  <label className="block text-xs font-bold text-foreground mb-1">
+                    Company / Organization
+                  </label>
                   <input
                     type="text"
                     name="company"
@@ -632,7 +676,9 @@ export default function YespOnePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-foreground mb-1">Starting Problem / Module Focus</label>
+                  <label className="block text-xs font-bold text-foreground mb-1">
+                    Starting Problem / Module Focus
+                  </label>
                   <select
                     name="focusArea"
                     value={selectedFocus}
@@ -641,7 +687,9 @@ export default function YespOnePage() {
                   >
                     <option value="Inventory Control">Inventory & Stock Control</option>
                     <option value="Sales & Pipeline">Sales & Customer Pipeline</option>
-                    <option value="Production & Shop Floor">Production & Shop Floor Planning</option>
+                    <option value="Production & Shop Floor">
+                      Production & Shop Floor Planning
+                    </option>
                     <option value="Purchase & Procurement">Purchase & PO Management</option>
                     <option value="Finance & Invoicing">Finance & Billing Automation</option>
                     <option value="Approvals & Workflows">Approvals & Workflow Triggers</option>
@@ -650,7 +698,9 @@ export default function YespOnePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-foreground mb-1">Describe Your Current Challenge *</label>
+                  <label className="block text-xs font-bold text-foreground mb-1">
+                    Describe Your Current Challenge *
+                  </label>
                   <textarea
                     name="details"
                     required

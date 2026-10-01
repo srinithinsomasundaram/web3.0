@@ -40,11 +40,7 @@ export function MakeBetterHappenLogo({
   };
 
   const textClasses =
-    theme === "light"
-      ? "text-slate-900"
-      : theme === "dark"
-      ? "text-white"
-      : "text-foreground";
+    theme === "light" ? "text-slate-900" : theme === "dark" ? "text-white" : "text-foreground";
 
   return (
     <div

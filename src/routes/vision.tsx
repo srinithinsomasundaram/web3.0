@@ -27,7 +27,9 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         className="flex w-full items-center justify-between gap-4 py-4 text-left text-sm font-bold text-foreground hover:text-primary transition-colors"
       >
         <span>{q}</span>
-        <ChevronDown className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
+        <ChevronDown
+          className={`h-4 w-4 text-primary shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+        />
       </button>
       {open && <p className="pb-5 text-xs sm:text-sm leading-relaxed text-muted-foreground">{a}</p>}
     </div>
@@ -99,10 +101,22 @@ const betterList = [
 
 const problems = [
   { from: '"Our sales process is messy."', to: "A connected, automated sales system." },
-  { from: '"Our teams do everything manually."', to: "AI and automation that handles repetitive work." },
-  { from: '"Our systems don\'t talk to each other."', to: "Integrated infrastructure with zero-latency data flow." },
-  { from: '"We need AI, but don\'t know where to start."', to: "A clear AI roadmap and the engineering to execute it." },
-  { from: '"We need to modernize our operations."', to: "Modern, scalable technology built around your process." },
+  {
+    from: '"Our teams do everything manually."',
+    to: "AI and automation that handles repetitive work.",
+  },
+  {
+    from: '"Our systems don\'t talk to each other."',
+    to: "Integrated infrastructure with zero-latency data flow.",
+  },
+  {
+    from: '"We need AI, but don\'t know where to start."',
+    to: "A clear AI roadmap and the engineering to execute it.",
+  },
+  {
+    from: '"We need to modernize our operations."',
+    to: "Modern, scalable technology built around your process.",
+  },
 ];
 
 const faqs = [
@@ -134,7 +148,8 @@ const faqs = [
 
 export default function VisionPage() {
   useSEO({
-    title: "Vision & Mission — Make Better Happen | Your Business Technology Partner | Yesp Corporation",
+    title:
+      "Vision & Mission — Make Better Happen | Your Business Technology Partner | Yesp Corporation",
     description:
       "Yesp Corporation's vision: Make Better Happen. We are Your Business Technology Partner — building software, AI, automation and growth systems around your business. Strategy → Technology → AI → Growth.",
     keywords:
@@ -167,7 +182,15 @@ export default function VisionPage() {
           jobTitle: "Founder & CEO",
           url: "https://yespstudio.com/founder",
         },
-        areaServed: ["India", "United Kingdom", "United States", "UAE", "Australia", "Singapore", "Worldwide"],
+        areaServed: [
+          "India",
+          "United Kingdom",
+          "United States",
+          "UAE",
+          "Australia",
+          "Singapore",
+          "Worldwide",
+        ],
         sameAs: [
           "https://www.linkedin.com/company/yespstudio",
           "https://www.instagram.com/yespstudio",
@@ -178,7 +201,12 @@ export default function VisionPage() {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://yespstudio.com" },
-          { "@type": "ListItem", position: 2, name: "Vision & Mission", item: "https://yespstudio.com/vision" },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Vision & Mission",
+            item: "https://yespstudio.com/vision",
+          },
         ],
       },
       {
@@ -197,7 +225,6 @@ export default function VisionPage() {
     <div className="min-h-screen bg-background text-foreground font-sans">
       <SiteHeader />
       <main className="overflow-x-hidden">
-
         {/* ── Hero ─────────────────────────────────────────────────────── */}
         <section className="relative overflow-hidden border-b border-border/60 py-16 sm:py-28">
           <div className="pointer-events-none absolute -right-40 -top-40 h-[44rem] w-[44rem] rounded-full bg-primary/10 blur-3xl" />
@@ -208,15 +235,15 @@ export default function VisionPage() {
               Vision &amp; Mission
             </div>
             <h1 className="max-w-4xl text-4xl font-extrabold leading-tight sm:text-6xl md:text-7xl">
-              Make{" "}
-              <span className="text-gradient-brand">Better</span>{" "}
-              Happen.
+              Make <span className="text-gradient-brand">Better</span> Happen.
             </h1>
             <p className="mt-5 max-w-xl text-base sm:text-lg font-semibold text-muted-foreground">
               Your Business Technology Partner.
             </p>
             <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-muted-foreground">
-              Businesses come to Yesp with problems. We understand the business, design the technology, build it, integrate it, automate it — and keep improving it. Yesp becomes the technology team behind the business.
+              Businesses come to Yesp with problems. We understand the business, design the
+              technology, build it, integrate it, automate it — and keep improving it. Yesp becomes
+              the technology team behind the business.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <a
@@ -251,7 +278,8 @@ export default function VisionPage() {
                   Make better business possible through technology.
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  A world where every business has the technology partner to move faster, think smarter, and scale further — without limits.
+                  A world where every business has the technology partner to move faster, think
+                  smarter, and scale further — without limits.
                 </p>
               </div>
             </div>
@@ -267,7 +295,9 @@ export default function VisionPage() {
                   We partner with businesses to make better happen.
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  By turning complex challenges into simple, intelligent and scalable technology solutions — through software, AI, automation and digital systems built around the business.
+                  By turning complex challenges into simple, intelligent and scalable technology
+                  solutions — through software, AI, automation and digital systems built around the
+                  business.
                 </p>
               </div>
             </div>
@@ -275,13 +305,16 @@ export default function VisionPage() {
 
           {/* Positioning line */}
           <div className="mt-6 rounded-3xl border border-primary/20 bg-primary/5 p-8 sm:p-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">Brand Philosophy</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+              Brand Philosophy
+            </p>
             <blockquote className="text-xl sm:text-2xl md:text-3xl font-extrabold text-foreground leading-snug">
               "Build technology around your business —<br className="hidden sm:inline" />
               not businesses around technology."
             </blockquote>
             <p className="mt-4 text-sm text-muted-foreground max-w-xl">
-              That single belief separates Yesp from every generic software vendor, IT outsourcer, and platform company. We start with the business. The technology follows.
+              That single belief separates Yesp from every generic software vendor, IT outsourcer,
+              and platform company. We start with the business. The technology follows.
             </p>
           </div>
         </section>
@@ -289,7 +322,9 @@ export default function VisionPage() {
         {/* ── The Better Manifesto ─────────────────────────────────────── */}
         <section className="border-y border-border/60 bg-secondary/20 py-16 sm:py-24">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">The Manifesto</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+              The Manifesto
+            </p>
             <h2 className="text-3xl sm:text-4xl font-extrabold mb-12 max-w-lg">
               Better is the only direction that matters.
             </h2>
@@ -310,10 +345,15 @@ export default function VisionPage() {
 
         {/* ── Problem → Yesp → Outcome ─────────────────────────────────── */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">How It Works</p>
-          <h2 className="text-2xl sm:text-3xl font-bold mb-3">Businesses come to Yesp with problems.</h2>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+            How It Works
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-3">
+            Businesses come to Yesp with problems.
+          </h2>
           <p className="text-sm text-muted-foreground mb-10 max-w-xl">
-            We don't wait for a spec document. We understand the business, find what can be better, and build the technology to make it happen.
+            We don't wait for a spec document. We understand the business, find what can be better,
+            and build the technology to make it happen.
           </p>
           <div className="space-y-3">
             {problems.map(({ from, to }) => (
@@ -321,7 +361,9 @@ export default function VisionPage() {
                 key={from}
                 className="grid gap-4 rounded-2xl border border-border bg-card p-5 sm:p-6 shadow-sm sm:grid-cols-[1fr_auto_1fr] sm:items-center"
               >
-                <p className="text-xs sm:text-sm font-semibold text-muted-foreground italic">{from}</p>
+                <p className="text-xs sm:text-sm font-semibold text-muted-foreground italic">
+                  {from}
+                </p>
                 <div className="flex items-center gap-2 justify-center">
                   <div className="h-px w-6 bg-primary/40 hidden sm:block" />
                   <ArrowRight className="h-4 w-4 text-primary shrink-0" />
@@ -339,21 +381,31 @@ export default function VisionPage() {
         {/* ── 4 Capabilities ───────────────────────────────────────────── */}
         <section className="border-t border-border/60 bg-secondary/20 py-16 sm:py-24">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">The Model</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+              The Model
+            </p>
             <h2 className="text-2xl sm:text-3xl font-bold mb-3">Four capabilities. One partner.</h2>
             <p className="text-sm text-muted-foreground mb-12 max-w-xl">
-              Strategy → Technology → AI → Growth. Everything a business needs from a technology partner — in a single engagement model.
+              Strategy → Technology → AI → Growth. Everything a business needs from a technology
+              partner — in a single engagement model.
             </p>
             <div className="grid gap-5 sm:grid-cols-2">
               {capabilities.map(({ num, name, icon: Icon, headline, desc, items }) => (
-                <div key={num} className="rounded-3xl border border-border bg-card p-7 sm:p-8 shadow-card">
+                <div
+                  key={num}
+                  className="rounded-3xl border border-border bg-card p-7 sm:p-8 shadow-card"
+                >
                   <div className="flex items-start gap-4 mb-5">
                     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary/10">
                       <Icon className="h-6 w-6 text-primary" />
                     </div>
                     <div>
-                      <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-primary">{num} — {name}</p>
-                      <p className="text-lg font-extrabold text-foreground leading-snug mt-0.5">{headline}</p>
+                      <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-primary">
+                        {num} — {name}
+                      </p>
+                      <p className="text-lg font-extrabold text-foreground leading-snug mt-0.5">
+                        {headline}
+                      </p>
                     </div>
                   </div>
                   <p className="text-sm leading-relaxed text-muted-foreground mb-5">{desc}</p>
@@ -369,7 +421,9 @@ export default function VisionPage() {
               ))}
             </div>
             <div className="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-6 sm:p-8">
-              <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">The throughline</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+                The throughline
+              </p>
               <div className="flex flex-wrap items-center gap-3 text-sm font-bold text-foreground">
                 {["Advise", "Build", "Automate", "Grow"].map((s, i, arr) => (
                   <span key={s} className="flex items-center gap-3">
@@ -379,7 +433,8 @@ export default function VisionPage() {
                 ))}
               </div>
               <p className="mt-3 text-xs text-muted-foreground">
-                A closed loop — not a one-off project. Yesp stays as the technology partner through every stage of business growth.
+                A closed loop — not a one-off project. Yesp stays as the technology partner through
+                every stage of business growth.
               </p>
             </div>
           </div>
@@ -389,10 +444,16 @@ export default function VisionPage() {
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24">
           <div className="grid gap-8 md:grid-cols-2 md:items-center">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">Who we work with</p>
-              <h2 className="text-2xl sm:text-3xl font-bold mb-4">Businesses ready to be better.</h2>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
+                Who we work with
+              </p>
+              <h2 className="text-2xl sm:text-3xl font-bold mb-4">
+                Businesses ready to be better.
+              </h2>
               <p className="text-sm leading-relaxed text-muted-foreground mb-6">
-                Yesp partners with established businesses — typically mid-market and above — that are ready to use technology seriously. Not to experiment. Not to tick a box. To genuinely make their operations, systems and outcomes better.
+                Yesp partners with established businesses — typically mid-market and above — that
+                are ready to use technology seriously. Not to experiment. Not to tick a box. To
+                genuinely make their operations, systems and outcomes better.
               </p>
               <div className="space-y-3">
                 {[
@@ -412,19 +473,35 @@ export default function VisionPage() {
             </div>
             <div className="space-y-4">
               <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
-                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-2">Positioning</p>
-                <p className="text-lg font-extrabold text-foreground">Your Business Technology Partner</p>
-                <p className="text-xs text-muted-foreground mt-1">Not a vendor. Not an agency. A partner accountable for outcomes.</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-2">
+                  Positioning
+                </p>
+                <p className="text-lg font-extrabold text-foreground">
+                  Your Business Technology Partner
+                </p>
+                <p className="text-xs text-muted-foreground mt-1">
+                  Not a vendor. Not an agency. A partner accountable for outcomes.
+                </p>
               </div>
               <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
-                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-2">Tagline</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-2">
+                  Tagline
+                </p>
                 <p className="text-lg font-extrabold text-foreground">Make Better Happen.</p>
-                <p className="text-xs text-muted-foreground mt-1">Better systems. Better decisions. Better outcomes.</p>
+                <p className="text-xs text-muted-foreground mt-1">
+                  Better systems. Better decisions. Better outcomes.
+                </p>
               </div>
               <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
-                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-2">Markets</p>
-                <p className="text-sm font-bold text-foreground">India · UK · USA · UAE · Australia · Singapore</p>
-                <p className="text-xs text-muted-foreground mt-1">Global delivery. Local understanding.</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-2">
+                  Markets
+                </p>
+                <p className="text-sm font-bold text-foreground">
+                  India · UK · USA · UAE · Australia · Singapore
+                </p>
+                <p className="text-xs text-muted-foreground mt-1">
+                  Global delivery. Local understanding.
+                </p>
               </div>
             </div>
           </div>
@@ -473,12 +550,16 @@ export default function VisionPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="flex flex-col items-start gap-6 rounded-3xl bg-brand p-8 sm:p-12 text-primary-foreground md:flex-row md:items-center md:justify-between">
               <div className="max-w-xl space-y-3">
-                <p className="text-xs font-bold uppercase tracking-widest opacity-80">Make Better Happen</p>
+                <p className="text-xs font-bold uppercase tracking-widest opacity-80">
+                  Make Better Happen
+                </p>
                 <h2 className="text-2xl font-extrabold sm:text-3xl">
                   Ready to become a better business?
                 </h2>
                 <p className="text-sm opacity-90 leading-relaxed">
-                  Book a discovery call with the Yesp Corporation team. We'll start with the business — understand where it is, where it needs to go, and what technology needs to exist for that to happen.
+                  Book a discovery call with the Yesp Corporation team. We'll start with the
+                  business — understand where it is, where it needs to go, and what technology needs
+                  to exist for that to happen.
                 </p>
               </div>
               <a
@@ -492,7 +573,6 @@ export default function VisionPage() {
             </div>
           </div>
         </section>
-
       </main>
       <SiteFooter />
     </div>
