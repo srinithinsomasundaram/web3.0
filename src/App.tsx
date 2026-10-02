@@ -39,6 +39,8 @@ import CookiesPage from "./routes/cookies";
 import SitelinksPage from "./routes/sitelinks";
 import SapPage from "./routes/sap-page";
 import { allSapPages } from "./lib/sap-pages";
+import UrpassPage from "./routes/urpass-page";
+import { allUrpassPages } from "./lib/urpass-pages";
 
 import { CookieConsent } from "./components/site/CookieConsent";
 import { FloatingSloganTag } from "./components/site/FloatingSloganTag";
@@ -86,6 +88,21 @@ export default function App() {
         })}
         <Route path="/sap-consulting" element={<SapPage />} />
         <Route path="/sap-consulting/" element={<SapPage />} />
+        {/* UrPass event technology pages */}
+        {allUrpassPages.flatMap((page) => {
+          const pathSet = new Set<string>();
+          pathSet.add(page.path);
+          pathSet.add(page.path.replace(/\/$/, ""));
+          if (page.aliases) {
+            page.aliases.forEach((alias) => {
+              pathSet.add(alias);
+              pathSet.add(alias.replace(/\/$/, ""));
+            });
+          }
+          return Array.from(pathSet).map((p) => (
+            <Route key={p} path={p} element={<UrpassPage />} />
+          ));
+        })}
         <Route path="/services/:slug" element={<ServiceDetailPage />} />
 
         {/* Yesp Accounts */}

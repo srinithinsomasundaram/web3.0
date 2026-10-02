@@ -13,6 +13,24 @@ export function SiteHeader() {
   const { pathname } = useLocation();
 
   const isSapActive = pathname.startsWith("/sap-") || pathname.includes("/industries/sap-");
+  const isUrpassActive =
+    pathname === "/urpass" ||
+    pathname.startsWith("/urpass/") ||
+    pathname.includes("event-") ||
+    pathname.includes("conference-") ||
+    pathname.includes("exhibition-") ||
+    pathname.includes("college-event") ||
+    pathname.includes("university-event") ||
+    pathname.includes("qr-code-event") ||
+    pathname.includes("multi-gate") ||
+    pathname.includes("white-label-event") ||
+    pathname.includes("large-scale-event") ||
+    pathname.includes("corporate-event");
+  const headerCta = isUrpassActive
+    ? "Talk to Event Technology Team"
+    : isSapActive
+      ? "Talk to SAP Team"
+      : "Book a Call";
 
   // Close dropdown on outside click
   useEffect(() => {
@@ -120,7 +138,7 @@ export function SiteHeader() {
             rel="noreferrer"
             className="shrink-0 rounded-full bg-brand px-3 py-1.5 text-[0.72rem] font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-5 sm:py-2.5 sm:text-xs"
           >
-            Talk to SAP Team
+            {headerCta}
           </a>
 
           {/* Profile Icon with Dropdown */}

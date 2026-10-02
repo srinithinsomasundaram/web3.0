@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { allSapPages, generateSapSchemas } from "../src/lib/sap-pages";
+import { allUrpassPages } from "../src/lib/urpass-pages";
 import { bookingUrl } from "../src/lib/links";
 
 const ROOT_DIR = process.cwd();
@@ -829,7 +830,13 @@ function updateSitemap() {
     };
   });
 
-  const allUrls = [...corporateUrls, ...sapUrls];
+  const urpassUrls = allUrpassPages.map((page) => ({
+    loc: `https://yespstudio.com${page.path}`,
+    priority: page.path === "/urpass/" ? "0.92" : "0.88",
+    changefreq: "weekly",
+  }));
+
+  const allUrls = [...corporateUrls, ...sapUrls, ...urpassUrls];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
@@ -850,7 +857,7 @@ ${allUrls
     fs.writeFileSync(distSitemapPath, xml, "utf-8");
   }
   console.log(
-    `[prerender-sap] Updated sitemap with ${allUrls.length} total URLs (${allSapPages.length} SAP URLs)`,
+    `[prerender-sap] Updated sitemap with ${allUrls.length} total URLs (${allSapPages.length} SAP URLs, ${allUrpassPages.length} UrPass URLs)`,
   );
 }
 

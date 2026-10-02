@@ -137,6 +137,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link to="/urpass/" className="hover:opacity-100 transition-opacity">
+                  UrPass Event Technology
+                </Link>
+              </li>
+              <li>
                 <Link
                   to="/services/ai-voice-agents"
                   className="hover:opacity-100 transition-opacity"
