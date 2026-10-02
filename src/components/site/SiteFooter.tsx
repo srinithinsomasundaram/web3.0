@@ -522,261 +522,163 @@ export function SiteFooter() {
                 SAP Practice &amp; Solutions
               </p>
               <p className="text-xs text-white/70 mt-0.5">
-                Senior-led SAP consulting across procurement, finance, sales, and system
-                integrations.
+                Enterprise SAP consulting across S/4HANA, BTP, integration, AMS and industry
+                transformation.
               </p>
             </div>
             <Link
               to="/sap-consulting-india/"
               className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-white transition-colors"
             >
-              <span>Explore 35 Revenue-Focused SAP Pages</span>
+              <span>Explore 25 Enterprise SAP Pages</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </Link>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs text-white/70 pt-2">
             <div className="space-y-1.5">
               <p className="font-bold text-white text-[11px] uppercase tracking-wider">
-                SAP Procurement
+                S/4HANA
               </p>
               <ul className="space-y-1">
                 <li>
-                  <Link
-                    to="/sap-procurement-consulting-india"
-                    className="hover:text-white transition-colors"
-                  >
-                    SAP Procurement Consulting
+                  <Link to="/sap-s4hana-consulting-india/" className="hover:text-white transition-colors">
+                    S/4HANA Consulting
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-source-to-pay-consulting"
-                    className="hover:text-white transition-colors"
-                  >
-                    Source to Pay Consulting
+                  <Link to="/sap-s4hana-implementation-india/" className="hover:text-white transition-colors">
+                    S/4HANA Implementation
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-purchase-management-consulting"
-                    className="hover:text-white transition-colors"
-                  >
-                    Purchase Management
+                  <Link to="/ecc-to-s4hana-migration-india/" className="hover:text-white transition-colors">
+                    ECC to S/4HANA Migration
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-procurement-process-automation"
-                    className="hover:text-white transition-colors"
-                  >
-                    Procurement Automation
+                  <Link to="/sap-s4hana-readiness-assessment/" className="hover:text-white transition-colors">
+                    Readiness Assessment
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-purchase-order-automation"
-                    className="hover:text-white transition-colors"
-                  >
-                    Purchase Order Automation
+                  <Link to="/sap-implementation-services-india/" className="hover:text-white transition-colors">
+                    SAP Implementation
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-procurement-integration-services"
-                    className="hover:text-white transition-colors"
-                  >
-                    Procurement Integration
+                  <Link to="/sap-cloud-erp-consulting/" className="hover:text-white transition-colors">
+                    Cloud ERP Consulting
                   </Link>
                 </li>
               </ul>
             </div>
             <div className="space-y-1.5">
               <p className="font-bold text-white text-[11px] uppercase tracking-wider">
-                SAP Finance
+                BTP &amp; Integration
               </p>
               <ul className="space-y-1">
                 <li>
-                  <Link
-                    to="/sap-finance-consulting-india"
-                    className="hover:text-white transition-colors"
-                  >
-                    SAP Finance Consulting
+                  <Link to="/sap-btp-consulting-india/" className="hover:text-white transition-colors">
+                    SAP BTP Consulting
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-finance-transformation-services"
-                    className="hover:text-white transition-colors"
-                  >
-                    Finance Transformation
+                  <Link to="/sap-integration-suite-consulting/" className="hover:text-white transition-colors">
+                    Integration Suite
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-accounting-automation"
-                    className="hover:text-white transition-colors"
-                  >
-                    Accounting Automation
+                  <Link to="/sap-clean-core-consulting/" className="hover:text-white transition-colors">
+                    Clean Core
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-finance-process-automation"
-                    className="hover:text-white transition-colors"
-                  >
-                    Finance Process Automation
+                  <Link to="/sap-api-integration-services/" className="hover:text-white transition-colors">
+                    API Integration
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-finance-integration-services"
-                    className="hover:text-white transition-colors"
-                  >
-                    Financial Integration APIs
+                  <Link to="/sap-fiori-development-services/" className="hover:text-white transition-colors">
+                    Fiori Development
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-s4hana-finance-consulting"
-                    className="hover:text-white transition-colors"
-                  >
-                    S/4HANA Finance Consulting
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div className="space-y-1.5">
-              <p className="font-bold text-white text-[11px] uppercase tracking-wider">SAP Sales</p>
-              <ul className="space-y-1">
-                <li>
-                  <Link
-                    to="/sap-sales-consulting-india"
-                    className="hover:text-white transition-colors"
-                  >
-                    SAP Sales Consulting
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/sap-order-to-cash-consulting"
-                    className="hover:text-white transition-colors"
-                  >
-                    Order to Cash Consulting
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/sap-sales-process-automation"
-                    className="hover:text-white transition-colors"
-                  >
-                    Sales Process Automation
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/sap-order-management-consulting"
-                    className="hover:text-white transition-colors"
-                  >
-                    Order Management &amp; Portals
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/sap-sales-order-automation"
-                    className="hover:text-white transition-colors"
-                  >
-                    Sales Order Automation
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/sap-sales-integration-services"
-                    className="hover:text-white transition-colors"
-                  >
-                    Sales Integration APIs
+                  <Link to="/sap-abap-cloud-development/" className="hover:text-white transition-colors">
+                    ABAP Cloud
                   </Link>
                 </li>
               </ul>
             </div>
             <div className="space-y-1.5">
               <p className="font-bold text-white text-[11px] uppercase tracking-wider">
-                SAP Integration &amp; Hubs
+                AMS &amp; Cloud
               </p>
               <ul className="space-y-1">
                 <li>
-                  <Link
-                    to="/sap-integration-services-india"
-                    className="hover:text-white transition-colors"
-                  >
-                    SAP Integration Services
+                  <Link to="/sap-ams-support-india/" className="hover:text-white transition-colors">
+                    SAP AMS Support
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-api-integration-services"
-                    className="hover:text-white transition-colors"
-                  >
-                    API Integration Services
+                  <Link to="/sap-managed-services-india/" className="hover:text-white transition-colors">
+                    Managed Services
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-btp-integration-services"
-                    className="hover:text-white transition-colors"
-                  >
-                    BTP Integration Services
+                  <Link to="/sap-l1-l2-l3-support/" className="hover:text-white transition-colors">
+                    L1/L2/L3 Support
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-integration-suite-consulting"
-                    className="hover:text-white transition-colors"
-                  >
-                    Integration Suite Consulting
+                  <Link to="/sap-basis-support-services/" className="hover:text-white transition-colors">
+                    Basis Support
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    to="/sap-custom-application-development"
-                    className="hover:text-white transition-colors"
-                  >
-                    Custom App Development
+                  <Link to="/rise-with-sap-consulting-india/" className="hover:text-white transition-colors">
+                    RISE with SAP
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/grow-with-sap-consulting-india/" className="hover:text-white transition-colors">
+                    GROW with SAP
+                  </Link>
+                </li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">
+                Industries
+              </p>
+              <ul className="space-y-1">
+                <li>
+                  <Link to="/sap-manufacturing-consulting-india/" className="hover:text-white transition-colors">
+                    Manufacturing
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/sap-supply-chain-consulting-india/" className="hover:text-white transition-colors">
+                    Supply Chain
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/sap-integration-consulting-india/" className="hover:text-white transition-colors">
+                    Third-Party Integration
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/sap-cpi-consulting-india/" className="hover:text-white transition-colors">
+                    SAP CPI
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/sap-btp-implementation-services/" className="hover:text-white transition-colors">
+                    BTP Implementation
                   </Link>
                 </li>
                 <li className="pt-1 text-[11px] text-white/90">
-                  <Link
-                    to="/sap-consulting-company-bangalore"
-                    className="hover:text-white transition-colors"
-                  >
-                    Bangalore
-                  </Link>{" "}
-                  ·{" "}
-                  <Link
-                    to="/sap-consulting-company-coimbatore"
-                    className="hover:text-white transition-colors"
-                  >
-                    Coimbatore
-                  </Link>{" "}
-                  ·{" "}
-                  <Link
-                    to="/sap-consulting-company-chennai"
-                    className="hover:text-white transition-colors"
-                  >
-                    Chennai
-                  </Link>{" "}
-                  ·{" "}
-                  <Link
-                    to="/uae/sap-consulting-company"
-                    className="hover:text-white transition-colors"
-                  >
-                    UAE
-                  </Link>{" "}
-                  ·{" "}
-                  <Link
-                    to="/uk/sap-consulting-company"
-                    className="hover:text-white transition-colors"
-                  >
-                    UK
+                  <Link to="/sitelinks" className="hover:text-white transition-colors">
+                    View full SAP page directory
                   </Link>
                 </li>
               </ul>

@@ -222,7 +222,7 @@ export default function Index() {
                   Explore SAP Services <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
-                  to="/sap-btp-consulting/"
+                  to="/sap-btp-consulting-india/"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-xs font-bold text-foreground transition-colors hover:bg-secondary sm:text-sm"
                 >
                   Discuss an Integration
@@ -240,24 +240,24 @@ export default function Index() {
               {(
                 [
                   [
-                    "SAP Procurement",
-                    "Optimize sourcing, purchasing, vendor processes and procure-to-pay.",
-                    "/sap-procurement-consulting-india",
+                    "SAP S/4HANA",
+                    "Plan implementation, ECC migration, readiness and clean-core transformation.",
+                    "/sap-s4hana-consulting-india/",
                   ],
                   [
-                    "SAP Finance",
-                    "Improve accounting, reporting, reconciliations and financial processes.",
-                    "/sap-finance-consulting-india",
+                    "SAP BTP",
+                    "Build Integration Suite, APIs, extensions, Fiori apps and clean-core workflows.",
+                    "/sap-btp-consulting-india/",
                   ],
                   [
-                    "SAP Sales",
-                    "Streamline quotations, orders, deliveries and billing visibility.",
-                    "/sap-sales-consulting-india",
+                    "SAP AMS",
+                    "Operate SAP with L1/L2/L3 support, managed services and performance improvement.",
+                    "/sap-ams-support-india/",
                   ],
                   [
-                    "SAP Integration",
-                    "Connect SAP with CRMs, portals, apps, APIs and third-party systems.",
-                    "/sap-integration-services-india",
+                    "SAP Manufacturing",
+                    "Connect production, procurement, inventory, quality, warehouse and plant systems.",
+                    "/sap-manufacturing-consulting-india/",
                   ],
                 ] as const
               ).map(([title, text, url]) => (

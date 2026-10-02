@@ -1,10 +1,5 @@
 import { SapPageData } from "./sap-data/types";
-import { corePages } from "./sap-data/core-pages";
-import { procurementPages } from "./sap-data/procurement-pages";
-import { financePages } from "./sap-data/finance-pages";
-import { salesPages } from "./sap-data/sales-pages";
-import { integrationPages } from "./sap-data/integration-pages";
-import { geoPages } from "./sap-data/geo-pages";
+import { enterpriseSapPages } from "./sap-data/enterprise-pages";
 
 export * from "./sap-data/types";
 
@@ -14,22 +9,10 @@ export interface SapPageGroup {
   pages: SapPageData[];
 }
 
-// The complete 35 revenue-focused SEO + GEO architecture locked to 4 services:
-// 1. SAP Procurement — Source-to-Pay & Purchase Management
-// 2. SAP Finance — Finance & Accounting Transformation
-// 3. SAP Sales — Order-to-Cash & Sales Operations
-// 4. SAP Integration — Integration, APIs, Automation & Custom Apps
-// plus Core India Pillars and Local/International Hubs
-export const allSapPages: SapPageData[] = [
-  ...corePages,
-  ...procurementPages,
-  ...financePages,
-  ...salesPages,
-  ...integrationPages,
-  ...geoPages,
-];
+// Enterprise SAP authority hub and first 25 high-intent SEO/GEO pages.
+export const allSapPages: SapPageData[] = enterpriseSapPages;
 
-// The 10 priority commercial pages to publish and push hardest
+// The 15 money pages to publish and push hardest.
 export const prioritySapPages = allSapPages
   .filter((p) => p.isPriorityPillar && p.priorityRank !== undefined)
   .sort((a, b) => (a.priorityRank || 99) - (b.priorityRank || 99));

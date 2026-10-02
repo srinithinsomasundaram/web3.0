@@ -113,14 +113,14 @@ export function SiteHeader() {
           {/* Clean Inline Search Bar */}
           <SiteInlineSearch />
 
-          {/* Book a Call CTA */}
+          {/* Enterprise CTA */}
           <a
             href={bookingUrl}
             target="_blank"
             rel="noreferrer"
             className="shrink-0 rounded-full bg-brand px-3 py-1.5 text-[0.72rem] font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-5 sm:py-2.5 sm:text-xs"
           >
-            Book a Call
+            Talk to SAP Team
           </a>
 
           {/* Profile Icon with Dropdown */}

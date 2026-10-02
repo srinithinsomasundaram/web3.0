@@ -169,13 +169,13 @@ export default function SapPage() {
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
               >
                 <Calendar className="h-4 w-4" />
-                {page.cta.primaryCtaText || "Book SAP Consultation"}
+                {page.cta.primaryCtaText || "Discuss Your SAP Requirement"}
               </a>
               <a
                 href="#assessment"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:px-7 sm:py-4 sm:text-sm shadow-sm"
               >
-                {page.cta.secondaryCtaText || "Discuss Your SAP Requirement"}{" "}
+                {page.cta.secondaryCtaText || "Request an SAP Assessment"}{" "}
                 <ArrowRight className="h-4 w-4" />
               </a>
             </div>
@@ -712,9 +712,9 @@ export default function SapPage() {
                   Get a Free SAP Process &amp; Integration Assessment
                 </h2>
                 <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  Tell us what you're trying to improve, automate, or integrate. Our senior
-                  enterprise architects will review your landscape and blueprint an actionable
-                  implementation roadmap within 48 hours.
+                  Tell us about your SAP landscape, transformation goals, integration needs, or
+                  support requirements. Our team will review your requirement and recommend the
+                  right engagement approach.
                 </p>
 
                 <div className="space-y-3.5 pt-2">
@@ -884,7 +884,7 @@ export default function SapPage() {
                       type="submit"
                       className="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm"
                     >
-                      <Send className="h-4 w-4" /> Request Free Assessment
+                      <Send className="h-4 w-4" /> Request SAP Consultation
                     </button>
                     <a
                       href={bookingUrl}
@@ -893,7 +893,7 @@ export default function SapPage() {
                       className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-border bg-secondary/80 px-5 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:text-sm"
                     >
                       <Calendar className="h-4 w-4 text-primary" />
-                      Book Consultation
+                      Talk to SAP Team
                     </a>
                   </div>
                 </form>
@@ -927,13 +927,15 @@ export default function SapPage() {
             <div className="relative overflow-hidden rounded-3xl bg-brand p-8 text-primary-foreground shadow-elevated sm:p-12 md:p-14">
               <div className="relative z-10 max-w-2xl space-y-3">
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
-                  <Calendar className="h-3.5 w-3.5" /> High-Value Consultation
+                  <Calendar className="h-3.5 w-3.5" /> SAP Initiative Planning
                 </span>
                 <h2 className="text-2xl font-extrabold leading-tight sm:text-4xl">
-                  {page.cta.leadMagnetTitle}
+                  Planning an SAP initiative?
                 </h2>
                 <p className="text-xs leading-relaxed opacity-95 sm:text-base">
-                  {page.cta.leadMagnetSubtitle}
+                  Share your current SAP environment, business goals and expected timeline. Yesp can
+                  help evaluate the right approach for implementation, migration, integration or
+                  ongoing SAP support.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 pt-4">
@@ -950,7 +952,7 @@ export default function SapPage() {
                     className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-xs font-bold text-primary-foreground transition-colors hover:bg-white/20 sm:px-7 sm:py-4 sm:text-sm"
                   >
                     <Calendar className="h-4 w-4" />
-                    Book a 30-Minute SAP Consultation
+                    Talk to SAP Team
                   </a>
                 </div>
 

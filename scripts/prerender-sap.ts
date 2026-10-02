@@ -46,7 +46,7 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
           </nav>
           <div class="flex items-center gap-3">
             <a href="${bookingUrl}" target="_blank" rel="noreferrer" class="hidden sm:inline-flex items-center justify-center rounded-full bg-brand px-4 py-2 text-xs font-bold text-primary-foreground shadow-sm hover:opacity-95 transition-opacity">
-              ${escapeHtml(page.cta.primaryCtaText || "Book SAP Consultation")}
+              Talk to SAP Team
             </a>
           </div>
         </div>
@@ -105,13 +105,13 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
                 rel="noreferrer"
                 class="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
               >
-                ${escapeHtml(page.cta.primaryCtaText || "Book SAP Consultation")}
+                ${escapeHtml(page.cta.primaryCtaText || "Discuss Your SAP Requirement")}
               </a>
               <a
                 href="#assessment"
                 class="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:px-7 sm:py-4 sm:text-sm shadow-sm"
               >
-                ${escapeHtml(page.cta.secondaryCtaText || "Discuss Your SAP Requirement")}
+                ${escapeHtml(page.cta.secondaryCtaText || "Request an SAP Assessment")}
               </a>
             </div>
 
@@ -568,7 +568,7 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
                   Get a Free SAP Process &amp; Integration Assessment
                 </h2>
                 <p class="text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  Tell us what you're trying to improve, automate, or integrate. Our senior enterprise architects will review your landscape and blueprint an actionable implementation roadmap within 48 hours.
+                  Tell us about your SAP landscape, transformation goals, integration needs, or support requirements. Our team will review your requirement and recommend the right engagement approach.
                 </p>
                 <div class="space-y-3.5 pt-2 text-xs text-muted-foreground">
                   <div>• <strong>Clean Core &amp; Custom Code Audit:</strong> Identify obsolete Z-code and user exits.</div>
@@ -595,7 +595,7 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
                   </div>
                   <div class="pt-2 flex flex-col sm:flex-row items-center gap-3">
                     <a href="${bookingUrl}" target="_blank" rel="noreferrer" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated">
-                      Book Live Architecture Consultation
+                      Request SAP Consultation
                     </a>
                   </div>
                 </div>
@@ -638,13 +638,13 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
             <div class="relative overflow-hidden rounded-3xl bg-brand p-8 text-primary-foreground shadow-elevated sm:p-12 md:p-14">
               <div class="relative z-10 max-w-2xl space-y-3">
                 <span class="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
-                  High-Value Consultation
+                  SAP Initiative Planning
                 </span>
                 <h2 class="text-2xl font-extrabold leading-tight sm:text-4xl">
-                  ${escapeHtml(page.cta.leadMagnetTitle)}
+                  Planning an SAP initiative?
                 </h2>
                 <p class="text-xs leading-relaxed opacity-95 sm:text-base">
-                  ${escapeHtml(page.cta.leadMagnetSubtitle)}
+                  Share your current SAP environment, business goals and expected timeline. Yesp can help evaluate the right approach for implementation, migration, integration or ongoing SAP support.
                 </p>
 
                 <div class="flex flex-wrap items-center gap-3 pt-4">
@@ -654,13 +654,13 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
                     rel="noreferrer"
                     class="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-3.5 text-xs font-extrabold text-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:px-8 sm:py-4 sm:text-sm"
                   >
-                    ${escapeHtml(page.cta.primaryCtaText || "Book SAP Consultation")}
+                    Discuss Your SAP Requirement →
                   </a>
                   <a
                     href="#assessment"
                     class="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-xs font-bold text-primary-foreground transition-colors hover:bg-white/20 sm:px-7 sm:py-4 sm:text-sm"
                   >
-                    ${escapeHtml(page.cta.secondaryCtaText || "Discuss Your SAP Requirement")}
+                    Talk to SAP Team
                   </a>
                 </div>
 
@@ -720,56 +720,56 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4">
               <div>
                 <p class="text-xs font-bold uppercase tracking-widest text-primary">SAP Practice &amp; Solutions</p>
-                <p class="text-xs text-white/70 mt-0.5">Senior-led SAP consulting across procurement, finance, sales, and system integrations.</p>
+                <p class="text-xs text-white/70 mt-0.5">Enterprise SAP consulting across S/4HANA, BTP, integration, AMS and industry transformation.</p>
               </div>
               <a href="/sap-consulting-india/" class="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-white transition-colors">
-                <span>Explore 35 Revenue-Focused SAP Pages ↗</span>
+                <span>Explore 25 Enterprise SAP Pages ↗</span>
               </a>
             </div>
             <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs text-white/70 pt-2">
               <div class="space-y-1.5">
-                <p class="font-bold text-white text-[11px] uppercase tracking-wider">SAP Procurement</p>
+                <p class="font-bold text-white text-[11px] uppercase tracking-wider">S/4HANA</p>
                 <ul class="space-y-1">
-                  <li><a href="/sap-procurement-consulting-india" class="hover:text-white">SAP Procurement Consulting</a></li>
-                  <li><a href="/sap-source-to-pay-consulting" class="hover:text-white">Source to Pay Consulting</a></li>
-                  <li><a href="/sap-purchase-management-consulting" class="hover:text-white">Purchase Management</a></li>
-                  <li><a href="/sap-procurement-process-automation" class="hover:text-white">Procurement Automation</a></li>
-                  <li><a href="/sap-purchase-order-automation" class="hover:text-white">Purchase Order Automation</a></li>
-                  <li><a href="/sap-procurement-integration-services" class="hover:text-white">Procurement Integration</a></li>
+                  <li><a href="/sap-s4hana-consulting-india/" class="hover:text-white">S/4HANA Consulting</a></li>
+                  <li><a href="/sap-s4hana-implementation-india/" class="hover:text-white">S/4HANA Implementation</a></li>
+                  <li><a href="/ecc-to-s4hana-migration-india/" class="hover:text-white">ECC to S/4HANA Migration</a></li>
+                  <li><a href="/sap-s4hana-readiness-assessment/" class="hover:text-white">Readiness Assessment</a></li>
+                  <li><a href="/sap-implementation-services-india/" class="hover:text-white">SAP Implementation</a></li>
+                  <li><a href="/sap-cloud-erp-consulting/" class="hover:text-white">Cloud ERP Consulting</a></li>
                 </ul>
               </div>
               <div class="space-y-1.5">
-                <p class="font-bold text-white text-[11px] uppercase tracking-wider">SAP Finance</p>
+                <p class="font-bold text-white text-[11px] uppercase tracking-wider">BTP &amp; Integration</p>
                 <ul class="space-y-1">
-                  <li><a href="/sap-finance-consulting-india" class="hover:text-white">SAP Finance Consulting</a></li>
-                  <li><a href="/sap-finance-transformation-services" class="hover:text-white">Finance Transformation</a></li>
-                  <li><a href="/sap-accounting-automation" class="hover:text-white">Accounting Automation</a></li>
-                  <li><a href="/sap-finance-process-automation" class="hover:text-white">Finance Process Automation</a></li>
-                  <li><a href="/sap-finance-integration-services" class="hover:text-white">Financial Integration APIs</a></li>
-                  <li><a href="/sap-s4hana-finance-consulting" class="hover:text-white">S/4HANA Finance Consulting</a></li>
+                  <li><a href="/sap-btp-consulting-india/" class="hover:text-white">SAP BTP Consulting</a></li>
+                  <li><a href="/sap-integration-suite-consulting/" class="hover:text-white">Integration Suite</a></li>
+                  <li><a href="/sap-clean-core-consulting/" class="hover:text-white">Clean Core</a></li>
+                  <li><a href="/sap-api-integration-services/" class="hover:text-white">API Integration</a></li>
+                  <li><a href="/sap-fiori-development-services/" class="hover:text-white">Fiori Development</a></li>
+                  <li><a href="/sap-abap-cloud-development/" class="hover:text-white">ABAP Cloud</a></li>
                 </ul>
               </div>
               <div class="space-y-1.5">
-                <p class="font-bold text-white text-[11px] uppercase tracking-wider">SAP Sales</p>
+                <p class="font-bold text-white text-[11px] uppercase tracking-wider">AMS &amp; Cloud</p>
                 <ul class="space-y-1">
-                  <li><a href="/sap-sales-consulting-india" class="hover:text-white">SAP Sales Consulting</a></li>
-                  <li><a href="/sap-order-to-cash-consulting" class="hover:text-white">Order to Cash Consulting</a></li>
-                  <li><a href="/sap-sales-process-automation" class="hover:text-white">Sales Process Automation</a></li>
-                  <li><a href="/sap-order-management-consulting" class="hover:text-white">Order Management &amp; Portals</a></li>
-                  <li><a href="/sap-sales-order-automation" class="hover:text-white">Sales Order Automation</a></li>
-                  <li><a href="/sap-sales-integration-services" class="hover:text-white">Sales Integration APIs</a></li>
+                  <li><a href="/sap-ams-support-india/" class="hover:text-white">SAP AMS Support</a></li>
+                  <li><a href="/sap-managed-services-india/" class="hover:text-white">Managed Services</a></li>
+                  <li><a href="/sap-l1-l2-l3-support/" class="hover:text-white">L1/L2/L3 Support</a></li>
+                  <li><a href="/sap-basis-support-services/" class="hover:text-white">Basis Support</a></li>
+                  <li><a href="/rise-with-sap-consulting-india/" class="hover:text-white">RISE with SAP</a></li>
+                  <li><a href="/grow-with-sap-consulting-india/" class="hover:text-white">GROW with SAP</a></li>
                 </ul>
               </div>
               <div class="space-y-1.5">
-                <p class="font-bold text-white text-[11px] uppercase tracking-wider">SAP Integration &amp; Hubs</p>
+                <p class="font-bold text-white text-[11px] uppercase tracking-wider">Industries</p>
                 <ul class="space-y-1">
-                  <li><a href="/sap-integration-services-india" class="hover:text-white">SAP Integration Services</a></li>
-                  <li><a href="/sap-api-integration-services" class="hover:text-white">API Integration Services</a></li>
-                  <li><a href="/sap-btp-integration-services" class="hover:text-white">BTP Integration Services</a></li>
-                  <li><a href="/sap-integration-suite-consulting" class="hover:text-white">Integration Suite Consulting</a></li>
-                  <li><a href="/sap-custom-application-development" class="hover:text-white">Custom App Development</a></li>
+                  <li><a href="/sap-manufacturing-consulting-india/" class="hover:text-white">Manufacturing</a></li>
+                  <li><a href="/sap-supply-chain-consulting-india/" class="hover:text-white">Supply Chain</a></li>
+                  <li><a href="/sap-integration-consulting-india/" class="hover:text-white">Third-Party Integration</a></li>
+                  <li><a href="/sap-cpi-consulting-india/" class="hover:text-white">SAP CPI</a></li>
+                  <li><a href="/sap-btp-implementation-services/" class="hover:text-white">BTP Implementation</a></li>
                   <li class="pt-1 text-[11px] text-white/90">
-                    <a href="/sap-consulting-company-bangalore" class="hover:text-white">Bangalore</a> · <a href="/sap-consulting-company-coimbatore" class="hover:text-white">Coimbatore</a> · <a href="/sap-consulting-company-chennai" class="hover:text-white">Chennai</a> · <a href="/uae/sap-consulting-company" class="hover:text-white">UAE</a> · <a href="/uk/sap-consulting-company" class="hover:text-white">UK</a>
+                    <a href="/sitelinks" class="hover:text-white">View full SAP page directory</a>
                   </li>
                 </ul>
               </div>
@@ -818,7 +818,7 @@ function updateSitemap() {
     { loc: "https://yespstudio.com/sitelinks", priority: "0.85", changefreq: "weekly" },
   ];
 
-  // Map 35 SAP pages with high priority
+  // Map SAP pages with high priority for commercial pillars.
   const sapUrls = allSapPages.map((page) => {
     const isTop10 = page.isPriorityPillar && page.priorityRank && page.priorityRank <= 10;
     const priority = isTop10 ? "0.96" : "0.91";
@@ -867,7 +867,9 @@ function updateRedirects() {
 }
 
 async function main() {
-  console.log("[prerender-sap] Starting static HTML generation for 35 SAP SEO & GEO pages...");
+  console.log(
+    `[prerender-sap] Starting static HTML generation for ${allSapPages.length} SAP SEO & GEO pages...`,
+  );
 
   const templatePath = path.join(DIST_DIR, "index.html");
   if (!fs.existsSync(templatePath)) {
@@ -987,7 +989,7 @@ async function main() {
   }
 
   console.log(
-    `[prerender-sap] Successfully generated ${totalFilesGenerated} static HTML files across 35 SAP pages & aliases!`,
+    `[prerender-sap] Successfully generated ${totalFilesGenerated} static HTML files across ${allSapPages.length} SAP pages & aliases!`,
   );
 
   updateSitemap();

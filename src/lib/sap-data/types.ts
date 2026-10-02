@@ -1,5 +1,14 @@
 export type SapCategory =
-  "core" | "procurement" | "finance" | "sales" | "btp-integration" | "location";
+  | "core"
+  | "s4hana"
+  | "btp-integration"
+  | "ams"
+  | "advisory"
+  | "industry"
+  | "procurement"
+  | "finance"
+  | "sales"
+  | "location";
 
 export interface GeoAnswerItem {
   question: string;
