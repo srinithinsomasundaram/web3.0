@@ -41,6 +41,8 @@ import SapPage from "./routes/sap-page";
 import { allSapPages } from "./lib/sap-pages";
 import UrpassPage from "./routes/urpass-page";
 import { allUrpassPages } from "./lib/urpass-pages";
+import CommercialSeoPage from "./routes/commercial-seo-page";
+import { allCommercialPages } from "./lib/commercial-seo-pages";
 
 import { CookieConsent } from "./components/site/CookieConsent";
 import { FloatingSloganTag } from "./components/site/FloatingSloganTag";
@@ -101,6 +103,21 @@ export default function App() {
           }
           return Array.from(pathSet).map((p) => (
             <Route key={p} path={p} element={<UrpassPage />} />
+          ));
+        })}
+        {/* 25 High-Intent Commercial SEO & GEO Landing Pages (5 October 2026 Batch) */}
+        {allCommercialPages.flatMap((page) => {
+          const pathSet = new Set<string>();
+          pathSet.add(page.path);
+          pathSet.add(page.path.replace(/\/$/, ""));
+          if (page.aliases) {
+            page.aliases.forEach((alias) => {
+              pathSet.add(alias);
+              pathSet.add(alias.replace(/\/$/, ""));
+            });
+          }
+          return Array.from(pathSet).map((p) => (
+            <Route key={p} path={p} element={<CommercialSeoPage />} />
           ));
         })}
         <Route path="/services/:slug" element={<ServiceDetailPage />} />

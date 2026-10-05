@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { bookingUrl } from "@/lib/links";
 import { allSapPages, type SapPageGroup } from "@/lib/sap-pages";
+import { allCommercialPages } from "@/lib/commercial-seo-pages";
 import {
   Compass,
   Building2,
@@ -204,6 +205,22 @@ const sapCategoryLabels: Record<string, string> = {
 
 const sapCategoryKeys = ["core", "s4hana", "btp-integration", "ams", "advisory", "industry"];
 
+const commercialClusterLabels: Record<string, string> = {
+  "enterprise-software": "Custom Enterprise Software & Modernization",
+  "ai-automation": "Enterprise AI Automation & Autonomous Agents",
+  "manufacturing-logistics": "Manufacturing, Supply Chain & Logistics Software",
+  "erp-integrations": "Custom ERP, CRM & API Integrations",
+  "yesp-one-operations": "Unified Operations Platform (Yesp One)",
+};
+
+const commercialClusterKeys = [
+  "enterprise-software",
+  "ai-automation",
+  "manufacturing-logistics",
+  "erp-integrations",
+  "yesp-one-operations",
+];
+
 export default function SitelinksPage() {
   return (
     <div className="min-h-screen bg-background text-foreground font-sans">
@@ -300,6 +317,79 @@ export default function SitelinksPage() {
                 </div>
               );
             })}
+          </div>
+
+          {/* 25 High-Intent Commercial SEO + GEO Pages Directory (5 October 2026 Batch) */}
+          <div className="mt-12 rounded-3xl border border-border bg-secondary/20 p-6 shadow-card sm:p-8">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div className="max-w-2xl">
+                <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                  25 Commercial SEO + GEO Pages (5 October 2026 Batch)
+                </p>
+                <h2 className="mt-2 text-2xl font-bold sm:text-3xl text-foreground">
+                  Custom Enterprise Software, AI Automation &amp; Integrations
+                </h2>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  Comprehensive commercial authority pages structured for high-intent B2B search
+                  queries and Generative Engine Optimization (ChatGPT, Gemini, Perplexity, Google AI
+                  Overviews).
+                </p>
+              </div>
+              <div className="rounded-2xl border border-primary/30 bg-primary/5 p-4 text-xs">
+                <p className="font-bold text-primary">10 Money Pages (P1-P10)</p>
+                <p className="text-[11px] text-muted-foreground mt-0.5">
+                  Top commercial priority with dedicated architectural proofs.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-8 grid gap-5 lg:grid-cols-2">
+              {commercialClusterKeys.map((clusterKey) => {
+                const clusterPages = allCommercialPages.filter(
+                  (item) => item.cluster === clusterKey,
+                );
+                if (clusterPages.length === 0) return null;
+
+                return (
+                  <div
+                    key={clusterKey}
+                    className="rounded-3xl border border-border bg-card p-5 shadow-sm sm:p-6"
+                  >
+                    <div className="flex items-center justify-between gap-2 border-b border-border/60 pb-3">
+                      <h3 className="text-sm font-extrabold text-foreground">
+                        {commercialClusterLabels[clusterKey]}
+                      </h3>
+                      <span className="text-[11px] font-semibold text-muted-foreground">
+                        {clusterPages.length} Pages
+                      </span>
+                    </div>
+                    <div className="mt-4 grid gap-2.5">
+                      {clusterPages.map((item) => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          className="group rounded-2xl border border-border bg-background px-4 py-3 transition-colors hover:border-primary/40 hover:bg-secondary/60"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="block text-xs font-bold text-foreground group-hover:text-primary">
+                              {item.eyebrow}: {item.h1Title}
+                            </span>
+                            {item.isPriorityPillar && (
+                              <span className="shrink-0 rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold text-primary">
+                                Priority #{item.priorityRank}
+                              </span>
+                            )}
+                          </div>
+                          <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground line-clamp-2">
+                            {item.quickSummary}
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
 
           {/* SAP SEO / GEO Directory - Enterprise SAP Cluster */}

@@ -519,6 +519,258 @@ export function SiteFooter() {
           </div>
         </div>
 
+        {/* Commercial Enterprise Software & AI Automation SEO/GEO Hub */}
+        <div className="mt-12 border-t border-white/10 pt-8">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                Enterprise Software, AI Automation &amp; Yesp One
+              </p>
+              <p className="text-xs text-white/70 mt-0.5">
+                Bespoke enterprise systems, autonomous AI agents, ERP integrations, and unified
+                operations platforms.
+              </p>
+            </div>
+            <Link
+              to="/custom-enterprise-software-development-india/"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-white transition-colors"
+            >
+              <span>Explore Custom Enterprise Software</span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs text-white/70 pt-2">
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">
+                Enterprise Software
+              </p>
+              <ul className="space-y-1">
+                <li>
+                  <Link
+                    to="/custom-enterprise-software-development-india/"
+                    className="hover:text-white transition-colors font-semibold text-white/90"
+                  >
+                    Custom Enterprise Software (India)
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/enterprise-software-development-company-bangalore/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Enterprise Software Bangalore
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/custom-software-development-company-coimbatore/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Custom Software Coimbatore
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/legacy-system-modernization-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Legacy System Modernization
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/enterprise-software-partner-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Enterprise Software Partner India
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/custom-operations-management-software/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Operations Management Software
+                  </Link>
+                </li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">
+                AI &amp; Autonomous Agents
+              </p>
+              <ul className="space-y-1">
+                <li>
+                  <Link
+                    to="/ai-automation-company-india/"
+                    className="hover:text-white transition-colors font-semibold text-white/90"
+                  >
+                    AI Automation Company India
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/enterprise-ai-agent-development/"
+                    className="hover:text-white transition-colors font-semibold text-white/90"
+                  >
+                    Enterprise AI Agent Development
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/ai-agents-business-operations/"
+                    className="hover:text-white transition-colors"
+                  >
+                    AI Agents for Business Operations
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/enterprise-workflow-automation-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Enterprise Workflow Automation
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/ai-document-automation-enterprise/"
+                    className="hover:text-white transition-colors"
+                  >
+                    AI Document Automation
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/business-process-automation-company-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Business Process Automation (BPA)
+                  </Link>
+                </li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">
+                Manufacturing &amp; Supply Chain
+              </p>
+              <ul className="space-y-1">
+                <li>
+                  <Link
+                    to="/manufacturing-software-development-india/"
+                    className="hover:text-white transition-colors font-semibold text-white/90"
+                  >
+                    Manufacturing Software India
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/supply-chain-software-development-india/"
+                    className="hover:text-white transition-colors font-semibold text-white/90"
+                  >
+                    Supply Chain Software India
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/logistics-software-development-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Logistics Software India
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/ai-document-processing-manufacturing/"
+                    className="hover:text-white transition-colors"
+                  >
+                    AI Document Processing (Manufacturing)
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/ai-workflow-automation-manufacturing/"
+                    className="hover:text-white transition-colors"
+                  >
+                    AI Workflow Automation (Manufacturing)
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/ai-automation-logistics-companies/"
+                    className="hover:text-white transition-colors"
+                  >
+                    AI Automation for Logistics
+                  </Link>
+                </li>
+              </ul>
+            </div>
+            <div className="space-y-1.5">
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">
+                ERP, Yesp One &amp; Integrations
+              </p>
+              <ul className="space-y-1">
+                <li>
+                  <Link
+                    to="/unified-business-operations-platform/"
+                    className="hover:text-white transition-colors font-bold text-primary"
+                  >
+                    Unified Operations (Yesp One)
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/custom-erp-software-development-india/"
+                    className="hover:text-white transition-colors font-semibold text-white/90"
+                  >
+                    Custom ERP Development India
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/custom-inventory-management-software/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Custom Inventory Software
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/enterprise-api-integration-services/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Enterprise API Integration
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/erp-integration-services-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    ERP Integration Services
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/crm-erp-integration-company-india/"
+                    className="hover:text-white transition-colors"
+                  >
+                    CRM ERP Integration Company
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/custom-erp-vs-saas-erp/"
+                    className="hover:text-white transition-colors"
+                  >
+                    Custom ERP vs SaaS ERP
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
         {/* SAP Consulting & Integration Silo Footer Links */}
         <div className="mt-12 border-t border-white/10 pt-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4">
@@ -541,37 +793,53 @@ export function SiteFooter() {
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs text-white/70 pt-2">
             <div className="space-y-1.5">
-              <p className="font-bold text-white text-[11px] uppercase tracking-wider">
-                S/4HANA
-              </p>
+              <p className="font-bold text-white text-[11px] uppercase tracking-wider">S/4HANA</p>
               <ul className="space-y-1">
                 <li>
-                  <Link to="/sap-s4hana-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-s4hana-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     S/4HANA Consulting
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-s4hana-implementation-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-s4hana-implementation-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     S/4HANA Implementation
                   </Link>
                 </li>
                 <li>
-                  <Link to="/ecc-to-s4hana-migration-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/ecc-to-s4hana-migration-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     ECC to S/4HANA Migration
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-s4hana-readiness-assessment/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-s4hana-readiness-assessment/"
+                    className="hover:text-white transition-colors"
+                  >
                     Readiness Assessment
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-implementation-services-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-implementation-services-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     SAP Implementation
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-cloud-erp-consulting/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-cloud-erp-consulting/"
+                    className="hover:text-white transition-colors"
+                  >
                     Cloud ERP Consulting
                   </Link>
                 </li>
@@ -583,32 +851,50 @@ export function SiteFooter() {
               </p>
               <ul className="space-y-1">
                 <li>
-                  <Link to="/sap-btp-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-btp-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     SAP BTP Consulting
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-integration-suite-consulting/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-integration-suite-consulting/"
+                    className="hover:text-white transition-colors"
+                  >
                     Integration Suite
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-clean-core-consulting/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-clean-core-consulting/"
+                    className="hover:text-white transition-colors"
+                  >
                     Clean Core
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-api-integration-services/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-api-integration-services/"
+                    className="hover:text-white transition-colors"
+                  >
                     API Integration
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-fiori-development-services/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-fiori-development-services/"
+                    className="hover:text-white transition-colors"
+                  >
                     Fiori Development
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-abap-cloud-development/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-abap-cloud-development/"
+                    className="hover:text-white transition-colors"
+                  >
                     ABAP Cloud
                   </Link>
                 </li>
@@ -625,7 +911,10 @@ export function SiteFooter() {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-managed-services-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-managed-services-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     Managed Services
                   </Link>
                 </li>
@@ -635,17 +924,26 @@ export function SiteFooter() {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-basis-support-services/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-basis-support-services/"
+                    className="hover:text-white transition-colors"
+                  >
                     Basis Support
                   </Link>
                 </li>
                 <li>
-                  <Link to="/rise-with-sap-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/rise-with-sap-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     RISE with SAP
                   </Link>
                 </li>
                 <li>
-                  <Link to="/grow-with-sap-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/grow-with-sap-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     GROW with SAP
                   </Link>
                 </li>
@@ -657,27 +955,42 @@ export function SiteFooter() {
               </p>
               <ul className="space-y-1">
                 <li>
-                  <Link to="/sap-manufacturing-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-manufacturing-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     Manufacturing
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-supply-chain-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-supply-chain-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     Supply Chain
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-integration-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-integration-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     Third-Party Integration
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-cpi-consulting-india/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-cpi-consulting-india/"
+                    className="hover:text-white transition-colors"
+                  >
                     SAP CPI
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sap-btp-implementation-services/" className="hover:text-white transition-colors">
+                  <Link
+                    to="/sap-btp-implementation-services/"
+                    className="hover:text-white transition-colors"
+                  >
                     BTP Implementation
                   </Link>
                 </li>

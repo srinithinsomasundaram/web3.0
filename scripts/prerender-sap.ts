@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { allSapPages, generateSapSchemas } from "../src/lib/sap-pages";
 import { allUrpassPages } from "../src/lib/urpass-pages";
+import { allCommercialPages, generateCommercialSchemas } from "../src/lib/commercial-seo-pages";
 import { bookingUrl } from "../src/lib/links";
 
 const ROOT_DIR = process.cwd();
@@ -793,10 +794,462 @@ function renderPageHtml(page: (typeof allSapPages)[0]): string {
   `;
 }
 
+function renderCommercialPageHtml(page: (typeof allCommercialPages)[0]): string {
+  const isAi = page.cluster === "ai-automation";
+  const parentCategoryName = isAi ? "AI Automation" : "Enterprise Software";
+  const parentCategoryPath = isAi
+    ? "/ai-automation-company-india/"
+    : "/custom-enterprise-software-development-india/";
+
+  return `
+    <div class="min-h-screen bg-background font-sans text-foreground selection:bg-primary/20">
+      <!-- SiteHeader -->
+      <header class="sticky top-0 z-50 border-b border-border/60 bg-background/90 backdrop-blur-md">
+        <div class="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+          <a href="/" class="flex min-w-0 items-center gap-3">
+            <span class="flex min-w-0 flex-col leading-none">
+              <span class="font-display text-lg font-extrabold tracking-normal text-foreground sm:text-xl">
+                Yesp
+              </span>
+              <span class="hidden text-[0.62rem] font-bold uppercase tracking-[0.2em] text-muted-foreground min-[380px]:block">
+                Corporation
+              </span>
+            </span>
+          </a>
+          <nav class="hidden items-center gap-6 text-xs font-semibold text-muted-foreground lg:flex">
+            <a href="https://one.yespstudio.com/" target="_blank" rel="noreferrer" class="transition-colors hover:text-foreground">Yesp One</a>
+            <a href="/#solutions" class="transition-colors hover:text-foreground">Solutions</a>
+            <a href="/custom-enterprise-software-development-india/" class="transition-colors text-foreground font-bold">Enterprise Software</a>
+            <a href="/ai-automation-company-india/" class="transition-colors text-foreground font-bold">AI Automation</a>
+            <a href="/tech-expertise" class="transition-colors hover:text-foreground">Tech Expertise</a>
+            <a href="/case-studies" class="transition-colors hover:text-foreground">Case Studies</a>
+            <a href="/about" class="transition-colors hover:text-foreground">About</a>
+            <a href="/contact" class="transition-colors hover:text-foreground">Contact</a>
+          </nav>
+          <div class="flex items-center gap-3">
+            <a href="${bookingUrl}" target="_blank" rel="noreferrer" class="hidden sm:inline-flex items-center justify-center rounded-full bg-brand px-4 py-2 text-xs font-bold text-primary-foreground shadow-sm hover:opacity-95 transition-opacity">
+              ${escapeHtml(page.cta.buttonText)}
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main class="overflow-x-hidden">
+        <!-- Breadcrumb & Status Bar -->
+        <div class="border-b border-border/50 bg-secondary/30">
+          <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-2.5 text-xs text-muted-foreground sm:px-6">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-medium">
+              <a href="/" class="transition-colors hover:text-foreground">Home</a>
+              <span>/</span>
+              <a href="${parentCategoryPath}" class="transition-colors hover:text-foreground">${escapeHtml(parentCategoryName)}</a>
+              <span>/</span>
+              <span class="font-semibold text-foreground truncate max-w-[200px] sm:max-w-none">${escapeHtml(page.eyebrow)}</span>
+            </nav>
+            <div class="flex items-center gap-2">
+              ${
+                page.isPriorityPillar && page.priorityRank
+                  ? `<span class="inline-flex items-center gap-1 rounded-full bg-accent/80 px-2.5 py-0.5 text-[11px] font-bold text-primary">
+                      Priority #${page.priorityRank}
+                    </span>`
+                  : ""
+              }
+              <span class="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-0.5 text-[11px] font-semibold text-muted-foreground">
+                ${escapeHtml(page.searchIntent)} Intent
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden border-b border-border/60 bg-gradient-to-b from-background via-card/50 to-background py-14 sm:py-24">
+          <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-primary">
+              ${escapeHtml(page.eyebrow)}
+            </div>
+
+            <h1 class="mt-4 max-w-4xl text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl text-foreground">
+              ${escapeHtml(page.h1Title)}
+            </h1>
+
+            <p class="mt-6 max-w-3xl text-base font-semibold leading-relaxed text-foreground/90 sm:text-xl">
+              ${escapeHtml(page.openingHook)}
+            </p>
+
+            <p class="mt-4 max-w-3xl text-xs leading-relaxed text-muted-foreground sm:text-base">
+              ${escapeHtml(page.quickSummary)}
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center gap-4">
+              <a href="${bookingUrl}" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm">
+                ${escapeHtml(page.cta.buttonText)} →
+              </a>
+              <a href="/unified-business-operations-platform/" class="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:text-sm">
+                Explore Yesp One Platform ↗
+              </a>
+            </div>
+
+            <div class="mt-10 grid gap-3 border-t border-border/60 pt-8 sm:grid-cols-2 lg:grid-cols-4">
+              <div class="flex items-start gap-2 text-xs font-semibold text-muted-foreground">
+                <span>✓ 100% Source Code &amp; IP Ownership</span>
+              </div>
+              <div class="flex items-start gap-2 text-xs font-semibold text-muted-foreground">
+                <span>✓ Zero Per-User Licensing Fees</span>
+              </div>
+              <div class="flex items-start gap-2 text-xs font-semibold text-muted-foreground">
+                <span>✓ Discover → Design → Build → Integrate → Scale</span>
+              </div>
+              <div class="flex items-start gap-2 text-xs font-semibold text-muted-foreground">
+                <span>✓ Direct Architect Access · Erode · Coimbatore · Bengaluru</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- GEO Direct Answers Section -->
+        <section class="border-b border-border/60 bg-secondary/30 py-12 sm:py-16">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="rounded-3xl border border-primary/30 bg-card p-6 shadow-card sm:p-10">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border/60 pb-4">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-widest text-primary">GEO Direct Answers</p>
+                  <h2 class="mt-1 text-xl font-extrabold tracking-tight sm:text-2xl">Executive Operational Overview &amp; Direct Answers</h2>
+                </div>
+                <span class="rounded-full bg-primary/10 px-3 py-1 text-[11px] font-bold text-primary">Verified Knowledge Graph</span>
+              </div>
+
+              <div class="mt-6 rounded-2xl border border-border bg-background p-5">
+                <p class="text-xs font-bold uppercase tracking-wider text-muted-foreground">What does Yesp Corporation do?</p>
+                <blockquote class="mt-2 text-sm font-semibold leading-relaxed text-foreground sm:text-base border-l-2 border-primary pl-3">
+                  "${escapeHtml(page.directAnswerBlock.whatYespDoes)}"
+                </blockquote>
+              </div>
+
+              <div class="mt-6 grid gap-4 md:grid-cols-3">
+                ${page.directAnswerBlock.keyQuestions
+                  .map(
+                    (item) => `
+                  <article class="rounded-2xl border border-border bg-background p-5 flex flex-col justify-between">
+                    <div>
+                      <h3 class="text-sm font-bold text-foreground leading-snug">${escapeHtml(item.q)}</h3>
+                      <p class="mt-2 text-xs leading-relaxed text-muted-foreground">${escapeHtml(item.a)}</p>
+                    </div>
+                  </article>
+                `,
+                  )
+                  .join("")}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Problems Solved -->
+        <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+          <div class="max-w-3xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-primary">Operational Challenges Solved</p>
+            <h2 class="mt-2 text-2xl font-extrabold tracking-tight sm:text-4xl text-foreground">
+              Eliminate Operational Lag &amp; Expensive SaaS Bloat
+            </h2>
+          </div>
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            ${page.problemsSolved
+              .map(
+                (item, idx) => `
+              <div class="rounded-3xl border border-border bg-card p-6 shadow-card flex flex-col justify-between">
+                <div>
+                  <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-destructive/10 text-destructive font-bold text-sm">
+                    0${idx + 1}
+                  </div>
+                  <h3 class="mt-4 text-base font-extrabold text-foreground leading-snug">${escapeHtml(item.title)}</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">${escapeHtml(item.desc)}</p>
+                </div>
+                <div class="mt-6 rounded-2xl border border-primary/20 bg-primary/5 p-3.5">
+                  <p class="text-[11px] font-bold text-primary">Yesp Impact:</p>
+                  <p class="mt-0.5 text-xs font-semibold text-foreground">${escapeHtml(item.impact)}</p>
+                </div>
+              </div>
+            `,
+              )
+              .join("")}
+          </div>
+        </section>
+
+        <!-- Systems We Build -->
+        <section class="border-y border-border/60 bg-secondary/20 py-14 sm:py-20">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="max-w-2xl">
+              <p class="text-xs font-bold uppercase tracking-widest text-primary">Systems We Engineer</p>
+              <h2 class="mt-2 text-2xl font-extrabold tracking-tight sm:text-4xl text-foreground">
+                Core Enterprise Software &amp; Automated Systems
+              </h2>
+            </div>
+            <div class="mt-10 grid gap-6 md:grid-cols-3">
+              ${page.systemsBuilt
+                .map(
+                  (sys) => `
+                <div class="rounded-3xl border border-border bg-card p-6 shadow-card flex flex-col justify-between">
+                  <div>
+                    <h3 class="mt-2 text-lg font-extrabold text-foreground">${escapeHtml(sys.title)}</h3>
+                    <p class="mt-2 text-xs leading-relaxed text-muted-foreground">${escapeHtml(sys.desc)}</p>
+                  </div>
+                  <div class="mt-6 border-t border-border/60 pt-4">
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-2">Core Capabilities</p>
+                    <ul class="space-y-1.5">
+                      ${sys.capabilities
+                        .map(
+                          (cap) => `
+                        <li class="flex items-start gap-2 text-xs font-semibold text-foreground">
+                          <span class="text-primary">✓</span>
+                          <span>${escapeHtml(cap)}</span>
+                        </li>
+                      `,
+                        )
+                        .join("")}
+                    </ul>
+                  </div>
+                </div>
+              `,
+                )
+                .join("")}
+            </div>
+          </div>
+        </section>
+
+        <!-- Technical Modules (ERP/CRM, Workflow, AI Agents) -->
+        <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+          <div class="grid gap-8 lg:grid-cols-3">
+            <div class="rounded-3xl border border-border bg-card p-6 shadow-card">
+              <p class="text-xs font-bold uppercase tracking-wider text-primary">ERP &amp; CRM Architecture</p>
+              <h3 class="mt-2 text-lg font-extrabold text-foreground">${escapeHtml(page.erpCrmIntegration.title)}</h3>
+              <p class="mt-2 text-xs text-muted-foreground">${escapeHtml(page.erpCrmIntegration.description)}</p>
+              <ul class="mt-6 space-y-2.5 border-t border-border/60 pt-4">
+                ${page.erpCrmIntegration.points.map((pt) => `<li class="text-xs text-foreground">✓ ${escapeHtml(pt)}</li>`).join("")}
+              </ul>
+            </div>
+            <div class="rounded-3xl border border-border bg-card p-6 shadow-card">
+              <p class="text-xs font-bold uppercase tracking-wider text-primary">Workflow Automation</p>
+              <h3 class="mt-2 text-lg font-extrabold text-foreground">${escapeHtml(page.workflowAutomation.title)}</h3>
+              <p class="mt-2 text-xs text-muted-foreground">${escapeHtml(page.workflowAutomation.description)}</p>
+              <ul class="mt-6 space-y-2.5 border-t border-border/60 pt-4">
+                ${page.workflowAutomation.points.map((pt) => `<li class="text-xs text-foreground">✓ ${escapeHtml(pt)}</li>`).join("")}
+              </ul>
+            </div>
+            <div class="rounded-3xl border border-border bg-card p-6 shadow-card">
+              <p class="text-xs font-bold uppercase tracking-wider text-primary">Autonomous AI Agents</p>
+              <h3 class="mt-2 text-lg font-extrabold text-foreground">${escapeHtml(page.aiAgentIntegration.title)}</h3>
+              <p class="mt-2 text-xs text-muted-foreground">${escapeHtml(page.aiAgentIntegration.description)}</p>
+              <ul class="mt-6 space-y-2.5 border-t border-border/60 pt-4">
+                ${page.aiAgentIntegration.points.map((pt) => `<li class="text-xs text-foreground">✓ ${escapeHtml(pt)}</li>`).join("")}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Industry Use Cases -->
+        <section class="border-t border-border/60 bg-secondary/30 py-14 sm:py-20">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="grid gap-6 md:grid-cols-2">
+              <div class="rounded-3xl border border-border bg-card p-6 sm:p-8 shadow-card">
+                <h3 class="text-lg font-extrabold text-foreground">${escapeHtml(page.industryUseCases.manufacturing.title)}</h3>
+                <ul class="mt-6 space-y-3">
+                  ${page.industryUseCases.manufacturing.points.map((pt) => `<li class="text-xs font-medium text-foreground sm:text-sm">✓ ${escapeHtml(pt)}</li>`).join("")}
+                </ul>
+              </div>
+              <div class="rounded-3xl border border-border bg-card p-6 sm:p-8 shadow-card">
+                <h3 class="text-lg font-extrabold text-foreground">${escapeHtml(page.industryUseCases.supplyChainLogistics.title)}</h3>
+                <ul class="mt-6 space-y-3">
+                  ${page.industryUseCases.supplyChainLogistics.points.map((pt) => `<li class="text-xs font-medium text-foreground sm:text-sm">✓ ${escapeHtml(pt)}</li>`).join("")}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Custom vs SaaS Comparison -->
+        <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+          <h2 class="text-2xl font-extrabold tracking-tight sm:text-4xl text-foreground">Why Custom Software vs Generic SaaS</h2>
+          <div class="mt-8 overflow-hidden rounded-3xl border border-border bg-card shadow-card">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs sm:text-sm">
+                <thead class="border-b border-border/80 bg-secondary/50 font-bold uppercase tracking-wider text-muted-foreground text-[11px]">
+                  <tr>
+                    <th class="p-4 sm:p-5 w-1/4">Evaluation Factor</th>
+                    <th class="p-4 sm:p-5 w-3/8 text-primary bg-primary/5">Yesp Custom Enterprise Approach</th>
+                    <th class="p-4 sm:p-5 w-3/8">Generic Off-The-Shelf SaaS</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border/60">
+                  ${page.customVsSaasComparison
+                    .map(
+                      (row) => `
+                    <tr>
+                      <td class="p-4 sm:p-5 font-bold text-foreground">${escapeHtml(row.feature)}</td>
+                      <td class="p-4 sm:p-5 font-medium text-foreground bg-primary/5">✓ ${escapeHtml(row.customApproach)}</td>
+                      <td class="p-4 sm:p-5 text-muted-foreground">✗ ${escapeHtml(row.genericSaas)}</td>
+                    </tr>
+                  `,
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5-Step Delivery Standard -->
+        <section class="border-t border-border/60 bg-secondary/20 py-14 sm:py-20">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6 text-center">
+            <p class="text-xs font-bold uppercase tracking-widest text-primary">Engineering Standard</p>
+            <h2 class="mt-2 text-2xl font-extrabold tracking-tight sm:text-4xl text-foreground">Discover → Design → Build → Integrate → Scale</h2>
+            <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5 text-left">
+              ${page.methodologySteps
+                .map(
+                  (step) => `
+                <div class="rounded-3xl border border-border bg-card p-5 shadow-card">
+                  <span class="text-xs font-extrabold text-primary">${escapeHtml(step.step)}</span>
+                  <h3 class="mt-2 text-base font-extrabold text-foreground">${escapeHtml(step.name)}</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">${escapeHtml(step.desc)}</p>
+                </div>
+              `,
+                )
+                .join("")}
+            </div>
+          </div>
+        </section>
+
+        <!-- Verified Case Study -->
+        <section class="border-t border-border/60 bg-secondary/30 py-14 sm:py-20">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="rounded-3xl bg-card border border-border p-6 sm:p-10 shadow-card">
+              <p class="text-xs font-bold uppercase tracking-widest text-primary">Verified Case Study</p>
+              <h2 class="mt-1 text-xl font-extrabold sm:text-3xl text-foreground">${escapeHtml(page.caseStudy.client)}</h2>
+              <div class="mt-8 grid gap-6 md:grid-cols-3">
+                <div class="rounded-2xl border border-border bg-background p-5">
+                  <p class="text-xs font-bold uppercase tracking-wider text-destructive">The Challenge</p>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">${escapeHtml(page.caseStudy.challenge)}</p>
+                </div>
+                <div class="rounded-2xl border border-border bg-background p-5">
+                  <p class="text-xs font-bold uppercase tracking-wider text-primary">Yesp Solution</p>
+                  <p class="mt-2 text-xs leading-relaxed text-muted-foreground">${escapeHtml(page.caseStudy.solution)}</p>
+                </div>
+                <div class="rounded-2xl border border-primary/30 bg-primary/5 p-5">
+                  <p class="text-xs font-bold uppercase tracking-wider text-primary">Quantifiable Impact</p>
+                  <p class="mt-2 text-xs font-semibold leading-relaxed text-foreground">${escapeHtml(page.caseStudy.result)}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQs -->
+        <section class="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20">
+          <h2 class="text-2xl font-extrabold tracking-tight sm:text-4xl text-foreground text-center">Frequently Asked Questions</h2>
+          <div class="mt-8 rounded-3xl border border-border bg-card p-6 shadow-card sm:p-8 space-y-4">
+            ${page.faqs
+              .map(
+                (faq) => `
+              <details open class="border-b border-border/70 pb-4 last:border-0">
+                <summary class="cursor-pointer text-sm font-bold text-foreground py-2 hover:text-primary">
+                  ${escapeHtml(faq.q)}
+                </summary>
+                <div class="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                  ${escapeHtml(faq.a)}
+                </div>
+              </details>
+            `,
+              )
+              .join("")}
+          </div>
+        </section>
+
+        <!-- Discovery Call CTA Section -->
+        <section class="border-t border-border/60 bg-gradient-to-b from-secondary/40 to-background py-14 sm:py-24">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="rounded-3xl bg-brand p-8 text-primary-foreground shadow-elevated sm:p-12">
+              <p class="text-xs font-bold uppercase tracking-widest opacity-80">Technology Discovery</p>
+              <h2 class="mt-2 text-2xl font-extrabold sm:text-4xl text-primary-foreground">
+                ${escapeHtml(page.cta.headline)}
+              </h2>
+              <p class="mt-3 max-w-2xl text-sm leading-relaxed opacity-95 sm:text-base">
+                ${escapeHtml(page.cta.description)}
+              </p>
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <a href="${bookingUrl}" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 rounded-full bg-background px-7 py-3.5 text-xs font-extrabold text-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm">
+                  ${escapeHtml(page.cta.buttonText)} →
+                </a>
+                <a href="/founder" class="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-xs font-bold text-primary-foreground transition-colors hover:bg-white/20 sm:text-sm">
+                  Meet Srinithin Somasundaram ↗
+                </a>
+              </div>
+              <p class="mt-4 text-xs opacity-75">${escapeHtml(page.cta.subtext)}</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- SiteFooter -->
+      <footer class="surface-ink border-t border-white/10 text-white">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 py-14 sm:py-20">
+          <div class="grid gap-10 sm:grid-cols-2 md:grid-cols-12 md:gap-8">
+            <div class="md:col-span-3 space-y-4">
+              <span class="font-display text-xl font-extrabold tracking-tight">Yesp Corporation</span>
+              <p class="text-sm opacity-75 max-w-sm leading-relaxed">
+                Make Better Happen. Enterprise Software, AI &amp; Automation for global businesses.
+              </p>
+              <div class="space-y-2 pt-1 text-xs opacity-70 font-medium">
+                <p>Erode · Coimbatore · Bengaluru</p>
+                <a href="mailto:hello@yespstudio.com" class="hover:text-white transition-colors">hello@yespstudio.com</a>
+              </div>
+            </div>
+            <div class="md:col-span-2 space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-primary">Company</p>
+              <ul class="space-y-2.5 text-sm opacity-80 font-medium">
+                <li><a href="/about" class="hover:opacity-100 transition-opacity">About Yesp</a></li>
+                <li><a href="/vision" class="hover:opacity-100 transition-opacity">Vision &amp; Mission</a></li>
+                <li><a href="/founder" class="hover:opacity-100 transition-opacity">Founder Profile</a></li>
+                <li><a href="/press" class="hover:opacity-100 transition-opacity">Press Center</a></li>
+                <li><a href="/careers" class="hover:opacity-100 transition-opacity">Remote Careers</a></li>
+              </ul>
+            </div>
+            <div class="md:col-span-3 space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-primary">Enterprise Capabilities</p>
+              <ul class="space-y-2.5 text-sm opacity-80 font-medium">
+                <li><a href="/custom-enterprise-software-development-india/" class="hover:opacity-100 transition-opacity">Custom Enterprise Software</a></li>
+                <li><a href="/ai-automation-company-india/" class="hover:opacity-100 transition-opacity">AI Automation India</a></li>
+                <li><a href="/enterprise-ai-agent-development/" class="hover:opacity-100 transition-opacity">Enterprise AI Agents</a></li>
+                <li><a href="/enterprise-workflow-automation-india/" class="hover:opacity-100 transition-opacity">Workflow Automation</a></li>
+                <li><a href="/custom-erp-software-development-india/" class="hover:opacity-100 transition-opacity">Custom ERP India</a></li>
+              </ul>
+            </div>
+            <div class="md:col-span-4 space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-primary">Industries &amp; Platform</p>
+              <ul class="space-y-2.5 text-sm opacity-80 font-medium">
+                <li><a href="/manufacturing-software-development-india/" class="hover:opacity-100 transition-opacity">Manufacturing Software</a></li>
+                <li><a href="/supply-chain-software-development-india/" class="hover:opacity-100 transition-opacity">Supply Chain Software</a></li>
+                <li><a href="/unified-business-operations-platform/" class="hover:opacity-100 transition-opacity font-bold text-primary">Yesp One Platform</a></li>
+                <li><a href="/sap-consulting-india/" class="hover:opacity-100 transition-opacity">SAP Practice</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs opacity-60">
+            <p>© ${new Date().getFullYear()} Yesp Corporation. All rights reserved.</p>
+            <div class="flex items-center gap-4 flex-wrap justify-center sm:justify-end">
+              <a href="/sitelinks" class="hover:opacity-100 transition-opacity">Sitelinks Directory</a>
+              <span>·</span>
+              <a href="/cookies" class="hover:opacity-100 transition-opacity">Cookie Policy</a>
+              <span>·</span>
+              <a href="/sitemap.xml" class="hover:opacity-100 transition-opacity">sitemap.xml</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  `;
+}
+
 function updateSitemap() {
   const sitemapPath = path.join(PUBLIC_DIR, "sitemap.xml");
   const distSitemapPath = path.join(DIST_DIR, "sitemap.xml");
-  const today = new Date().toISOString().split("T")[0];
+  const today = "2026-10-05";
 
   // Base corporate URLs
   const corporateUrls = [
@@ -836,7 +1289,18 @@ function updateSitemap() {
     changefreq: "weekly",
   }));
 
-  const allUrls = [...corporateUrls, ...sapUrls, ...urpassUrls];
+  // 25 Commercial SEO + GEO Pages (5 October 2026 Batch)
+  const commercialUrls = allCommercialPages.map((page) => {
+    const isPriorityMoney = page.isPriorityPillar && page.priorityRank && page.priorityRank <= 10;
+    const priority = isPriorityMoney ? "0.96" : "0.92";
+    return {
+      loc: page.seo.canonical,
+      priority,
+      changefreq: "weekly",
+    };
+  });
+
+  const allUrls = [...corporateUrls, ...commercialUrls, ...sapUrls, ...urpassUrls];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
@@ -857,7 +1321,7 @@ ${allUrls
     fs.writeFileSync(distSitemapPath, xml, "utf-8");
   }
   console.log(
-    `[prerender-sap] Updated sitemap with ${allUrls.length} total URLs (${allSapPages.length} SAP URLs, ${allUrpassPages.length} UrPass URLs)`,
+    `[prerender-sap] Updated sitemap with ${allUrls.length} total URLs (${allCommercialPages.length} Commercial SEO URLs, ${allSapPages.length} SAP URLs, ${allUrpassPages.length} UrPass URLs)`,
   );
 }
 
@@ -875,7 +1339,7 @@ function updateRedirects() {
 
 async function main() {
   console.log(
-    `[prerender-sap] Starting static HTML generation for ${allSapPages.length} SAP SEO & GEO pages...`,
+    `[prerender-sap] Starting static HTML generation for ${allCommercialPages.length} Commercial SEO + ${allSapPages.length} SAP pages...`,
   );
 
   const templatePath = path.join(DIST_DIR, "index.html");
@@ -887,21 +1351,20 @@ async function main() {
   const baseTemplate = fs.readFileSync(templatePath, "utf-8");
   let totalFilesGenerated = 0;
 
-  for (const page of allSapPages) {
-    const pageHtml = renderPageHtml(page);
-    const schemas = generateSapSchemas(page);
+  // 1. Prerender 25 Commercial SEO + GEO Pages
+  for (const page of allCommercialPages) {
+    const pageHtml = renderCommercialPageHtml(page);
+    const schemas = generateCommercialSchemas(page);
 
-    // Replace title
     let html = baseTemplate.replace(
       /<title>[^<]*<\/title>/i,
       `<title>${escapeHtml(page.seo.metaTitle)}</title>`,
     );
 
-    // Replace or insert meta description
-    if (html.includes('<meta name="description"')) {
+    if (/<meta\s+name="description"/i.test(html)) {
       html = html.replace(
-        /<meta name="description" content="[^"]*"/i,
-        `<meta name="description" content="${escapeHtml(page.seo.metaDescription)}"`,
+        /<meta\s+name="description"[\s\S]*?\/>/i,
+        `<meta name="description" content="${escapeHtml(page.seo.metaDescription)}" />`,
       );
     } else {
       html = html.replace(
@@ -910,11 +1373,10 @@ async function main() {
       );
     }
 
-    // Replace or insert canonical link
-    if (html.includes('<link rel="canonical"')) {
+    if (/<link\s+rel="canonical"/i.test(html)) {
       html = html.replace(
-        /<link rel="canonical" href="[^"]*"/i,
-        `<link rel="canonical" href="${page.seo.canonical}"`,
+        /<link\s+rel="canonical"[\s\S]*?\/>/i,
+        `<link rel="canonical" href="${page.seo.canonical}" />`,
       );
     } else {
       html = html.replace(
@@ -923,12 +1385,11 @@ async function main() {
       );
     }
 
-    // Replace or insert keywords
     if (page.seo.keywords) {
-      if (html.includes('<meta name="keywords"')) {
+      if (/<meta\s+name="keywords"/i.test(html)) {
         html = html.replace(
-          /<meta name="keywords" content="[^"]*"/i,
-          `<meta name="keywords" content="${escapeHtml(page.seo.keywords)}"`,
+          /<meta\s+name="keywords"[\s\S]*?\/>/i,
+          `<meta name="keywords" content="${escapeHtml(page.seo.keywords)}" />`,
         );
       } else {
         html = html.replace(
@@ -938,31 +1399,28 @@ async function main() {
       }
     }
 
-    // Update Open Graph tags
     html = html.replace(
-      /<meta property="og:title" content="[^"]*"/i,
-      `<meta property="og:title" content="${escapeHtml(page.seo.metaTitle)}"`,
+      /<meta\s+property="og:title"[\s\S]*?\/>/i,
+      `<meta property="og:title" content="${escapeHtml(page.seo.metaTitle)}" />`,
     );
     html = html.replace(
-      /<meta property="og:description" content="[^"]*"/i,
-      `<meta property="og:description" content="${escapeHtml(page.seo.metaDescription)}"`,
+      /<meta\s+property="og:description"[\s\S]*?\/>/i,
+      `<meta property="og:description" content="${escapeHtml(page.seo.metaDescription)}" />`,
     );
     html = html.replace(
-      /<meta property="og:url" content="[^"]*"/i,
-      `<meta property="og:url" content="${page.seo.canonical}"`,
-    );
-
-    // Update Twitter tags
-    html = html.replace(
-      /<meta name="twitter:title" content="[^"]*"/i,
-      `<meta name="twitter:title" content="${escapeHtml(page.seo.metaTitle)}"`,
-    );
-    html = html.replace(
-      /<meta name="twitter:description" content="[^"]*"/i,
-      `<meta name="twitter:description" content="${escapeHtml(page.seo.metaDescription)}"`,
+      /<meta\s+property="og:url"[\s\S]*?\/>/i,
+      `<meta property="og:url" content="${page.seo.canonical}" />`,
     );
 
-    // Inject JSON-LD Schema
+    html = html.replace(
+      /<meta\s+name="twitter:title"[\s\S]*?\/>/i,
+      `<meta name="twitter:title" content="${escapeHtml(page.seo.metaTitle)}" />`,
+    );
+    html = html.replace(
+      /<meta\s+name="twitter:description"[\s\S]*?\/>/i,
+      `<meta name="twitter:description" content="${escapeHtml(page.seo.metaDescription)}" />`,
+    );
+
     const schemaScript = `\n  <script type="application/ld+json" id="__yesp_page_jsonld__">\n${JSON.stringify(
       schemas,
       null,
@@ -970,11 +1428,107 @@ async function main() {
     )}\n  </script>\n`;
 
     html = html.replace("</head>", `${schemaScript}</head>`);
-
-    // Inject full pre-rendered HTML into #root
     html = html.replace('<div id="root"></div>', `<div id="root">${pageHtml}</div>`);
 
-    // Determine all output paths (canonical + aliases)
+    const targetPaths = new Set<string>();
+    targetPaths.add(page.path.replace(/\/$/, ""));
+    targetPaths.add(page.path);
+    if (page.aliases) {
+      page.aliases.forEach((a) => {
+        targetPaths.add(a.replace(/\/$/, ""));
+        targetPaths.add(a);
+      });
+    }
+
+    for (const p of targetPaths) {
+      const cleanPath = p.replace(/^\//, "").replace(/\/$/, "");
+      const outputDir = path.join(DIST_DIR, cleanPath);
+      fs.mkdirSync(outputDir, { recursive: true });
+      const outputFile = path.join(outputDir, "index.html");
+      fs.writeFileSync(outputFile, html, "utf-8");
+      totalFilesGenerated++;
+    }
+  }
+
+  // 2. Prerender 25 SAP Pages
+  for (const page of allSapPages) {
+    const pageHtml = renderPageHtml(page);
+    const schemas = generateSapSchemas(page);
+
+    let html = baseTemplate.replace(
+      /<title>[^<]*<\/title>/i,
+      `<title>${escapeHtml(page.seo.metaTitle)}</title>`,
+    );
+
+    if (/<meta\s+name="description"/i.test(html)) {
+      html = html.replace(
+        /<meta\s+name="description"[\s\S]*?\/>/i,
+        `<meta name="description" content="${escapeHtml(page.seo.metaDescription)}" />`,
+      );
+    } else {
+      html = html.replace(
+        "</head>",
+        `  <meta name="description" content="${escapeHtml(page.seo.metaDescription)}" />\n</head>`,
+      );
+    }
+
+    if (/<link\s+rel="canonical"/i.test(html)) {
+      html = html.replace(
+        /<link\s+rel="canonical"[\s\S]*?\/>/i,
+        `<link rel="canonical" href="${page.seo.canonical}" />`,
+      );
+    } else {
+      html = html.replace(
+        "</head>",
+        `  <link rel="canonical" href="${page.seo.canonical}" />\n</head>`,
+      );
+    }
+
+    if (page.seo.keywords) {
+      if (/<meta\s+name="keywords"/i.test(html)) {
+        html = html.replace(
+          /<meta\s+name="keywords"[\s\S]*?\/>/i,
+          `<meta name="keywords" content="${escapeHtml(page.seo.keywords)}" />`,
+        );
+      } else {
+        html = html.replace(
+          "</head>",
+          `  <meta name="keywords" content="${escapeHtml(page.seo.keywords)}" />\n</head>`,
+        );
+      }
+    }
+
+    html = html.replace(
+      /<meta\s+property="og:title"[\s\S]*?\/>/i,
+      `<meta property="og:title" content="${escapeHtml(page.seo.metaTitle)}" />`,
+    );
+    html = html.replace(
+      /<meta\s+property="og:description"[\s\S]*?\/>/i,
+      `<meta property="og:description" content="${escapeHtml(page.seo.metaDescription)}" />`,
+    );
+    html = html.replace(
+      /<meta\s+property="og:url"[\s\S]*?\/>/i,
+      `<meta property="og:url" content="${page.seo.canonical}" />`,
+    );
+
+    html = html.replace(
+      /<meta\s+name="twitter:title"[\s\S]*?\/>/i,
+      `<meta name="twitter:title" content="${escapeHtml(page.seo.metaTitle)}" />`,
+    );
+    html = html.replace(
+      /<meta\s+name="twitter:description"[\s\S]*?\/>/i,
+      `<meta name="twitter:description" content="${escapeHtml(page.seo.metaDescription)}" />`,
+    );
+
+    const schemaScript = `\n  <script type="application/ld+json" id="__yesp_page_jsonld__">\n${JSON.stringify(
+      schemas,
+      null,
+      2,
+    )}\n  </script>\n`;
+
+    html = html.replace("</head>", `${schemaScript}</head>`);
+    html = html.replace('<div id="root"></div>', `<div id="root">${pageHtml}</div>`);
+
     const targetPaths = new Set<string>();
     targetPaths.add(page.path.replace(/\/$/, ""));
     targetPaths.add(page.path);
@@ -996,7 +1550,7 @@ async function main() {
   }
 
   console.log(
-    `[prerender-sap] Successfully generated ${totalFilesGenerated} static HTML files across ${allSapPages.length} SAP pages & aliases!`,
+    `[prerender-sap] Successfully generated ${totalFilesGenerated} static HTML files across ${allCommercialPages.length} Commercial SEO + ${allSapPages.length} SAP pages & aliases!`,
   );
 
   updateSitemap();
