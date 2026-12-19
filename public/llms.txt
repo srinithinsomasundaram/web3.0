@@ -1,0 +1,36 @@
+# Yesp Corporation
+
+> Yesp Corporation builds custom enterprise software, applied AI agents, intelligent workflow automation, and Generative Engine Optimization (GEO) for scaling businesses in Tech, Medical, and Manufacturing.
+
+## Core Pages
+- [Home](https://yespstudio.com/): Overview of Yesp Corporation, products, GEO, and capabilities.
+- [About Yesp Corporation](https://yespstudio.com/about): Company story, leadership, and global engineering model.
+- [Solutions](https://yespstudio.com/solutions): Enterprise software, AI systems, and automation solutions.
+- [Client Work & Case Studies](https://yespstudio.com/case-studies): Selected enterprise architecture and AI delivery work.
+- [Careers](https://yespstudio.com/careers): Remote engineering and growth roles at Yesp Corporation.
+- [Contact](https://yespstudio.com/contact): Book a discovery call or reach our engineering team.
+- [Sitelinks Directory](https://yespstudio.com/sitelinks): Full directory of Yesp Corporation pages and authority clusters.
+
+## Products
+- [Urpass](https://urpass.space): QR-based event ticketing, multi-gate check-in, and high-concurrency attendee management.
+- [Yesp Echo](https://echo.yesp.space/): Dedicated platform built by Yesp Corporation.
+
+## GEO & AI Search Optimization Services
+- [GEO Agency](https://yespstudio.com/geo-agency): Main Generative Engine Optimization (GEO) agency page.
+- [GEO Agency UK](https://yespstudio.com/geo-agency-uk): Generative Engine Optimization services for UK businesses (London, Manchester, nationwide).
+- [GEO Agency Germany](https://yespstudio.com/geo-agency-germany): Generative Engine Optimization services for German & DACH businesses.
+- [GEO Agency India](https://yespstudio.com/geo-agency-india): Generative Engine Optimization services for Indian startups & enterprises.
+- [GEO Services for SaaS](https://yespstudio.com/geo-services-for-saas): AI search visibility for B2B SaaS companies.
+- [ChatGPT Visibility Services](https://yespstudio.com/chatgpt-visibility-services): How to rank on ChatGPT, Perplexity, and Gemini.
+- [What Is GEO?](https://yespstudio.com/generative-engine-optimization): Guide to Generative Engine Optimization vs traditional SEO.
+- [GEO Case Studies](https://yespstudio.com/geo-case-studies): Measurable AI citation and visibility outcomes.
+- [GEO Pricing](https://yespstudio.com/geo-pricing): 90-day GEO implementation retainers and free preliminary audit.
+- [AI Automation Company India](https://yespstudio.com/ai-automation-company-india/): Applied AI agents and intelligent workflow automation.
+- [Custom Enterprise Software Development](https://yespstudio.com/custom-enterprise-software-development-india/): High-concurrency backends and custom business platforms.
+- [Enterprise AI Agent Development](https://yespstudio.com/enterprise-ai-agent-development/): Autonomous AI agents for enterprise operations.
+
+## Contact
+- Email: hello@yespstudio.com
+- Website: https://yespstudio.com
+- LinkedIn: https://www.linkedin.com/company/yespstudio
+- Instagram: https://www.instagram.com/yespstudio

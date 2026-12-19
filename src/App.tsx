@@ -37,8 +37,8 @@ import SolutionsPage from "./routes/solutions";
 import SearchPage from "./routes/search";
 import CookiesPage from "./routes/cookies";
 import SitelinksPage from "./routes/sitelinks";
-import SapPage from "./routes/sap-page";
-import { allSapPages } from "./lib/sap-pages";
+import GeoLocationPage from "./routes/geo-location";
+import GeoLandingPage from "./routes/geo-landing";
 import UrpassPage from "./routes/urpass-page";
 import { allUrpassPages } from "./lib/urpass-pages";
 import CommercialSeoPage from "./routes/commercial-seo-page";
@@ -75,21 +75,6 @@ export default function App() {
 
         {/* Services */}
         <Route path="/services" element={<ServicesIndexPage />} />
-        {/* 25 Commercial SAP SEO & GEO Landing Pages */}
-        {allSapPages.flatMap((page) => {
-          const pathSet = new Set<string>();
-          pathSet.add(page.path);
-          pathSet.add(page.path.replace(/\/$/, ""));
-          if (page.aliases) {
-            page.aliases.forEach((alias) => {
-              pathSet.add(alias);
-              pathSet.add(alias.replace(/\/$/, ""));
-            });
-          }
-          return Array.from(pathSet).map((p) => <Route key={p} path={p} element={<SapPage />} />);
-        })}
-        <Route path="/sap-consulting" element={<SapPage />} />
-        <Route path="/sap-consulting/" element={<SapPage />} />
         {/* UrPass event technology pages */}
         {allUrpassPages.flatMap((page) => {
           const pathSet = new Set<string>();
@@ -188,6 +173,18 @@ export default function App() {
         <Route path="/search" element={<SearchPage />} />
         <Route path="/cookies" element={<CookiesPage />} />
         <Route path="/sitelinks" element={<SitelinksPage />} />
+        <Route path="/geo-uk" element={<GeoLocationPage market="uk" />} />
+        <Route path="/geo-germany" element={<GeoLocationPage market="germany" />} />
+        <Route path="/geo-india" element={<GeoLocationPage market="india" />} />
+        <Route path="/geo-agency" element={<GeoLandingPage slug="geo-agency" />} />
+        <Route path="/geo-agency-uk" element={<GeoLandingPage slug="geo-agency-uk" />} />
+        <Route path="/geo-agency-germany" element={<GeoLandingPage slug="geo-agency-germany" />} />
+        <Route path="/geo-agency-india" element={<GeoLandingPage slug="geo-agency-india" />} />
+        <Route path="/geo-services-for-saas" element={<GeoLandingPage slug="geo-services-for-saas" />} />
+        <Route path="/chatgpt-visibility-services" element={<GeoLandingPage slug="chatgpt-visibility-services" />} />
+        <Route path="/generative-engine-optimization" element={<GeoLandingPage slug="generative-engine-optimization" />} />
+        <Route path="/geo-case-studies" element={<GeoLandingPage slug="geo-case-studies" />} />
+        <Route path="/geo-pricing" element={<GeoLandingPage slug="geo-pricing" />} />
 
         {/* Catch-all fallback to Home */}
         <Route path="*" element={<HomePage />} />

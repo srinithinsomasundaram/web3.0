@@ -172,15 +172,6 @@ export default function Index() {
               {/* Action CTA Buttons */}
               <div className="flex flex-wrap items-center gap-2.5 pt-2 sm:gap-4">
                 <a
-                  href="https://one.yespstudio.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-5 py-2.5 text-xs sm:px-7 sm:py-3.5 sm:text-sm font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5"
-                >
-                  <Sparkles className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-                  <span>Yesp One</span>
-                </a>
-                <a
                   href={bookingUrl}
                   target="_blank"
                   rel="noreferrer"
@@ -199,169 +190,140 @@ export default function Index() {
           </div>
         </section>
 
-        {/* Section: SAP Consulting Lead Generation */}
-        <section className="border-b border-border/60 bg-secondary/20 px-4 py-10 sm:px-6 sm:py-16">
-          <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[0.95fr_1.05fr] md:items-center">
-            <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary">
-                <Layers className="h-3.5 w-3.5" />
-                SAP Consulting & Integration
+        {/* Section: Products (Urpass & Yesp Echo) */}
+        <section id="products" className="border-b border-border/60 bg-background px-4 py-12 sm:px-6 sm:py-16">
+          <div className="mx-auto max-w-6xl">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="text-[0.68rem] sm:text-xs font-semibold uppercase tracking-wider text-primary">
+                  Our Products
+                </p>
+                <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">
+                  Built by Yesp Corporation
+                </h2>
               </div>
-              <h2 className="text-2xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl">
-                SAP Consulting & Integration for Growing Businesses
-              </h2>
-              <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-                Procurement, finance, sales and SAP BTP integration services for businesses that
-                need SAP to move faster, connect cleaner and remove manual work.
+              <p className="max-w-md text-xs sm:text-sm text-muted-foreground">
+                Production-grade platforms engineered for event technology and AI search visibility.
               </p>
-              <div className="flex flex-wrap gap-3 pt-2">
-                <Link
-                  to="/sap-consulting-india/"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm"
-                >
-                  Explore SAP Services <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  to="/sap-btp-consulting-india/"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-xs font-bold text-foreground transition-colors hover:bg-secondary sm:text-sm"
-                >
-                  Discuss an Integration
-                </Link>
-                <a
-                  href="mailto:hello@yespstudio.com?subject=SAP%20Consulting%20Enquiry&body=Hi%20Yesp%20team%2C%0A%0AI%20want%20to%20discuss%20an%20SAP%20consulting%20or%20integration%20requirement.%0A%0ACompany%3A%0APriority%3A%0ASAP%20system%2Fmodule%3A%0ATimeline%3A%0A"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-6 py-3 text-xs font-bold text-primary transition-colors hover:bg-primary/15 sm:text-sm"
-                >
-                  Email hello@yespstudio.com
-                </a>
-              </div>
             </div>
 
-            <div className="grid gap-3 sm:grid-cols-2">
-              {(
-                [
-                  [
-                    "SAP S/4HANA",
-                    "Plan implementation, ECC migration, readiness and clean-core transformation.",
-                    "/sap-s4hana-consulting-india/",
-                  ],
-                  [
-                    "SAP BTP",
-                    "Build Integration Suite, APIs, extensions, Fiori apps and clean-core workflows.",
-                    "/sap-btp-consulting-india/",
-                  ],
-                  [
-                    "SAP AMS",
-                    "Operate SAP with L1/L2/L3 support, managed services and performance improvement.",
-                    "/sap-ams-support-india/",
-                  ],
-                  [
-                    "SAP Manufacturing",
-                    "Connect production, procurement, inventory, quality, warehouse and plant systems.",
-                    "/sap-manufacturing-consulting-india/",
-                  ],
-                ] as const
-              ).map(([title, text, url]) => (
-                <Link
-                  key={title}
-                  to={url}
-                  className="rounded-2xl border border-border bg-card p-5 shadow-sm transition-all hover:border-primary/40 hover:shadow-card"
-                >
-                  <p className="text-sm font-extrabold text-foreground">{title}</p>
-                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{text}</p>
-                </Link>
-              ))}
+            <div className="mt-8 grid gap-6 md:grid-cols-2">
+              <a
+                href="https://urpass.space"
+                target="_blank"
+                rel="noreferrer"
+                className="group relative flex flex-col justify-between rounded-3xl border border-border bg-card p-6 sm:p-8 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-card"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="inline-flex items-center rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
+                      Event Technology
+                    </span>
+                    <ArrowRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary" />
+                  </div>
+                  <h3 className="mt-4 text-xl sm:text-2xl font-extrabold text-foreground">
+                    Urpass
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    QR-based event ticketing, multi-gate check-in, and high-concurrency attendee
+                    management for conferences, colleges, and large-scale exhibitions.
+                  </p>
+                </div>
+                <p className="mt-6 text-xs font-bold text-primary">urpass.space →</p>
+              </a>
+
+              <a
+                href="https://echo.yesp.space/"
+                target="_blank"
+                rel="noreferrer"
+                className="group relative flex flex-col justify-between rounded-3xl border border-border bg-card p-6 sm:p-8 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-card"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="inline-flex items-center rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
+                      Product
+                    </span>
+                    <ArrowRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary" />
+                  </div>
+                  <h3 className="mt-4 text-xl sm:text-2xl font-extrabold text-foreground">
+                    Yesp Echo
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    A dedicated platform built by Yesp Corporation. Explore the live product at
+                    echo.yesp.space.
+                  </p>
+                </div>
+                <p className="mt-6 text-xs font-bold text-primary">echo.yesp.space →</p>
+              </a>
             </div>
           </div>
         </section>
 
-        {/* Section: Yesp One Platform Showcase */}
-        <section
-          id="yesp-one"
-          className="relative overflow-hidden border-b border-border/60 bg-gradient-to-b from-card/80 via-secondary/30 to-background py-12 sm:py-20 px-4 sm:px-6"
-        >
-          <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl opacity-70" />
-
-          <div className="mx-auto max-w-6xl">
-            <div className="rounded-3xl border border-primary/30 bg-gradient-to-b from-card/95 to-secondary/40 p-6 sm:p-10 md:p-14 shadow-elevated backdrop-blur-md">
-              <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 sm:gap-12">
-                <div className="space-y-4 max-w-2xl">
-                  <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary">
-                    <Layers className="h-3.5 w-3.5" />
-                    Unified Platform Service
-                  </div>
-
-                  <div className="pt-1">
-                    <img
-                      src={yespOneLogo}
-                      alt="Yesp One Logo"
-                      className="h-12 sm:h-16 w-auto object-contain drop-shadow-md"
-                    />
-                  </div>
-
-                  <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-foreground">
-                    Your business operations. <br />
-                    <span className="text-gradient-brand">Built into one digital core.</span>
-                  </h2>
-
-                  <p className="text-xs sm:text-base leading-relaxed text-muted-foreground">
-                    Yesp One brings sales, inventory, purchasing, finance, and AI workflows together
-                    into a single custom-engineered platform. No bloat, no unused subscriptions —
-                    built specifically for how your business runs.
-                  </p>
-
-                  <div className="flex flex-wrap items-center gap-3 pt-3">
-                    <a
-                      href="https://one.yespstudio.com/"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3 text-xs sm:text-sm font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5"
-                    >
-                      <span>Launch Yesp One</span>
-                      <ArrowRight className="h-4 w-4" />
-                    </a>
-
-                    <Link
-                      to="/yesp-one"
-                      className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-secondary/80 px-6 py-3 text-xs sm:text-sm font-bold text-foreground transition-all hover:border-primary/40 hover:bg-secondary"
-                    >
-                      <span>Explore Overview & Assessment</span>
-                    </Link>
-                  </div>
-                </div>
-
-                {/* Features Grid side card */}
-                <div className="grid gap-3.5 sm:grid-cols-2 md:grid-cols-1 w-full md:w-80 shrink-0">
-                  <div className="rounded-2xl border border-border/70 bg-card/90 p-4.5 shadow-sm transition-all hover:border-primary/40">
-                    <div className="flex items-center gap-2.5 text-xs font-bold text-primary">
-                      <Boxes className="h-4 w-4" />
-                      <span>Custom Built MVP</span>
-                    </div>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                      Start with what you need today (e.g. Stock Control), expand when ready.
-                    </p>
-                  </div>
-
-                  <div className="rounded-2xl border border-border/70 bg-card/90 p-4.5 shadow-sm transition-all hover:border-primary/40">
-                    <div className="flex items-center gap-2.5 text-xs font-bold text-primary">
-                      <Bot className="h-4 w-4" />
-                      <span>AI & Automation Integrated</span>
-                    </div>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                      Automated approvals, alert triggers, and document intelligence built in.
-                    </p>
-                  </div>
-
-                  <div className="rounded-2xl border border-border/70 bg-card/90 p-4.5 shadow-sm transition-all hover:border-primary/40">
-                    <div className="flex items-center gap-2.5 text-xs font-bold text-primary">
-                      <ShieldCheck className="h-4 w-4" />
-                      <span>100% Managed by Yesp</span>
-                    </div>
-                    <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                      Dedicated engineering team for build, maintenance, and ongoing updates.
-                    </p>
-                  </div>
-                </div>
+        {/* Section: Generative Engine Optimization (GEO) */}
+        <section className="border-b border-border/60 bg-secondary/20 px-4 py-10 sm:px-6 sm:py-16">
+          <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[0.95fr_1.05fr] md:items-center">
+            <div className="space-y-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary">
+                <Sparkles className="h-3.5 w-3.5" />
+                Generative Engine Optimization
               </div>
+              <h2 className="text-2xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl">
+                Get Cited &amp; Recommended by AI Search Engines
+              </h2>
+              <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+                We engineer your brand’s digital footprint so ChatGPT, Perplexity, Gemini, and Google
+                AI Overviews understand, trust, and recommend your business first.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2">
+                <a
+                  href={bookingUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3 text-xs font-bold text-primary-foreground shadow-elevated transition-transform hover:-translate-y-0.5 sm:text-sm"
+                >
+                  Book a GEO Audit <ArrowRight className="h-4 w-4" />
+                </a>
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-xs font-bold text-foreground transition-colors hover:bg-secondary sm:text-sm"
+                >
+                  Talk to Our Team
+                </Link>
+              </div>
+            </div>
+
+            <div className="grid gap-3 sm:grid-cols-2">
+              {[
+                {
+                  title: "AI Citation Engineering",
+                  text: "Structured entity graphs, schema.org markup, and authoritative content built for LLM retrieval.",
+                  to: "/ai-automation-company-india/",
+                },
+                {
+                  title: "Technical SEO & Crawlability",
+                  text: "Fast rendering, clean semantic HTML, and structured sitemaps that search and AI crawlers trust.",
+                  to: "/custom-enterprise-software-development-india/",
+                },
+                {
+                  title: "AI Citation Benchmarking",
+                  text: "Measure how AI engines cite and position your brand against competitors.",
+                  to: "/enterprise-ai-agent-development/",
+                },
+                {
+                  title: "High-Intent Authority Clusters",
+                  text: "Commercial landing pages structured to capture buyer queries across AI and traditional search.",
+                  to: "/sitelinks",
+                },
+              ].map((item) => (
+                <Link
+                  key={item.title}
+                  to={item.to}
+                  className="rounded-2xl border border-border bg-card p-5 shadow-sm transition-all hover:border-primary/40 hover:shadow-card"
+                >
+                  <p className="text-sm font-extrabold text-foreground">{item.title}</p>
+                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{item.text}</p>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
@@ -402,64 +364,6 @@ export default function Index() {
                 </span>
               </Link>
             ))}
-          </div>
-        </section>
-
-        {/* Section: Industries We Work With (Only 3: Tech, Medical, Manufacturing) */}
-        <section id="industries" className="border-t border-border/60 bg-secondary/20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-20">
-            <div>
-              <p className="text-[0.68rem] sm:text-xs font-bold uppercase tracking-widest text-primary">
-                Focused Industry Expertise
-              </p>
-              <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">
-                Industries We Work With
-              </h2>
-              <p className="mt-2 text-xs sm:text-sm text-muted-foreground max-w-xl">
-                We specialize exclusively in three core sectors where custom software precision and
-                automated AI execution deliver immediate operational impact.
-              </p>
-            </div>
-
-            <div className="mt-8 sm:mt-10 grid gap-4 sm:gap-6 md:grid-cols-3">
-              {industries.map((ind) => {
-                const IconComp = ind.icon;
-                return (
-                  <div
-                    key={ind.title}
-                    className="group rounded-3xl border border-border bg-card p-5 sm:p-7 shadow-card transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-elevated flex flex-col justify-between"
-                  >
-                    <div className="space-y-4">
-                      <div className="flex items-center justify-between">
-                        <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand/10 text-primary font-bold">
-                          <IconComp className="h-5 w-5" />
-                        </div>
-                        <span className="text-[0.68rem] font-bold uppercase tracking-wider text-muted-foreground bg-accent px-2.5 py-1 rounded-full">
-                          {ind.subtitle}
-                        </span>
-                      </div>
-                      <div>
-                        <h3 className="text-base sm:text-lg font-bold text-foreground">
-                          {ind.title}
-                        </h3>
-                        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                          {ind.description}
-                        </p>
-                      </div>
-                    </div>
-
-                    <ul className="mt-6 pt-4 border-t border-border/60 space-y-2 text-[0.72rem] font-semibold text-muted-foreground">
-                      {ind.highlights.map((h) => (
-                        <li key={h} className="flex items-center gap-2">
-                          <CheckCircle2 className="h-3.5 w-3.5 text-primary shrink-0" />
-                          <span>{h}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                );
-              })}
-            </div>
           </div>
         </section>
 
@@ -525,94 +429,109 @@ export default function Index() {
           </div>
         </section>
 
-        {/* Section: Enterprise Problems We Solve */}
-        <section id="problems" className="surface-ink">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-20">
-            <p className="text-[0.68rem] sm:text-xs font-semibold uppercase tracking-wider opacity-60">
-              Operational Challenges
+        {/* Section: AI-Friendly FAQ & Schema */}
+        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+          <div className="max-w-2xl">
+            <p className="text-[0.68rem] sm:text-xs font-semibold uppercase tracking-wider text-primary">
+              Frequently Asked Questions
             </p>
-            <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">
-              Enterprise Problems We Solve
+            <h2 className="mt-1 text-2xl sm:text-3xl font-bold tracking-tight">
+              About Yesp Corporation &amp; GEO
             </h2>
-
-            <div className="mt-8 sm:mt-10 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 sm:grid-cols-2">
-              {problems.map((p) => (
-                <div key={p.q} className="surface-ink p-5 sm:p-8 space-y-2">
-                  <h3 className="text-sm sm:text-lg font-bold text-white flex items-center gap-2">
-                    <Zap className="h-4 w-4 text-primary shrink-0" /> {p.q}
-                  </h3>
-                  <p className="text-xs sm:text-sm opacity-75 leading-relaxed">{p.a}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Section: Methodology with Traveling Step Animation */}
-        <section id="process" className="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-20">
-          <div>
-            <p className="text-[0.68rem] sm:text-xs font-bold uppercase tracking-widest text-primary">
-              Methodology & Pipeline
-            </p>
-            <h2 className="mt-1 text-2xl sm:text-3xl md:text-4xl font-bold">How Yesp Works</h2>
           </div>
 
-          {/* Traveling Progress Light Beam */}
-          <div className="relative mt-8 mb-6 hidden lg:block">
-            <div className="h-1.5 w-full rounded-full bg-border/60" />
-            <div
-              className="absolute top-0 h-1.5 rounded-full bg-gradient-to-r from-sky-400 via-brand to-primary transition-all duration-700 ease-in-out shadow-[0_0_12px_rgba(56,189,248,0.6)]"
-              style={{ width: `${((activeStepIndex + 1) / steps.length) * 100}%` }}
-            />
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {[
+              {
+                q: "What does Yesp Corporation build?",
+                a: "Yesp Corporation builds custom enterprise software, applied AI agents, and workflow automation for scaling businesses in Tech, Medical, and Manufacturing, alongside products like Urpass and Yesp Echo.",
+              },
+              {
+                q: "What is Generative Engine Optimization (GEO)?",
+                a: "GEO is the process of optimizing your website's technical structure, entity schema, and authoritative content so AI search engines like ChatGPT, Perplexity, Gemini, and Google AI Overviews cite and recommend your brand.",
+              },
+              {
+                q: "How does Yesp Corporation implement GEO?",
+                a: "We execute a 90-day workflow covering technical SEO audits, brand entity optimization, JSON-LD structured data, AI-friendly question-based content, external authority building, and monthly AI visibility testing.",
+              },
+              {
+                q: "What are Urpass and Yesp Echo?",
+                a: "Urpass (urpass.space) is our QR-based event ticketing and multi-gate check-in platform. Yesp Echo (echo.yesp.space) is a dedicated product built by Yesp Corporation.",
+              },
+              {
+                q: "Which markets does Yesp Studio serve for GEO?",
+                a: "We serve B2B, SaaS, and enterprise clients across the UK (London, Manchester), Germany (Berlin, Munich, DACH), and India (Bengaluru, Mumbai, Delhi NCR, Chennai).",
+              },
+              {
+                q: "Why is my business not appearing on ChatGPT or Perplexity?",
+                a: "Common causes include blocked AI crawlers in robots.txt, missing Organization or Service JSON-LD schema, thin non-answer content, and weak third-party brand citations.",
+              },
+              {
+                q: "How is a GEO agency different from a traditional SEO agency?",
+                a: "Traditional SEO focuses on ranking blue links in search results. A GEO agency optimizes your entity signals, structured data, and direct-answer content so AI assistants cite and recommend your brand.",
+              },
+              {
+                q: "How to rank on ChatGPT and other AI tools?",
+                a: "To rank on ChatGPT, Perplexity, and Gemini: (1) allow AI crawlers like OAI-SearchBot and PerplexityBot in robots.txt, (2) add llms.txt and JSON-LD schema (Organization, Service, FAQPage), (3) publish direct-answer, question-based content, and (4) build third-party brand citations. Yesp Studio implements this end-to-end in 90 days.",
+              },
+              {
+                q: "How can I check if my business is visible on AI search?",
+                a: "Book a free preliminary GEO visibility audit with Yesp Studio. We test 20–30 buyer-intent prompts across ChatGPT, Gemini, and Perplexity and benchmark your citations.",
+              },
+            ].map((faq) => (
+              <div
+                key={faq.q}
+                className="rounded-2xl border border-border bg-card p-5 shadow-sm"
+              >
+                <h3 className="text-sm font-bold text-foreground">{faq.q}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{faq.a}</p>
+              </div>
+            ))}
           </div>
 
-          {/* 5 Cards with Traveling Focus Animation */}
-          <ol className="mt-6 sm:mt-8 grid gap-3 sm:gap-6 sm:grid-cols-2 lg:grid-cols-5">
-            {steps.map((s, idx) => {
-              const isActive = idx === activeStepIndex;
-              return (
-                <li
-                  key={s.n}
-                  onClick={() => setActiveStepIndex(idx)}
-                  className={`group relative rounded-3xl border p-4.5 sm:p-6 transition-all duration-500 cursor-pointer flex flex-col justify-between ${
-                    isActive
-                      ? "border-primary bg-card shadow-elevated -translate-y-1.5 scale-[1.01]"
-                      : "border-border/80 bg-card/60 opacity-80 hover:opacity-100 hover:border-border"
-                  }`}
-                >
-                  <div className="space-y-2.5">
-                    <div className="flex items-center justify-between">
-                      <span
-                        className={`font-display text-[0.7rem] sm:text-xs font-extrabold px-2.5 py-0.5 rounded-full transition-colors ${
-                          isActive
-                            ? "bg-brand text-primary-foreground shadow-sm"
-                            : "bg-accent text-accent-foreground"
-                        }`}
-                      >
-                        {s.n}
-                      </span>
-                      {isActive && (
-                        <span className="h-2 w-2 rounded-full bg-primary animate-ping" />
-                      )}
-                    </div>
-                    <h3
-                      className={`text-base sm:text-lg font-bold transition-colors ${isActive ? "text-primary" : "text-foreground"}`}
-                    >
-                      {s.t}
-                    </h3>
-                    <p className="text-xs leading-relaxed text-muted-foreground">{s.d}</p>
-                  </div>
-
-                  <div className="mt-3.5 pt-2.5 border-t border-border/40 flex items-center justify-between text-[0.65rem] font-semibold text-muted-foreground">
-                    <span>Phase {s.n}</span>
-                    <ChevronRight
-                      className={`h-3.5 w-3.5 transition-transform ${isActive ? "text-primary translate-x-1" : "opacity-40"}`}
-                    />
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: [
+                  {
+                    "@type": "Question",
+                    name: "What does Yesp Corporation build?",
+                    acceptedAnswer: {
+                      "@type": "Answer",
+                      text: "Yesp Corporation builds custom enterprise software, applied AI agents, and workflow automation for scaling businesses in Tech, Medical, and Manufacturing, alongside products like Urpass and Yesp Echo.",
+                    },
+                  },
+                  {
+                    "@type": "Question",
+                    name: "What is Generative Engine Optimization (GEO)?",
+                    acceptedAnswer: {
+                      "@type": "Answer",
+                      text: "GEO is the process of optimizing your website's technical structure, entity schema, and authoritative content so AI search engines like ChatGPT, Perplexity, Gemini, and Google AI Overviews cite and recommend your brand.",
+                    },
+                  },
+                  {
+                    "@type": "Question",
+                    name: "How does Yesp Corporation implement GEO?",
+                    acceptedAnswer: {
+                      "@type": "Answer",
+                      text: "We execute a 90-day workflow covering technical SEO audits, brand entity optimization, JSON-LD structured data, AI-friendly question-based content, external authority building, and monthly AI visibility testing.",
+                    },
+                  },
+                  {
+                    "@type": "Question",
+                    name: "What are Urpass and Yesp Echo?",
+                    acceptedAnswer: {
+                      "@type": "Answer",
+                      text: "Urpass (urpass.space) is our QR-based event ticketing and multi-gate check-in platform. Yesp Echo (echo.yesp.space) is a dedicated product built by Yesp Corporation.",
+                    },
+                  },
+                ],
+              }),
+            }}
+          />
         </section>
 
         {/* Section: Why Yesp & Discovery Call CTA */}

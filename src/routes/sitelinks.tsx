@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { bookingUrl } from "@/lib/links";
-import { allSapPages, type SapPageGroup } from "@/lib/sap-pages";
 import { allCommercialPages } from "@/lib/commercial-seo-pages";
 import {
   Compass,
@@ -194,17 +193,6 @@ const siteCategories: SiteCategory[] = [
   },
 ];
 
-const sapCategoryLabels: Record<string, string> = {
-  core: "SAP Consulting & Implementation",
-  s4hana: "SAP S/4HANA Transformation",
-  "btp-integration": "SAP BTP, Integration & Clean Core",
-  ams: "SAP AMS & Managed Services",
-  advisory: "RISE, GROW & Cloud ERP Advisory",
-  industry: "SAP Industry Consulting",
-};
-
-const sapCategoryKeys = ["core", "s4hana", "btp-integration", "ams", "advisory", "industry"];
-
 const commercialClusterLabels: Record<string, string> = {
   "enterprise-software": "Custom Enterprise Software & Modernization",
   "ai-automation": "Enterprise AI Automation & Autonomous Agents",
@@ -381,77 +369,6 @@ export default function SitelinksPage() {
                             )}
                           </div>
                           <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground line-clamp-2">
-                            {item.quickSummary}
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* SAP SEO / GEO Directory - Enterprise SAP Cluster */}
-          <div className="mt-12 rounded-3xl border border-border bg-secondary/20 p-6 shadow-card sm:p-8">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-              <div className="max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-widest text-primary">
-                  25 Enterprise SAP SEO &amp; GEO Pages
-                </p>
-                <h2 className="mt-2 text-2xl font-bold sm:text-3xl">
-                  Explore SAP Consulting Pages by Service
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  Enterprise SAP authority cluster structured for high-intent search queries and AI
-                  engine citations across S/4HANA, BTP, integration, AMS, RISE/GROW, cloud ERP and
-                  industry consulting.
-                </p>
-              </div>
-              <div className="rounded-2xl border border-primary/30 bg-primary/5 p-4 text-xs">
-                <p className="font-bold text-primary">15 Money Pages</p>
-                <p className="text-[11px] text-muted-foreground mt-0.5">
-                  Pushed hardest for commercial buyer intent &amp; GEO citations.
-                </p>
-              </div>
-            </div>
-
-            <div className="mt-8 grid gap-5 lg:grid-cols-2">
-              {sapCategoryKeys.map((catKey) => {
-                const categoryPages = allSapPages.filter((item) => item.category === catKey);
-                if (categoryPages.length === 0) return null;
-
-                return (
-                  <div
-                    key={catKey}
-                    className="rounded-3xl border border-border bg-card p-5 shadow-sm sm:p-6"
-                  >
-                    <div className="flex items-center justify-between gap-2 border-b border-border/60 pb-3">
-                      <h3 className="text-sm font-extrabold text-foreground">
-                        {sapCategoryLabels[catKey]}
-                      </h3>
-                      <span className="text-[11px] font-semibold text-muted-foreground">
-                        {categoryPages.length} Pages
-                      </span>
-                    </div>
-                    <div className="mt-4 grid gap-2.5">
-                      {categoryPages.map((item) => (
-                        <Link
-                          key={item.path}
-                          to={item.path}
-                          className="group rounded-2xl border border-border bg-background px-4 py-3 transition-colors hover:border-primary/40 hover:bg-secondary/60"
-                        >
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="block text-xs font-bold text-foreground group-hover:text-primary">
-                              {item.eyebrow}: {(item.h1Title.split("|")[0] ?? "").trim()}
-                            </span>
-                            {item.isPriorityPillar && (
-                              <span className="shrink-0 rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold text-primary">
-                                Priority #{item.priorityRank}
-                              </span>
-                            )}
-                          </div>
-                          <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground">
                             {item.quickSummary}
                           </span>
                         </Link>
