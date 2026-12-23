@@ -285,6 +285,40 @@ export default function GeoLandingPage({ slug }: { slug: GeoPageSlug }) {
           </ul>
         </section>
 
+        <section className="mt-10 rounded-3xl border border-border bg-card p-6 sm:p-8 shadow-sm">
+          <h2 className="text-xl font-bold sm:text-2xl">30-Day Work Plan</h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {[
+              {
+                days: "Days 1–7",
+                text: "Discovery, access setup, audit, baseline visibility review and keyword/prompt selection.",
+              },
+              {
+                days: "Days 8–15",
+                text: "Priority-page optimisation, technical checks, local SEO recommendations and entity review.",
+              },
+              {
+                days: "Days 16–23",
+                text: "Article preparation, on-site implementation and structured-data work where feasible.",
+              },
+              {
+                days: "Days 24–30",
+                text: "Follow-up testing, in-scope corrections and closing report.",
+              },
+            ].map((phase) => (
+              <div
+                key={phase.days}
+                className="rounded-2xl border border-border/80 bg-background/60 p-4"
+              >
+                <p className="text-xs font-bold uppercase tracking-wider text-primary">
+                  {phase.days}
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{phase.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="mt-10 space-y-4">
           <h2 className="text-xl font-bold sm:text-2xl">Frequently Asked Questions</h2>
           <div className="grid gap-4 md:grid-cols-2">

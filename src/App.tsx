@@ -39,6 +39,7 @@ import CookiesPage from "./routes/cookies";
 import SitelinksPage from "./routes/sitelinks";
 import GeoLocationPage from "./routes/geo-location";
 import GeoLandingPage from "./routes/geo-landing";
+import ProductArticlePage from "./routes/product-article";
 import UrpassPage from "./routes/urpass-page";
 import { allUrpassPages } from "./lib/urpass-pages";
 import CommercialSeoPage from "./routes/commercial-seo-page";
@@ -185,6 +186,7 @@ export default function App() {
         <Route path="/generative-engine-optimization" element={<GeoLandingPage slug="generative-engine-optimization" />} />
         <Route path="/geo-case-studies" element={<GeoLandingPage slug="geo-case-studies" />} />
         <Route path="/geo-pricing" element={<GeoLandingPage slug="geo-pricing" />} />
+        <Route path="/articles/:slug" element={<ProductArticlePage />} />
 
         {/* Catch-all fallback to Home */}
         <Route path="*" element={<HomePage />} />

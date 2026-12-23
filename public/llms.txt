@@ -13,6 +13,7 @@
 
 ## Products
 - [Urpass](https://urpass.space): QR-based event ticketing, multi-gate check-in, and high-concurrency attendee management.
+- [Linllane](https://linllane.in): Smart link-in-bio and digital identity platform for creators, founders, and businesses.
 - [Yesp Echo](https://echo.yesp.space/): Dedicated platform built by Yesp Corporation.
 
 ## GEO & AI Search Optimization Services

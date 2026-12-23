@@ -284,6 +284,12 @@ export default function Index() {
                   Book a GEO Audit <ArrowRight className="h-4 w-4" />
                 </a>
                 <Link
+                  to="/geo-agency"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-xs font-bold text-foreground transition-colors hover:bg-secondary sm:text-sm"
+                >
+                  Explore GEO Details
+                </Link>
+                <Link
                   to="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-xs font-bold text-foreground transition-colors hover:bg-secondary sm:text-sm"
                 >
